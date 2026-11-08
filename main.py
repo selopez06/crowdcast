@@ -25,3 +25,8 @@ show_time               time show starts                        float       0-24
 pct_sold                fraction of tickets sold                float       0-1                     tickets sold / venu capactiy
 tickets_sold            # of tickets sold                       int         0-venu_capctiy          raw data
     """
+
+import pandas as pd
+df = pd.read_csv("synthetic_shows.csv")
+
+
