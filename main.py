@@ -1,17 +1,26 @@
-# This is a sample Python script.
-
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
-
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
-
-
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
-git commit -m "Initial project setup"
+""" always do after work session:
+git add .
+git commit -m "describe what changed"
+git push
+"""
+"""
+plan
+find data - 
+    artist - follower counts, follower locations, top streaming songs, engagement (social media)
+             prev shows, prev tours...
+    venues - capacity, location, booking history, ticket history
+    
+    make a formula that puts all of this together to produce est. # of tickets sold
+    
+    frontend
+    
+Column	Meaning	Type    Realistic range	Real source later
+artist_listeners	    Artist’s total Last.fm listeners	    int 	    5,000 to 1,500,000	    Last.fm API
+venue_capacity	        Max tickets	                            int 	    100 to 2,000	        Venue websites
+ticket_price	        Base ticket price	                    dollars	    $10 to $60	            Ticket pages
+metro_population	    Population of the city’s metro area	    int	        50,000 to 6,500,000	    US Census
+college_students_nearby	Students enrolled within ~25 miles	    int	        0 to 80,000	            College enrollment data (IPEDS)
+is_weekend	            Fri or Sat show?	                    binary      1 = yes, 0 = no	0 or 1	user input
+show_time               before 6pm? after 10pm?                 float       0-24                    user input
+    
+    """
