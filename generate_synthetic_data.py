@@ -15,22 +15,15 @@ How the fake world works (the "secret formula")
 Think like a booking team: a show sells well when there are enough LOCAL FANS
 who are WILLING TO PAY to fill the room.
 
-1. Local fans = artist's listeners x share of the US who live in that metro,
+1. Local fans = artist's listeners * share of the US who live in that metro,
    boosted by college students (students go to more shows).
-2. Demand = local fans x how many of them actually buy a ticket, adjusted for:
+2. Demand = local fans * how many of them actually buy a ticket, adjusted for:
      - ticket price   (higher price = fewer buyers)
      - weekend        (Fri/Sat shows draw ~15% more buyers)
      - show time      (very early or very late starts hurt)
-3. % sold = how much of the room that demand fills. It curves toward 100%
-   (a sellout) instead of going past it.
+3. % sold = how much of the venue that demand fills. stops at sellout (100%)
 4. Noise: real shows have luck (weather, a competing event, a viral TikTok),
    so every show gets a random bump up or down.
-
-The relationships are tangled on purpose, like real life:
-  - Bigger artists get booked into bigger rooms (so capacity and listeners move together)
-  - Bigger artists charge more (so price and listeners move together)
-That makes it harder for a model to tell which factor really matters, which is
-a real problem you will face with real data too.
 
 To regenerate the CSV: run this file. The random "seed" makes the output
 identical every time, so results are reproducible.
@@ -79,6 +72,7 @@ CITIES = [
     ("Richmond", "VA", 1_300_000, 35_000),
     ("Oxford", "MS", 60_000, 20_000),
 ]
+#puts info into table
 cities = pd.DataFrame(CITIES, columns=["city", "state", "metro_population",
                                        "college_students_nearby"])
 
