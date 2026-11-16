@@ -107,9 +107,10 @@ I am vibe coding, but I want to understand every line. So:
 - [x] Data dictionary with target column (in `main.py`)
 - [x] Dataset search: no public small-venue % sold data; switched to synthetic
 - [x] Synthetic dataset generated and loaded (mean pct_sold 0.70, left-skewed)
-- [ ] Train baseline linear regression
-- [ ] Train random forest and gradient boosting, compare to baseline
-- [ ] Pick 1 to 3 models with reasons for Brigham
+- [x] Train baseline linear regression (`train_models.ipynb`; needs StandardScaler or the weights come out wrong)
+- [x] Train random forest and gradient boosting, compare to baseline (synthetic: GB MAE 8.8, RF 9.2, linear 17.6)
+- [x] Pick 1 to 3 models with reasons for Brigham (GB main, RF backup, linear baseline; all 5 answer key rules recovered)
+- [ ] Fix model caveats: clip predictions at 1.0, group split by artist, tune settings
 - [ ] Messy version of the data for cleaning practice
 - [ ] Look for real data / API features (Last.fm)
 - [ ] Demo program: artist in, ranked cities out, with main factors
