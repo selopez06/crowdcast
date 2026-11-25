@@ -1,0 +1,10 @@
+[
+  "artist_listeners",
+  "venue_capacity",
+  "ticket_price",
+  "is_weekend",
+  "metro_population",
+  "metro_college_students",
+  "market_tickets_sold",
+  "listeners_per_seat"
+]

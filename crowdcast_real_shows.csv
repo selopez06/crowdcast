@@ -1,0 +1,194 @@
+show_id,artist,venue,city,state,region,date,num_shows,tickets_sold,venue_capacity,pct_sold,ticket_price,artist_listeners,metro_population,metro_college_students,market_tickets_sold,is_weekend,data_source,source_url,capacity_source,notes
+1,El Alfa,Rosemont (Ill.) Theatre,Rosemont,IL,Other US,2023-12-15,1,4055,4400,0.9216,115.54,24265629,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/01/04/hot-tickets-january-4-2024/,https://en.wikipedia.org/wiki/Rosemont_Theatre,
+2,Carrie Underwood,The Theatre at Resorts World,Las Vegas,NV,Other US,2023-12-13,3,9208,5000,0.6139,150.63,9363160,2398871,127335,3902147,1,pollstar_top_shows,https://news.pollstar.com/2024/01/11/hot-tickets-january-11-2024/,https://en.wikipedia.org/wiki/Resorts_World_Theatre,
+3,Gov’t Mule,Beacon Theatre,New York,NY,Other US,2023-12-30,2,5227,2894,0.9031,69.55,,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/01/11/hot-tickets-january-11-2024/,https://en.wikipedia.org/wiki/Beacon_Theatre_(New_York_City),not on kworb list (under ~500k listeners)
+4,Mt. Joy,The Salt Shed,Chicago,IL,Other US,2023-12-28,4,13200,3600,0.9167,51.73,5853643,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/01/18/hot-tickets-january-18-2024/,https://en.wikipedia.org/wiki/The_Salt_Shed,
+5,Mannheim Steamroller,Orpheum Theater,Omaha,NE,Other US,2023-12-22,3,6979,2600,0.8947,49.38,,1001186,63178,823337,1,pollstar_top_shows,https://news.pollstar.com/2024/01/25/hot-tickets-january-25-2024/,https://en.wikipedia.org/wiki/Orpheum_Theatre_(Omaha),not on kworb list (under ~500k listeners)
+6,The String Cheese Incident,Fox Theater,Oakland,CA,Other US,2023-12-29,3,5977,2800,0.7115,82.27,,4648486,319003,3291183,1,pollstar_top_shows,https://news.pollstar.com/2024/01/25/hot-tickets-january-25-2024/,https://en.wikipedia.org/wiki/Fox_Oakland_Theatre,not on kworb list (under ~500k listeners)
+7,Umphrey’s McGee,Riviera Theatre,Chicago,IL,Other US,2023-12-29,3,5376,2500,0.7168,54.04,,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/01/25/hot-tickets-january-25-2024/,https://en.wikipedia.org/wiki/Riviera_Theatre,not on kworb list (under ~500k listeners)
+8,Lauren Daigle,Beacon Theatre,New York,NY,Other US,2023-12-18,2,4910,2894,0.8483,62.87,5552089,19940274,1323556,9623396,0,pollstar_top_shows,https://news.pollstar.com/2024/01/25/hot-tickets-january-25-2024/,https://en.wikipedia.org/wiki/Beacon_Theatre_(New_York_City),
+9,Black Pumas,The Salt Shed,Chicago,IL,Other US,2024-01-25,3,9657,3600,0.8942,64.48,3790128,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/02/08/hot-tickets-february-8-2024/,https://en.wikipedia.org/wiki/The_Salt_Shed,
+10,Mitski,Kings Theatre,Brooklyn,NY,Other US,2024-02-26,3,9061,3250,0.9293,79.76,20741244,19940274,1323556,9623396,0,pollstar_top_shows,https://news.pollstar.com/2024/03/21/hot-tickets-march-21-2024/,https://en.wikipedia.org/wiki/Kings_Theatre_(Brooklyn),
+11,Jason Isbell & The 400 Unit,The Salt Shed,Chicago,IL,Other US,2024-02-29,2,6690,3600,0.9292,70.91,747340,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/03/21/hot-tickets-march-21-2024/,https://en.wikipedia.org/wiki/The_Salt_Shed,
+12,Carrie Underwood,The Theatre at Resorts World,Las Vegas,NV,Other US,2024-03-06,6,19913,5000,0.6638,127.71,9363160,2398871,127335,3902147,1,pollstar_top_shows,https://news.pollstar.com/2024/03/28/hot-tickets-march-28-2024/,https://en.wikipedia.org/wiki/Resorts_World_Theatre,
+13,Tedeschi Trucks Band,Beacon Theatre,New York,NY,Other US,2024-02-29,3,8307,2894,0.9568,93.41,884615,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/03/28/hot-tickets-march-28-2024/,https://en.wikipedia.org/wiki/Beacon_Theatre_(New_York_City),
+14,Mitski,Auditorium Theatre,Chicago,IL,Other US,2024-03-21,4,14956,3875,0.9649,59.06,20741244,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/04/11/hot-tickets-april-11-2024/,https://en.wikipedia.org/wiki/Auditorium_Theatre,
+15,Goose,Fox Theatre,Atlanta,GA,Southeast,2024-06-20,3,12795,4665,0.9143,73.54,,6409047,415331,2578327,1,pollstar_top_shows,https://news.pollstar.com/2024/07/11/top-shows-july-11-2024/,https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta),not on kworb list (under ~500k listeners)
+16,Wilco,Beacon Theatre,New York,NY,Other US,2024-06-21,3,8047,2894,0.9269,102.65,2419282,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/07/11/top-shows-july-11-2024/,https://en.wikipedia.org/wiki/Beacon_Theatre_(New_York_City),
+17,Brothers Osborne,The Salt Shed – Outdoor,Chicago,IL,Other US,2024-06-22,1,5238,5000,1.0476,57.18,3163810,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/07/18/top-shows-july-18-2024/,https://en.wikipedia.org/wiki/The_Salt_Shed,sold slightly above listed capacity (standing room or config)
+18,Ludacris,Fraze Pavilion for the Performing Arts,Kettering,OH,Other US,2024-07-18,1,4383,4300,1.0193,54.04,9312561,821740,50944,,0,pollstar_top_shows,https://news.pollstar.com/2024/08/01/top-shows-august-1-2024/,https://en.wikipedia.org/wiki/Fraze_Pavilion,sold slightly above listed capacity (standing room or config)
+19,Dark Star Orchestra,Stone Pony Summer Stage,Asbury Park,NJ,Other US,2024-07-21,1,4374,4500,0.972,37.54,,19940274,1323556,9623396,0,pollstar_top_shows,https://news.pollstar.com/2024/08/01/top-shows-august-1-2024/,https://en.wikipedia.org/wiki/The_Stone_Pony,not on kworb list (under ~500k listeners)
+20,The Marías,Fox Theater,Oakland,CA,Other US,2024-07-16,2,5957,2800,1.0637,53.47,32457508,4648486,319003,3291183,0,pollstar_top_shows,https://news.pollstar.com/2024/08/08/top-shows-august-8-2024/,https://en.wikipedia.org/wiki/Fox_Oakland_Theatre,sold slightly above listed capacity (standing room or config)
+21,Fantasia,Theater at MGM National Harbor,Oxon Hill,MD,Other US,2024-07-27,2,5800,3000,0.9667,132.86,2789583,6437907,451987,3626771,1,pollstar_top_shows,https://news.pollstar.com/2024/08/08/top-shows-august-8-2024/,https://en.wikipedia.org/wiki/MGM_National_Harbor,
+22,O.A.R.,The Rooftop at Pier 17,New York,NY,Other US,2024-07-25,2,7150,3500,1.0214,60.71,1228749,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/08/15/top-shows-august-15-2024/,https://en.wikipedia.org/wiki/South_Street_Seaport,sold slightly above listed capacity (standing room or config)
+23,Two Door Cinema Club,The Rooftop at Pier 17,New York,NY,Other US,2024-07-23,2,7004,3500,1.0006,61.51,9037200,19940274,1323556,9623396,0,pollstar_top_shows,https://news.pollstar.com/2024/08/15/top-shows-august-15-2024/,https://en.wikipedia.org/wiki/South_Street_Seaport,sold slightly above listed capacity (standing room or config)
+24,Robert Plant / Alison Krauss,KettleHouse Amphitheater,Bonner,MT,Other US,2024-08-08,2,7427,4000,0.9284,83.59,,126608,9835,215812,1,pollstar_top_shows,https://news.pollstar.com/2024/09/05/top-shows-september-5-2024/,https://news.pollstar.com/?p=260645,co-bill; left blank
+25,Mitski,Fox Theatre,Atlanta,GA,Southeast,2024-09-06,3,11192,4665,0.7997,105.48,20741244,6409047,415331,2578327,1,pollstar_top_shows,https://news.pollstar.com/2024/09/19/top-shows-september-19-2024/,https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta),
+26,Joe Russo’s Almost Dead,The Rooftop at Pier 17,New York,NY,Other US,2024-09-06,2,6999,3500,0.9999,71.9,,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/09/19/top-shows-september-19-2024/,https://en.wikipedia.org/wiki/South_Street_Seaport,not on kworb list (under ~500k listeners)
+27,mike.,The Rooftop at Pier 17,New York,NY,Other US,2024-08-22,2,6354,3500,0.9077,48.99,,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/09/19/top-shows-september-19-2024/,https://en.wikipedia.org/wiki/South_Street_Seaport,name matches several Spotify artists; left blank
+28,The Avett Brothers,MegaCorp Pavilion,Newport,KY,Southeast,2024-08-24,1,5682,5500,1.0331,61.69,1614280,2304804,141398,706877,1,pollstar_top_shows,https://news.pollstar.com/2024/09/19/top-shows-september-19-2024/,https://en.wikipedia.org/wiki/MegaCorp_Pavilion,sold slightly above listed capacity (standing room or config)
+29,Goose,The Salt Shed – Outdoor,Chicago,IL,Other US,2024-09-11,3,14508,5000,0.9672,65.3,,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/09/26/top-shows-september-26-2024/,https://en.wikipedia.org/wiki/The_Salt_Shed,not on kworb list (under ~500k listeners)
+30,Luis Miguel,The Colosseum at Caesars Palace,Las Vegas,NV,Other US,2024-09-12,3,12218,4100,0.9933,353.58,23113756,2398871,127335,3902147,1,pollstar_top_shows,https://news.pollstar.com/2024/09/26/top-shows-september-26-2024/,https://en.wikipedia.org/wiki/The_Colosseum_at_Caesars_Palace,
+31,Flor Bertotti,James L. Knight Center,Miami,FL,Southeast,2024-09-07,2,4712,4569,0.5156,94.79,,6457988,409209,1582794,1,pollstar_top_shows,https://news.pollstar.com/2024/09/26/top-shows-september-26-2024/,https://en.wikipedia.org/wiki/Knight_Center_Complex,not on kworb list (under ~500k listeners)
+32,Barry Manilow,The International Theater at The Westgate,Las Vegas,NV,Other US,2024-09-12,6,7700,1607,0.7986,118.13,4102036,2398871,127335,3902147,1,pollstar_top_shows,https://news.pollstar.com/2024/10/03/top-shows-october-3-2024/,https://en.wikipedia.org/wiki/Westgate_Las_Vegas,
+33,"Jane’s Addiction, Love and Rockets",The Rooftop at Pier 17,New York,NY,Other US,2024-09-10,2,6998,3500,0.9997,72.93,1436545,19940274,1323556,9623396,0,pollstar_top_shows,https://news.pollstar.com/2024/10/03/top-shows-october-3-2024/,https://en.wikipedia.org/wiki/South_Street_Seaport,listeners are for headliner Jane’s Addiction
+34,Pulp,Kings Theatre,Brooklyn,NY,Other US,2024-09-13,2,6736,3250,1.0363,93.08,2577626,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/10/03/top-shows-october-3-2024/,https://en.wikipedia.org/wiki/Kings_Theatre_(Brooklyn),sold slightly above listed capacity (standing room or config)
+35,Remi Wolf,Kings Theatre,Brooklyn,NY,Other US,2024-09-30,3,10105,3250,1.0364,44.9,7436740,19940274,1323556,9623396,0,pollstar_top_shows,https://news.pollstar.com/2024/10/17/top-shows-october-17-2024/,https://en.wikipedia.org/wiki/Kings_Theatre_(Brooklyn),sold slightly above listed capacity (standing room or config)
+36,Rex Orange County,Beacon Theatre,New York,NY,Other US,2024-10-11,5,12015,2894,0.8303,65.27,21958238,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/10/31/top-shows-october-31-2024/,https://en.wikipedia.org/wiki/Beacon_Theatre_(New_York_City),
+37,Clairo,The Salt Shed,Chicago,IL,Other US,2024-10-16,2,6580,3600,0.9139,89.02,20157333,9406924,606953,4226636,0,pollstar_top_shows,https://news.pollstar.com/2024/11/07/top-shows-november-7-2024/,https://en.wikipedia.org/wiki/The_Salt_Shed,
+38,Still Woozy,The Rooftop at Pier 17,New York,NY,Other US,2024-10-24,2,7054,3500,1.0077,60.62,2821483,19940274,1323556,9623396,1,pollstar_top_shows,https://news.pollstar.com/2024/11/21/top-shows-november-21-2024/,https://en.wikipedia.org/wiki/South_Street_Seaport,sold slightly above listed capacity (standing room or config)
+39,Sting,Auditorium Theatre,Chicago,IL,Other US,2024-10-28,4,14493,3875,0.935,159.24,16405845,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/11/26/top-shows-november-26-2024/,https://en.wikipedia.org/wiki/Auditorium_Theatre,
+40,Sting,The Wiltern,Los Angeles,CA,Other US,2024-11-12,5,8837,1850,0.9554,218.37,16405845,12927614,1017934,4719798,1,pollstar_top_shows,https://news.pollstar.com/2024/11/26/top-shows-november-26-2024/,https://en.wikipedia.org/wiki/Pellissier_Building_and_Wiltern_Theatre,
+41,Clairo,Fox Theatre,Atlanta,GA,Southeast,2024-11-07,2,7524,4665,0.8064,71.25,20157333,6409047,415331,2578327,1,pollstar_top_shows,https://news.pollstar.com/2024/11/26/top-shows-november-26-2024/,https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta),
+42,Tedeschi Trucks Band,Fox Theatre,Atlanta,GA,Southeast,2024-11-15,2,7033,4665,0.7538,98.26,884615,6409047,415331,2578327,1,pollstar_top_shows,https://news.pollstar.com/2024/12/05/top-shows-december-5-2024/,https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta),
+43,Brett Eldredge,Chicago Theatre,Chicago,IL,Other US,2024-12-06,3,9707,3600,0.8988,99.71,3587088,9406924,606953,4226636,1,pollstar_top_shows,https://news.pollstar.com/2024/12/19/top-shows-december-19-2024/,https://en.wikipedia.org/wiki/Chicago_Theatre,
+44,SYN-001,,Tallahassee,FL,Southeast,,1,140,140,1.0,35.12,1200117,399098,62477,,1,synthetic,,,synthetic show; city columns are real
+45,SYN-002,,Lexington,KY,Southeast,,1,468,1450,0.3228,18.64,32322,533366,50653,537848,1,synthetic,,,synthetic show; city columns are real
+46,SYN-003,,Jacksonville,FL,Southeast,,1,171,610,0.2803,26.27,443467,1760548,96391,783737,0,synthetic,,,synthetic show; city columns are real
+47,SYN-004,,Memphis,TN,Southeast,,1,196,580,0.3379,38.48,1745804,1337653,64605,141879,1,synthetic,,,synthetic show; city columns are real
+48,SYN-005,,Savannah,GA,Southeast,,1,164,230,0.713,22.89,65665,431589,31353,156318,0,synthetic,,,synthetic show; city columns are real
+49,SYN-006,,Nashville,TN,Southeast,,1,227,1270,0.1787,28.43,560697,2151715,113793,1851805,0,synthetic,,,synthetic show; city columns are real
+50,SYN-007,,Knoxville,TN,Southeast,,1,52,130,0.4,24.71,100937,957376,61362,397961,0,synthetic,,,synthetic show; city columns are real
+51,SYN-008,,Columbia,SC,Southeast,,1,394,830,0.4747,12.72,25758,871176,65416,131695,1,synthetic,,,synthetic show; city columns are real
+52,SYN-009,,Charleston,SC,Southeast,,1,283,1340,0.2112,24.74,163136,869940,44830,271803,0,synthetic,,,synthetic show; city columns are real
+53,SYN-010,,Nashville,TN,Southeast,,1,47,190,0.2474,14.77,87342,2151715,113793,1851805,0,synthetic,,,synthetic show; city columns are real
+54,SYN-011,,Durham,NC,Southeast,,1,500,500,1.0,17.34,77280,620522,68804,1057695,0,synthetic,,,synthetic show; city columns are real
+55,SYN-012,,Louisville,KY,Southeast,,1,231,530,0.4358,32.4,876382,1396762,68868,240729,0,synthetic,,,synthetic show; city columns are real
+56,SYN-013,,Spartanburg,SC,Southeast,,1,261,1120,0.233,30.18,183231,395934,18747,822100,1,synthetic,,,synthetic show; city columns are real
+57,SYN-014,,Louisville,KY,Southeast,,1,176,260,0.6769,36.57,745989,1396762,68868,240729,1,synthetic,,,synthetic show; city columns are real
+58,SYN-015,,Atlanta,GA,Southeast,,1,93,150,0.62,33.32,1223119,6409047,415331,2578327,0,synthetic,,,synthetic show; city columns are real
+59,SYN-016,,Orlando,FL,Southeast,,1,170,330,0.5152,15.7,67134,2940513,216159,1364509,0,synthetic,,,synthetic show; city columns are real
+60,SYN-017,,Spartanburg,SC,Southeast,,1,112,1320,0.0848,12.98,46508,395934,18747,822100,1,synthetic,,,synthetic show; city columns are real
+61,SYN-018,,Knoxville,TN,Southeast,,1,263,310,0.8484,52.38,4894060,957376,61362,397961,0,synthetic,,,synthetic show; city columns are real
+62,SYN-019,,Greenville,SC,Southeast,,1,36,770,0.0468,15.35,37645,996680,69420,822100,0,synthetic,,,synthetic show; city columns are real
+63,SYN-020,,Savannah,GA,Southeast,,1,63,140,0.45,36.25,220582,431589,31353,156318,0,synthetic,,,synthetic show; city columns are real
+64,SYN-021,,Atlanta,GA,Southeast,,1,1788,1840,0.9717,40.52,1343289,6409047,415331,2578327,0,synthetic,,,synthetic show; city columns are real
+65,SYN-022,,Tallahassee,FL,Southeast,,1,460,460,1.0,25.57,59980,399098,62477,,1,synthetic,,,synthetic show; city columns are real
+66,SYN-023,,Jacksonville,FL,Southeast,,1,1145,1570,0.7293,33.58,546088,1760548,96391,783737,0,synthetic,,,synthetic show; city columns are real
+67,SYN-024,,Athens,GA,Southeast,,1,183,200,0.915,27.5,75618,221801,37454,,0,synthetic,,,synthetic show; city columns are real
+68,SYN-025,,Asheville,NC,Southeast,,1,128,1870,0.0684,19.52,378815,422333,22062,822100,1,synthetic,,,synthetic show; city columns are real
+69,SYN-026,,Durham,NC,Southeast,,1,220,220,1.0,38.88,2472134,620522,68804,1057695,1,synthetic,,,synthetic show; city columns are real
+70,SYN-027,,Lexington,KY,Southeast,,1,390,790,0.4937,29.77,1024799,533366,50653,537848,1,synthetic,,,synthetic show; city columns are real
+71,SYN-028,,Jacksonville,FL,Southeast,,1,238,390,0.6103,26.69,78612,1760548,96391,783737,1,synthetic,,,synthetic show; city columns are real
+72,SYN-029,,Orlando,FL,Southeast,,1,190,190,1.0,15.76,29598,2940513,216159,1364509,0,synthetic,,,synthetic show; city columns are real
+73,SYN-030,,Savannah,GA,Southeast,,1,100,120,0.8333,19.56,74430,431589,31353,156318,0,synthetic,,,synthetic show; city columns are real
+74,SYN-031,,Orlando,FL,Southeast,,1,310,560,0.5536,16.76,76510,2940513,216159,1364509,0,synthetic,,,synthetic show; city columns are real
+75,SYN-032,,Richmond,VA,Southeast,,1,58,360,0.1611,23.01,207370,1368219,84865,338806,0,synthetic,,,synthetic show; city columns are real
+76,SYN-033,,Tallahassee,FL,Southeast,,1,92,130,0.7077,26.51,184710,399098,62477,,1,synthetic,,,synthetic show; city columns are real
+77,SYN-034,,Columbia,SC,Southeast,,1,343,500,0.686,10,43368,871176,65416,131695,1,synthetic,,,synthetic show; city columns are real
+78,SYN-035,,Asheville,NC,Southeast,,1,380,380,1.0,58.47,2325377,422333,22062,822100,0,synthetic,,,synthetic show; city columns are real
+79,SYN-036,,Greenville,SC,Southeast,,1,1820,1820,1.0,42.13,3329679,996680,69420,822100,0,synthetic,,,synthetic show; city columns are real
+80,SYN-037,,Columbia,SC,Southeast,,1,1133,1330,0.8519,43.94,2917654,871176,65416,131695,1,synthetic,,,synthetic show; city columns are real
+81,SYN-038,,Memphis,TN,Southeast,,1,73,240,0.3042,33.88,936299,1337653,64605,141879,0,synthetic,,,synthetic show; city columns are real
+82,SYN-039,,Birmingham,AL,Southeast,,1,68,160,0.425,13.95,102924,1192583,64870,570585,0,synthetic,,,synthetic show; city columns are real
+83,SYN-040,,Lexington,KY,Southeast,,1,55,260,0.2115,19.9,26379,533366,50653,537848,0,synthetic,,,synthetic show; city columns are real
+84,SYN-041,,Spartanburg,SC,Southeast,,1,175,1780,0.0983,10,31126,395934,18747,822100,1,synthetic,,,synthetic show; city columns are real
+85,SYN-042,,Charleston,SC,Southeast,,1,315,340,0.9265,37.59,3621771,869940,44830,271803,0,synthetic,,,synthetic show; city columns are real
+86,SYN-043,,Asheville,NC,Southeast,,1,191,350,0.5457,32.51,501927,422333,22062,822100,0,synthetic,,,synthetic show; city columns are real
+87,SYN-044,,Louisville,KY,Southeast,,1,87,260,0.3346,15.59,86687,1396762,68868,240729,1,synthetic,,,synthetic show; city columns are real
+88,SYN-045,,New Orleans,LA,Southeast,,1,243,1650,0.1473,10,21055,966230,57079,148125,0,synthetic,,,synthetic show; city columns are real
+89,SYN-046,,Tampa,FL,Southeast,,1,30,190,0.1579,28.67,86489,3424560,186782,1843671,0,synthetic,,,synthetic show; city columns are real
+90,SYN-047,,Nashville,TN,Southeast,,1,230,230,1.0,19.02,224786,2151715,113793,1851805,0,synthetic,,,synthetic show; city columns are real
+91,SYN-048,,Tallahassee,FL,Southeast,,1,359,490,0.7327,33.77,798961,399098,62477,,0,synthetic,,,synthetic show; city columns are real
+92,SYN-049,,Raleigh,NC,Southeast,,1,220,220,1.0,40.33,2719616,1562009,102147,1057695,0,synthetic,,,synthetic show; city columns are real
+93,SYN-050,,Columbia,SC,Southeast,,1,669,860,0.7779,17.25,61552,871176,65416,131695,0,synthetic,,,synthetic show; city columns are real
+94,SYN-051,,Spartanburg,SC,Southeast,,1,103,130,0.7923,34.49,207366,395934,18747,822100,1,synthetic,,,synthetic show; city columns are real
+95,SYN-052,,Tallahassee,FL,Southeast,,1,201,1880,0.1069,14.53,48808,399098,62477,,1,synthetic,,,synthetic show; city columns are real
+96,SYN-053,,Charlotte,NC,Southeast,,1,126,130,0.9692,26.49,2622202,2883370,157301,1216064,0,synthetic,,,synthetic show; city columns are real
+97,SYN-054,,Orlando,FL,Southeast,,1,520,520,1.0,15.16,214601,2940513,216159,1364509,1,synthetic,,,synthetic show; city columns are real
+98,SYN-055,,Spartanburg,SC,Southeast,,1,970,1480,0.6554,26.38,63794,395934,18747,822100,1,synthetic,,,synthetic show; city columns are real
+99,SYN-056,,Chattanooga,TN,Southeast,,1,1461,1850,0.7897,33.86,1253811,588763,32765,101433,0,synthetic,,,synthetic show; city columns are real
+100,SYN-057,,Durham,NC,Southeast,,1,1337,1400,0.955,10,22933,620522,68804,1057695,0,synthetic,,,synthetic show; city columns are real
+101,SYN-058,,Richmond,VA,Southeast,,1,811,1330,0.6098,36.0,1758564,1368219,84865,338806,1,synthetic,,,synthetic show; city columns are real
+102,SYN-059,,Spartanburg,SC,Southeast,,1,425,1310,0.3244,13.44,68298,395934,18747,822100,0,synthetic,,,synthetic show; city columns are real
+103,SYN-060,,Charleston,SC,Southeast,,1,190,190,1.0,30.59,765155,869940,44830,271803,1,synthetic,,,synthetic show; city columns are real
+104,SYN-061,,New Orleans,LA,Southeast,,1,196,230,0.8522,37.84,690660,966230,57079,148125,1,synthetic,,,synthetic show; city columns are real
+105,SYN-062,,Greenville,SC,Southeast,,1,140,140,1.0,44.51,4246121,996680,69420,822100,1,synthetic,,,synthetic show; city columns are real
+106,SYN-063,,Charlotte,NC,Southeast,,1,595,600,0.9917,10,134886,2883370,157301,1216064,0,synthetic,,,synthetic show; city columns are real
+107,SYN-064,,Charlotte,NC,Southeast,,1,274,320,0.8562,28.5,482673,2883370,157301,1216064,1,synthetic,,,synthetic show; city columns are real
+108,SYN-065,,Tampa,FL,Southeast,,1,780,780,1.0,41.14,3595212,3424560,186782,1843671,0,synthetic,,,synthetic show; city columns are real
+109,SYN-066,,Richmond,VA,Southeast,,1,1580,1580,1.0,39.06,624193,1368219,84865,338806,0,synthetic,,,synthetic show; city columns are real
+110,SYN-067,,Jacksonville,FL,Southeast,,1,244,250,0.976,22.87,190691,1760548,96391,783737,1,synthetic,,,synthetic show; city columns are real
+111,SYN-068,,Chattanooga,TN,Southeast,,1,638,730,0.874,26.49,162254,588763,32765,101433,0,synthetic,,,synthetic show; city columns are real
+112,SYN-069,,Knoxville,TN,Southeast,,1,300,520,0.5769,10,20044,957376,61362,397961,1,synthetic,,,synthetic show; city columns are real
+113,SYN-070,,Tallahassee,FL,Southeast,,1,198,260,0.7615,14.08,229301,399098,62477,,0,synthetic,,,synthetic show; city columns are real
+114,SYN-071,,Lexington,KY,Southeast,,1,48,170,0.2824,10.8,31942,533366,50653,537848,0,synthetic,,,synthetic show; city columns are real
+115,SYN-072,,New Orleans,LA,Southeast,,1,139,200,0.695,22.04,111018,966230,57079,148125,0,synthetic,,,synthetic show; city columns are real
+116,SYN-073,,Birmingham,AL,Southeast,,1,245,620,0.3952,40.04,1392583,1192583,64870,570585,0,synthetic,,,synthetic show; city columns are real
+117,SYN-074,,Louisville,KY,Southeast,,1,483,810,0.5963,25.87,306560,1396762,68868,240729,1,synthetic,,,synthetic show; city columns are real
+118,SYN-075,,New Orleans,LA,Southeast,,1,1320,1320,1.0,39.59,2656577,966230,57079,148125,0,synthetic,,,synthetic show; city columns are real
+119,SYN-076,,Louisville,KY,Southeast,,1,75,470,0.1596,17.28,26390,1396762,68868,240729,1,synthetic,,,synthetic show; city columns are real
+120,SYN-077,,Memphis,TN,Southeast,,1,419,740,0.5662,52.45,4676671,1337653,64605,141879,0,synthetic,,,synthetic show; city columns are real
+121,SYN-078,,Gainesville,FL,Southeast,,1,849,1150,0.7383,43.1,2754489,360881,67260,,1,synthetic,,,synthetic show; city columns are real
+122,SYN-079,,Durham,NC,Southeast,,1,930,930,1.0,25.81,274960,620522,68804,1057695,1,synthetic,,,synthetic show; city columns are real
+123,SYN-080,,New Orleans,LA,Southeast,,1,896,1030,0.8699,17.13,290445,966230,57079,148125,1,synthetic,,,synthetic show; city columns are real
+124,SYN-081,,Charleston,SC,Southeast,,1,181,230,0.787,24.01,116862,869940,44830,271803,0,synthetic,,,synthetic show; city columns are real
+125,SYN-082,,Louisville,KY,Southeast,,1,160,160,1.0,14.89,65174,1396762,68868,240729,1,synthetic,,,synthetic show; city columns are real
+126,SYN-083,,Spartanburg,SC,Southeast,,1,73,190,0.3842,16.1,203474,395934,18747,822100,0,synthetic,,,synthetic show; city columns are real
+127,SYN-084,,New Orleans,LA,Southeast,,1,533,560,0.9518,23.93,278483,966230,57079,148125,0,synthetic,,,synthetic show; city columns are real
+128,SYN-085,,Chattanooga,TN,Southeast,,1,221,500,0.442,38.7,1155150,588763,32765,101433,0,synthetic,,,synthetic show; city columns are real
+129,SYN-086,,Atlanta,GA,Southeast,,1,81,370,0.2189,10.21,23476,6409047,415331,2578327,1,synthetic,,,synthetic show; city columns are real
+130,SYN-087,,Durham,NC,Southeast,,1,858,1240,0.6919,25.68,3206532,620522,68804,1057695,0,synthetic,,,synthetic show; city columns are real
+131,SYN-088,,Orlando,FL,Southeast,,1,327,540,0.6056,17.17,23228,2940513,216159,1364509,0,synthetic,,,synthetic show; city columns are real
+132,SYN-089,,Spartanburg,SC,Southeast,,1,220,220,1.0,14.97,121899,395934,18747,822100,0,synthetic,,,synthetic show; city columns are real
+133,SYN-090,,Atlanta,GA,Southeast,,1,917,950,0.9653,36.97,1976671,6409047,415331,2578327,1,synthetic,,,synthetic show; city columns are real
+134,SYN-091,,Tampa,FL,Southeast,,1,120,120,1.0,53.08,3834213,3424560,186782,1843671,1,synthetic,,,synthetic show; city columns are real
+135,SYN-092,,Spartanburg,SC,Southeast,,1,872,960,0.9083,42.75,3785663,395934,18747,822100,1,synthetic,,,synthetic show; city columns are real
+136,SYN-093,,Raleigh,NC,Southeast,,1,188,410,0.4585,10.79,37612,1562009,102147,1057695,0,synthetic,,,synthetic show; city columns are real
+137,SYN-094,,Nashville,TN,Southeast,,1,170,170,1.0,37.82,571706,2151715,113793,1851805,0,synthetic,,,synthetic show; city columns are real
+138,SYN-095,,Athens,GA,Southeast,,1,11,140,0.0786,10,23046,221801,37454,,1,synthetic,,,synthetic show; city columns are real
+139,SYN-096,,Knoxville,TN,Southeast,,1,205,1680,0.122,19.88,59787,957376,61362,397961,0,synthetic,,,synthetic show; city columns are real
+140,SYN-097,,Louisville,KY,Southeast,,1,1010,1010,1.0,48.95,2187671,1396762,68868,240729,0,synthetic,,,synthetic show; city columns are real
+141,SYN-098,,Spartanburg,SC,Southeast,,1,202,280,0.7214,18.85,212938,395934,18747,822100,1,synthetic,,,synthetic show; city columns are real
+142,SYN-099,,Chattanooga,TN,Southeast,,1,60,1170,0.0513,10,35818,588763,32765,101433,0,synthetic,,,synthetic show; city columns are real
+143,SYN-100,,Louisville,KY,Southeast,,1,33,160,0.2062,12.21,52892,1396762,68868,240729,0,synthetic,,,synthetic show; city columns are real
+144,SYN-101,,Tampa,FL,Southeast,,1,351,1020,0.3441,20.95,260477,3424560,186782,1843671,0,synthetic,,,synthetic show; city columns are real
+145,SYN-102,,Charleston,SC,Southeast,,1,697,1200,0.5808,14.75,32273,869940,44830,271803,0,synthetic,,,synthetic show; city columns are real
+146,SYN-103,,Gainesville,FL,Southeast,,1,721,740,0.9743,18.53,128141,360881,67260,,0,synthetic,,,synthetic show; city columns are real
+147,SYN-104,,Nashville,TN,Southeast,,1,204,1090,0.1872,20.34,130961,2151715,113793,1851805,0,synthetic,,,synthetic show; city columns are real
+148,SYN-105,,Greenville,SC,Southeast,,1,390,470,0.8298,11.14,57434,996680,69420,822100,1,synthetic,,,synthetic show; city columns are real
+149,SYN-106,,Charleston,SC,Southeast,,1,351,790,0.4443,31.29,707728,869940,44830,271803,0,synthetic,,,synthetic show; city columns are real
+150,SYN-107,,Charleston,SC,Southeast,,1,292,340,0.8588,13.82,76641,869940,44830,271803,0,synthetic,,,synthetic show; city columns are real
+151,SYN-108,,Nashville,TN,Southeast,,1,241,360,0.6694,32.07,1229527,2151715,113793,1851805,1,synthetic,,,synthetic show; city columns are real
+152,SYN-109,,Atlanta,GA,Southeast,,1,42,200,0.21,32.1,1073066,6409047,415331,2578327,1,synthetic,,,synthetic show; city columns are real
+153,SYN-110,,Louisville,KY,Southeast,,1,6,170,0.0353,15.61,66055,1396762,68868,240729,0,synthetic,,,synthetic show; city columns are real
+154,SYN-111,,Jacksonville,FL,Southeast,,1,600,600,1.0,38.59,4489889,1760548,96391,783737,0,synthetic,,,synthetic show; city columns are real
+155,SYN-112,,Athens,GA,Southeast,,1,97,100,0.97,34.89,381815,221801,37454,,1,synthetic,,,synthetic show; city columns are real
+156,SYN-113,,Louisville,KY,Southeast,,1,903,1690,0.5343,31.11,677022,1396762,68868,240729,0,synthetic,,,synthetic show; city columns are real
+157,SYN-114,,Athens,GA,Southeast,,1,410,410,1.0,38.21,227639,221801,37454,,1,synthetic,,,synthetic show; city columns are real
+158,SYN-115,,Birmingham,AL,Southeast,,1,37,140,0.2643,10,28689,1192583,64870,570585,0,synthetic,,,synthetic show; city columns are real
+159,SYN-116,,Raleigh,NC,Southeast,,1,151,160,0.9437,31.21,447389,1562009,102147,1057695,1,synthetic,,,synthetic show; city columns are real
+160,SYN-117,,New Orleans,LA,Southeast,,1,122,350,0.3486,30.1,537658,966230,57079,148125,0,synthetic,,,synthetic show; city columns are real
+161,SYN-118,,Memphis,TN,Southeast,,1,204,240,0.85,27.01,515558,1337653,64605,141879,1,synthetic,,,synthetic show; city columns are real
+162,SYN-119,,Lexington,KY,Southeast,,1,130,130,1.0,33.72,1349049,533366,50653,537848,0,synthetic,,,synthetic show; city columns are real
+163,SYN-120,,Charleston,SC,Southeast,,1,127,170,0.7471,10,30271,869940,44830,271803,1,synthetic,,,synthetic show; city columns are real
+164,SYN-121,,Athens,GA,Southeast,,1,85,110,0.7727,21.76,98149,221801,37454,,1,synthetic,,,synthetic show; city columns are real
+165,SYN-122,,Charleston,SC,Southeast,,1,165,1590,0.1038,27.27,1549509,869940,44830,271803,0,synthetic,,,synthetic show; city columns are real
+166,SYN-123,,Chattanooga,TN,Southeast,,1,128,140,0.9143,18.14,69200,588763,32765,101433,1,synthetic,,,synthetic show; city columns are real
+167,SYN-124,,Spartanburg,SC,Southeast,,1,75,160,0.4688,16.36,109311,395934,18747,822100,0,synthetic,,,synthetic show; city columns are real
+168,SYN-125,,Charlotte,NC,Southeast,,1,410,410,1.0,19.71,107206,2883370,157301,1216064,1,synthetic,,,synthetic show; city columns are real
+169,SYN-126,,Memphis,TN,Southeast,,1,114,130,0.8769,11.15,24923,1337653,64605,141879,1,synthetic,,,synthetic show; city columns are real
+170,SYN-127,,Asheville,NC,Southeast,,1,160,200,0.8,30.35,827860,422333,22062,822100,0,synthetic,,,synthetic show; city columns are real
+171,SYN-128,,New Orleans,LA,Southeast,,1,123,750,0.164,20.02,88572,966230,57079,148125,1,synthetic,,,synthetic show; city columns are real
+172,SYN-129,,Tallahassee,FL,Southeast,,1,348,380,0.9158,10,92903,399098,62477,,0,synthetic,,,synthetic show; city columns are real
+173,SYN-130,,Asheville,NC,Southeast,,1,317,410,0.7732,26.56,190644,422333,22062,822100,1,synthetic,,,synthetic show; city columns are real
+174,SYN-131,,Chattanooga,TN,Southeast,,1,84,800,0.105,23.24,98210,588763,32765,101433,0,synthetic,,,synthetic show; city columns are real
+175,SYN-132,,Memphis,TN,Southeast,,1,17,130,0.1308,20.96,80587,1337653,64605,141879,1,synthetic,,,synthetic show; city columns are real
+176,SYN-133,,Greenville,SC,Southeast,,1,720,720,1.0,29.79,400070,996680,69420,822100,1,synthetic,,,synthetic show; city columns are real
+177,SYN-134,,New Orleans,LA,Southeast,,1,407,450,0.9044,24.38,229624,966230,57079,148125,1,synthetic,,,synthetic show; city columns are real
+178,SYN-135,,Athens,GA,Southeast,,1,323,370,0.873,40.2,944912,221801,37454,,1,synthetic,,,synthetic show; city columns are real
+179,SYN-136,,Charleston,SC,Southeast,,1,546,840,0.65,17.36,111221,869940,44830,271803,1,synthetic,,,synthetic show; city columns are real
+180,SYN-137,,Charlotte,NC,Southeast,,1,168,400,0.42,10,38256,2883370,157301,1216064,0,synthetic,,,synthetic show; city columns are real
+181,SYN-138,,Jacksonville,FL,Southeast,,1,477,830,0.5747,17.43,198312,1760548,96391,783737,0,synthetic,,,synthetic show; city columns are real
+182,SYN-139,,Raleigh,NC,Southeast,,1,133,320,0.4156,47.23,3247988,1562009,102147,1057695,0,synthetic,,,synthetic show; city columns are real
+183,SYN-140,,Atlanta,GA,Southeast,,1,629,1010,0.6228,37.7,2237997,6409047,415331,2578327,1,synthetic,,,synthetic show; city columns are real
+184,SYN-141,,Greenville,SC,Southeast,,1,125,230,0.5435,27.55,103979,996680,69420,822100,0,synthetic,,,synthetic show; city columns are real
+185,SYN-142,,Raleigh,NC,Southeast,,1,148,380,0.3895,26.41,290035,1562009,102147,1057695,1,synthetic,,,synthetic show; city columns are real
+186,SYN-143,,Savannah,GA,Southeast,,1,1350,1350,1.0,31.46,4496439,431589,31353,156318,1,synthetic,,,synthetic show; city columns are real
+187,SYN-144,,Chattanooga,TN,Southeast,,1,68,110,0.6182,35.66,1221204,588763,32765,101433,0,synthetic,,,synthetic show; city columns are real
+188,SYN-145,,Richmond,VA,Southeast,,1,705,1070,0.6589,33.8,732036,1368219,84865,338806,1,synthetic,,,synthetic show; city columns are real
+189,SYN-146,,Orlando,FL,Southeast,,1,250,270,0.9259,25.57,34809,2940513,216159,1364509,0,synthetic,,,synthetic show; city columns are real
+190,SYN-147,,Greenville,SC,Southeast,,1,709,870,0.8149,27.62,192368,996680,69420,822100,0,synthetic,,,synthetic show; city columns are real
+191,SYN-148,,Atlanta,GA,Southeast,,1,80,280,0.2857,38.94,916418,6409047,415331,2578327,0,synthetic,,,synthetic show; city columns are real
+192,SYN-149,,Tampa,FL,Southeast,,1,25,310,0.0806,21.83,114911,3424560,186782,1843671,0,synthetic,,,synthetic show; city columns are real
+193,SYN-150,,Spartanburg,SC,Southeast,,1,381,640,0.5953,17.75,73113,395934,18747,822100,0,synthetic,,,synthetic show; city columns are real

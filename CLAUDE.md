@@ -56,7 +56,7 @@ I am vibe coding, but I want to understand every line. So:
 
 **The current data is SYNTHETIC.** Real % sold data for small venues is not publicly available (Billboard Boxscore and Pollstar are paywalled; Clemson library has no access). We build the full pipeline on synthetic data, then swap in real data later by matching column names.
 
-- Keep synthetic and real data in **separate files**. Never mix them.
+- Real and synthetic rows may share one file **only if every row has a `data_source` label** (as in `crowdcast_real_shows.csv`). Synthetic rows **never** go in a test set; score only on real rows.
 - Label any results from synthetic data as synthetic. They are not real-world findings.
 
 **Columns in `synthetic_shows.csv`:**
