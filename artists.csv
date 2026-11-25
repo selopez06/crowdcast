@@ -1,0 +1,1001 @@
+rank,artist,spotify_listeners,snapshot_date,source
+1,Bruno Mars,122910378,2026-11-25,kworb.net/spotify/listeners.html
+2,The Weeknd,117497519,2026-11-25,kworb.net/spotify/listeners.html
+3,Rihanna,116279824,2026-11-25,kworb.net/spotify/listeners.html
+4,Justin Bieber,114313428,2026-11-25,kworb.net/spotify/listeners.html
+5,Lady Gaga,100470763,2026-11-25,kworb.net/spotify/listeners.html
+6,Ariana Grande,98754031,2026-11-25,kworb.net/spotify/listeners.html
+7,Taylor Swift,96093728,2026-11-25,kworb.net/spotify/listeners.html
+8,Drake,93931909,2026-11-25,kworb.net/spotify/listeners.html
+9,Coldplay,90080367,2026-11-25,kworb.net/spotify/listeners.html
+10,Bad Bunny,89551181,2026-11-25,kworb.net/spotify/listeners.html
+11,Michael Jackson,87446306,2026-11-25,kworb.net/spotify/listeners.html
+12,Katy Perry,85879433,2026-11-25,kworb.net/spotify/listeners.html
+13,Shakira,83587179,2026-11-25,kworb.net/spotify/listeners.html
+14,Ed Sheeran,82793644,2026-11-25,kworb.net/spotify/listeners.html
+15,David Guetta,79552216,2026-11-25,kworb.net/spotify/listeners.html
+16,Billie Eilish,77878851,2026-11-25,kworb.net/spotify/listeners.html
+17,Maroon 5,76156788,2026-11-25,kworb.net/spotify/listeners.html
+18,Olivia Rodrigo,75020363,2026-11-25,kworb.net/spotify/listeners.html
+19,SZA,74744517,2026-11-25,kworb.net/spotify/listeners.html
+20,Lana Del Rey,74110357,2026-11-25,kworb.net/spotify/listeners.html
+21,Sia,73995467,2026-11-25,kworb.net/spotify/listeners.html
+22,Eminem,73427544,2026-11-25,kworb.net/spotify/listeners.html
+23,Pitbull,73291484,2026-11-25,kworb.net/spotify/listeners.html
+24,KAROL G,71341128,2026-11-25,kworb.net/spotify/listeners.html
+25,J Balvin,71295401,2026-11-25,kworb.net/spotify/listeners.html
+26,Kanye West,70962462,2026-11-25,kworb.net/spotify/listeners.html
+27,Dua Lipa,70881318,2026-11-25,kworb.net/spotify/listeners.html
+28,Calvin Harris,70772984,2026-11-25,kworb.net/spotify/listeners.html
+29,Kendrick Lamar,68130479,2026-11-25,kworb.net/spotify/listeners.html
+30,Daddy Yankee,67805624,2026-11-25,kworb.net/spotify/listeners.html
+31,Tame Impala,67568505,2026-11-25,kworb.net/spotify/listeners.html
+32,Harry Styles,64376384,2026-11-25,kworb.net/spotify/listeners.html
+33,Travis Scott,62855290,2026-11-25,kworb.net/spotify/listeners.html
+34,Black Eyed Peas,62033718,2026-11-25,kworb.net/spotify/listeners.html
+35,Beyoncé,61092797,2026-11-25,kworb.net/spotify/listeners.html
+36,Post Malone,60586755,2026-11-25,kworb.net/spotify/listeners.html
+37,Adele,59745851,2026-11-25,kworb.net/spotify/listeners.html
+38,Arctic Monkeys,57254397,2026-11-25,kworb.net/spotify/listeners.html
+39,Miley Cyrus,57172681,2026-11-25,kworb.net/spotify/listeners.html
+40,Shreya Ghoshal,56647085,2026-11-25,kworb.net/spotify/listeners.html
+41,Linkin Park,56539748,2026-11-25,kworb.net/spotify/listeners.html
+42,Justin Timberlake,56291123,2026-11-25,kworb.net/spotify/listeners.html
+43,Doja Cat,55892292,2026-11-25,kworb.net/spotify/listeners.html
+44,Sean Paul,55722196,2026-11-25,kworb.net/spotify/listeners.html
+45,Mariah Carey,55501114,2026-11-25,kworb.net/spotify/listeners.html
+46,sombr,55325525,2026-11-25,kworb.net/spotify/listeners.html
+47,Britney Spears,54922221,2026-11-25,kworb.net/spotify/listeners.html
+48,Sam Smith,54829129,2026-11-25,kworb.net/spotify/listeners.html
+49,Chris Brown,54451383,2026-11-25,kworb.net/spotify/listeners.html
+50,Tate McRae,54449773,2026-11-25,kworb.net/spotify/listeners.html
+51,Fuerza Regida,54421851,2026-11-25,kworb.net/spotify/listeners.html
+52,Sabrina Carpenter,54267199,2026-11-25,kworb.net/spotify/listeners.html
+53,Halsey,54229177,2026-11-25,kworb.net/spotify/listeners.html
+54,Arijit Singh,54095714,2026-11-25,kworb.net/spotify/listeners.html
+55,Rauw Alejandro,53852208,2026-11-25,kworb.net/spotify/listeners.html
+56,Queen,53635166,2026-11-25,kworb.net/spotify/listeners.html
+57,Alicia Keys,53634449,2026-11-25,kworb.net/spotify/listeners.html
+58,Elton John,53591609,2026-11-25,kworb.net/spotify/listeners.html
+59,Shawn Mendes,53396036,2026-11-25,kworb.net/spotify/listeners.html
+60,Ellie Goulding,52378224,2026-11-25,kworb.net/spotify/listeners.html
+61,Future,52373820,2026-11-25,kworb.net/spotify/listeners.html
+62,Imagine Dragons,52367920,2026-11-25,kworb.net/spotify/listeners.html
+63,Marshmello,52172959,2026-11-25,kworb.net/spotify/listeners.html
+64,Ozuna,51829187,2026-11-25,kworb.net/spotify/listeners.html
+65,Olivia Dean,51324171,2026-11-25,kworb.net/spotify/listeners.html
+66,JAŸ-Z,51272983,2026-11-25,kworb.net/spotify/listeners.html
+67,The Chainsmokers,50776319,2026-11-25,kworb.net/spotify/listeners.html
+68,Madonna,50532243,2026-11-25,kworb.net/spotify/listeners.html
+69,Zara Larsson,50088515,2026-11-25,kworb.net/spotify/listeners.html
+70,The Neighbourhood,50034186,2026-11-25,kworb.net/spotify/listeners.html
+71,JENNIE,49945610,2026-11-25,kworb.net/spotify/listeners.html
+72,Pritam,49944352,2026-11-25,kworb.net/spotify/listeners.html
+73,Khalid,49676926,2026-11-25,kworb.net/spotify/listeners.html
+74,Fleetwood Mac,49036206,2026-11-25,kworb.net/spotify/listeners.html
+75,Anuel AA,48720371,2026-11-25,kworb.net/spotify/listeners.html
+76,Maluma,48712662,2026-11-25,kworb.net/spotify/listeners.html
+77,P!nk,48047971,2026-11-25,kworb.net/spotify/listeners.html
+78,Lil Wayne,47835180,2026-11-25,kworb.net/spotify/listeners.html
+79,Radiohead,47093522,2026-11-25,kworb.net/spotify/listeners.html
+80,USHER,46743274,2026-11-25,kworb.net/spotify/listeners.html
+81,Camila Cabello,46246228,2026-11-25,kworb.net/spotify/listeners.html
+82,Charlie Puth,46126946,2026-11-25,kworb.net/spotify/listeners.html
+83,Ne-Yo,46103469,2026-11-25,kworb.net/spotify/listeners.html
+84,OneRepublic,45639799,2026-11-25,kworb.net/spotify/listeners.html
+85,Don Toliver,45633933,2026-11-25,kworb.net/spotify/listeners.html
+86,Wiz Khalifa,45433391,2026-11-25,kworb.net/spotify/listeners.html
+87,DJ Snake,45101156,2026-11-25,kworb.net/spotify/listeners.html
+88,Nicki Minaj,45071323,2026-11-25,kworb.net/spotify/listeners.html
+89,A.R. Rahman,44978981,2026-11-25,kworb.net/spotify/listeners.html
+90,50 Cent,44860144,2026-11-25,kworb.net/spotify/listeners.html
+91,Kesha,44858972,2026-11-25,kworb.net/spotify/listeners.html
+92,Myke Towers,44530373,2026-11-25,kworb.net/spotify/listeners.html
+93,Farruko,44256874,2026-11-25,kworb.net/spotify/listeners.html
+94,ADÉLA,44209315,2026-11-25,kworb.net/spotify/listeners.html
+95,Red Hot Chili Peppers,43641608,2026-11-25,kworb.net/spotify/listeners.html
+96,Peso Pluma,42877406,2026-11-25,kworb.net/spotify/listeners.html
+97,One Direction,42630230,2026-11-25,kworb.net/spotify/listeners.html
+98,Diplo,42582008,2026-11-25,kworb.net/spotify/listeners.html
+99,Swae Lee,42575007,2026-11-25,kworb.net/spotify/listeners.html
+100,Metro Boomin,42282445,2026-11-25,kworb.net/spotify/listeners.html
+101,Flo Rida,42161388,2026-11-25,kworb.net/spotify/listeners.html
+102,Dominic Fike,42023715,2026-11-25,kworb.net/spotify/listeners.html
+103,Akon,41820360,2026-11-25,kworb.net/spotify/listeners.html
+104,Don Omar,41666582,2026-11-25,kworb.net/spotify/listeners.html
+105,Grand Theft Auto VI,41479483,2026-11-25,kworb.net/spotify/listeners.html
+106,Jason Derulo,41474044,2026-11-25,kworb.net/spotify/listeners.html
+107,Green Day,41456779,2026-11-25,kworb.net/spotify/listeners.html
+108,Bebe Rexha,41361545,2026-11-25,kworb.net/spotify/listeners.html
+109,Alex Warren,41131632,2026-11-25,kworb.net/spotify/listeners.html
+110,21 Savage,40951970,2026-11-25,kworb.net/spotify/listeners.html
+111,Playboi Carti,40718057,2026-11-25,kworb.net/spotify/listeners.html
+112,The Cranberries,40445139,2026-11-25,kworb.net/spotify/listeners.html
+113,Twenty One Pilots,40405747,2026-11-25,kworb.net/spotify/listeners.html
+114,Hozier,40375200,2026-11-25,kworb.net/spotify/listeners.html
+115,Burna Boy,40370353,2026-11-25,kworb.net/spotify/listeners.html
+116,Daniel Caesar,40369857,2026-11-25,kworb.net/spotify/listeners.html
+117,Guns N' Roses,40309805,2026-11-25,kworb.net/spotify/listeners.html
+118,rusowsky,40222722,2026-11-25,kworb.net/spotify/listeners.html
+119,Selena Gomez,40187876,2026-11-25,kworb.net/spotify/listeners.html
+120,Grupo Frontera,40167955,2026-11-25,kworb.net/spotify/listeners.html
+121,Disney,40166326,2026-11-25,kworb.net/spotify/listeners.html
+122,Mac Miller,40157565,2026-11-25,kworb.net/spotify/listeners.html
+123,RAYE,39785304,2026-11-25,kworb.net/spotify/listeners.html
+124,The Police,39606544,2026-11-25,kworb.net/spotify/listeners.html
+125,Romeo Santos,39512481,2026-11-25,kworb.net/spotify/listeners.html
+126,Teddy Swims,39457427,2026-11-25,kworb.net/spotify/listeners.html
+127,Nelly Furtado,39454998,2026-11-25,kworb.net/spotify/listeners.html
+128,ABBA,39434455,2026-11-25,kworb.net/spotify/listeners.html
+129,A$AP Rocky,39240114,2026-11-25,kworb.net/spotify/listeners.html
+130,Ashe,39111334,2026-11-25,kworb.net/spotify/listeners.html
+131,Frank Ocean,38750554,2026-11-25,kworb.net/spotify/listeners.html
+132,Chappell Roan,38528066,2026-11-25,kworb.net/spotify/listeners.html
+133,J. Cole,38485588,2026-11-25,kworb.net/spotify/listeners.html
+134,Jennifer Lopez,38400696,2026-11-25,kworb.net/spotify/listeners.html
+135,Gorillaz,38379239,2026-11-25,kworb.net/spotify/listeners.html
+136,Nirvana,38356027,2026-11-25,kworb.net/spotify/listeners.html
+137,Gracie Abrams,38234281,2026-11-25,kworb.net/spotify/listeners.html
+138,The Kid LAROI,37814482,2026-11-25,kworb.net/spotify/listeners.html
+139,The Goo Goo Dolls,37763973,2026-11-25,kworb.net/spotify/listeners.html
+140,Judeline,37736789,2026-11-25,kworb.net/spotify/listeners.html
+141,Avicii,37128886,2026-11-25,kworb.net/spotify/listeners.html
+142,Nicky Jam,37042042,2026-11-25,kworb.net/spotify/listeners.html
+143,Steve Lacy,36986984,2026-11-25,kworb.net/spotify/listeners.html
+144,Feid,36972102,2026-11-25,kworb.net/spotify/listeners.html
+145,"Tyler, The Creator",36936190,2026-11-25,kworb.net/spotify/listeners.html
+146,Snoop Dogg,36835540,2026-11-25,kworb.net/spotify/listeners.html
+147,Paramore,36796570,2026-11-25,kworb.net/spotify/listeners.html
+148,Sachin-Jigar,36374892,2026-11-25,kworb.net/spotify/listeners.html
+149,Oasis,36330360,2026-11-25,kworb.net/spotify/listeners.html
+150,The Killers,36273088,2026-11-25,kworb.net/spotify/listeners.html
+151,Empire Of The Sun,36228865,2026-11-25,kworb.net/spotify/listeners.html
+152,Manuel Turizo,36186319,2026-11-25,kworb.net/spotify/listeners.html
+153,SIENNA SPIRO,36112693,2026-11-25,kworb.net/spotify/listeners.html
+154,Anitta,36093045,2026-11-25,kworb.net/spotify/listeners.html
+155,Miguel,36093033,2026-11-25,kworb.net/spotify/listeners.html
+156,Kelly Clarkson,36052076,2026-11-25,kworb.net/spotify/listeners.html
+157,Malcolm Todd,35675611,2026-11-25,kworb.net/spotify/listeners.html
+158,Enrique Iglesias,35534745,2026-11-25,kworb.net/spotify/listeners.html
+159,Demi Lovato,35406846,2026-11-25,kworb.net/spotify/listeners.html
+160,Pharrell Williams,35381623,2026-11-25,kworb.net/spotify/listeners.html
+161,Benson Boone,35301453,2026-11-25,kworb.net/spotify/listeners.html
+162,AC/DC,34782930,2026-11-25,kworb.net/spotify/listeners.html
+163,Irshad Kamil,34765530,2026-11-25,kworb.net/spotify/listeners.html
+164,HUGEL,34714851,2026-11-25,kworb.net/spotify/listeners.html
+165,Ty Dolla $ign,34471021,2026-11-25,kworb.net/spotify/listeners.html
+166,Bon Jovi,34450153,2026-11-25,kworb.net/spotify/listeners.html
+167,Amitabh Bhattacharya,34310965,2026-11-25,kworb.net/spotify/listeners.html
+168,Noah Kahan,34159638,2026-11-25,kworb.net/spotify/listeners.html
+169,Vishal-Shekhar,33665368,2026-11-25,kworb.net/spotify/listeners.html
+170,Gunna,33604069,2026-11-25,kworb.net/spotify/listeners.html
+171,Cigarettes After Sex,33568778,2026-11-25,kworb.net/spotify/listeners.html
+172,Cardi B,33567971,2026-11-25,kworb.net/spotify/listeners.html
+173,The Beatles,33460917,2026-11-25,kworb.net/spotify/listeners.html
+174,Metallica,33089189,2026-11-25,kworb.net/spotify/listeners.html
+175,Kali Uchis,33025835,2026-11-25,kworb.net/spotify/listeners.html
+176,Neton Vega,32937479,2026-11-25,kworb.net/spotify/listeners.html
+177,Childish Gambino,32898465,2026-11-25,kworb.net/spotify/listeners.html
+178,Phil Collins,32847193,2026-11-25,kworb.net/spotify/listeners.html
+179,Kodak Black,32816799,2026-11-25,kworb.net/spotify/listeners.html
+180,Udit Narayan,32570889,2026-11-25,kworb.net/spotify/listeners.html
+181,Wham!,32463480,2026-11-25,kworb.net/spotify/listeners.html
+182,The Marías,32457508,2026-11-25,kworb.net/spotify/listeners.html
+183,Tiësto,32315125,2026-11-25,kworb.net/spotify/listeners.html
+184,Tems,32308426,2026-11-25,kworb.net/spotify/listeners.html
+185,Arcángel,32252586,2026-11-25,kworb.net/spotify/listeners.html
+186,Djo,32194143,2026-11-25,kworb.net/spotify/listeners.html
+187,The Script,31982994,2026-11-25,kworb.net/spotify/listeners.html
+188,Ravyn Lenae,31799727,2026-11-25,kworb.net/spotify/listeners.html
+189,Eagles,31657849,2026-11-25,kworb.net/spotify/listeners.html
+190,JHAYCO,31525405,2026-11-25,kworb.net/spotify/listeners.html
+191,Morgan Wallen,31489823,2026-11-25,kworb.net/spotify/listeners.html
+192,KATSEYE,31424800,2026-11-25,kworb.net/spotify/listeners.html
+193,Atif Aslam,31396473,2026-11-25,kworb.net/spotify/listeners.html
+194,Ella Langley,31383873,2026-11-25,kworb.net/spotify/listeners.html
+195,Lil Baby,31370630,2026-11-25,kworb.net/spotify/listeners.html
+196,Christina Aguilera,31222491,2026-11-25,kworb.net/spotify/listeners.html
+197,Ava Max,31157029,2026-11-25,kworb.net/spotify/listeners.html
+198,Backstreet Boys,31132264,2026-11-25,kworb.net/spotify/listeners.html
+199,Mark Ronson,31102818,2026-11-25,kworb.net/spotify/listeners.html
+200,Bryan Adams,31057203,2026-11-25,kworb.net/spotify/listeners.html
+201,Omar Courtz,30858176,2026-11-25,kworb.net/spotify/listeners.html
+202,Clean Bandit,30788400,2026-11-25,kworb.net/spotify/listeners.html
+203,French Montana,30748052,2026-11-25,kworb.net/spotify/listeners.html
+204,Mithoon,30693359,2026-11-25,kworb.net/spotify/listeners.html
+205,Michael Bublé,30655075,2026-11-25,kworb.net/spotify/listeners.html
+206,Tanishk Bagchi,30650962,2026-11-25,kworb.net/spotify/listeners.html
+207,Tove Lo,30633723,2026-11-25,kworb.net/spotify/listeners.html
+208,Billy Joel,30558085,2026-11-25,kworb.net/spotify/listeners.html
+209,Kumaar,30537716,2026-11-25,kworb.net/spotify/listeners.html
+210,Tainy,30473240,2026-11-25,kworb.net/spotify/listeners.html
+211,Shankar Mahadevan,30444003,2026-11-25,kworb.net/spotify/listeners.html
+212,Sunidhi Chauhan,30427734,2026-11-25,kworb.net/spotify/listeners.html
+213,Creedence Clearwater Revival,30396949,2026-11-25,kworb.net/spotify/listeners.html
+214,Junior H,30310383,2026-11-25,kworb.net/spotify/listeners.html
+215,Evanescence,30239050,2026-11-25,kworb.net/spotify/listeners.html
+216,G-Eazy,30016038,2026-11-25,kworb.net/spotify/listeners.html
+217,Wisin & Yandel,29892134,2026-11-25,kworb.net/spotify/listeners.html
+218,Timbaland,29825970,2026-11-25,kworb.net/spotify/listeners.html
+219,Ryan Castro,29773214,2026-11-25,kworb.net/spotify/listeners.html
+220,Anne-Marie,29751566,2026-11-25,kworb.net/spotify/listeners.html
+221,Kings of Leon,29726660,2026-11-25,kworb.net/spotify/listeners.html
+222,Quevedo,29698866,2026-11-25,kworb.net/spotify/listeners.html
+223,Ovy On The Drums,29608612,2026-11-25,kworb.net/spotify/listeners.html
+224,Lil Uzi Vert,29590236,2026-11-25,kworb.net/spotify/listeners.html
+225,Juice WRLD,29587315,2026-11-25,kworb.net/spotify/listeners.html
+226,XXXTENTACION,29553195,2026-11-25,kworb.net/spotify/listeners.html
+227,PinkPantheress,29519588,2026-11-25,kworb.net/spotify/listeners.html
+228,Becky G,29451089,2026-11-25,kworb.net/spotify/listeners.html
+229,KK,29422076,2026-11-25,kworb.net/spotify/listeners.html
+230,Plan B,29210154,2026-11-25,kworb.net/spotify/listeners.html
+231,Gigi Perez,29019554,2026-11-25,kworb.net/spotify/listeners.html
+232,Gwen Stefani,29016876,2026-11-25,kworb.net/spotify/listeners.html
+233,Avril Lavigne,29007066,2026-11-25,kworb.net/spotify/listeners.html
+234,Major Lazer,28969608,2026-11-25,kworb.net/spotify/listeners.html
+235,Macklemore,28965046,2026-11-25,kworb.net/spotify/listeners.html
+236,Zion & Lennox,28875779,2026-11-25,kworb.net/spotify/listeners.html
+237,Young Thug,28859520,2026-11-25,kworb.net/spotify/listeners.html
+238,Zach Bryan,28847698,2026-11-25,kworb.net/spotify/listeners.html
+239,Sayeed Quadri,28774362,2026-11-25,kworb.net/spotify/listeners.html
+240,Tom Odell,28743430,2026-11-25,kworb.net/spotify/listeners.html
+241,Pink Floyd,28722670,2026-11-25,kworb.net/spotify/listeners.html
+242,Cris MJ,28706259,2026-11-25,kworb.net/spotify/listeners.html
+243,Danny Ocean,28682197,2026-11-25,kworb.net/spotify/listeners.html
+244,BTS,28642727,2026-11-25,kworb.net/spotify/listeners.html
+245,Frank Sinatra,28464199,2026-11-25,kworb.net/spotify/listeners.html
+246,Carín León,28413390,2026-11-25,kworb.net/spotify/listeners.html
+247,Dave,28394265,2026-11-25,kworb.net/spotify/listeners.html
+248,Daft Punk,28289213,2026-11-25,kworb.net/spotify/listeners.html
+249,Aerosmith,28264098,2026-11-25,kworb.net/spotify/listeners.html
+250,Prince Royce,28258730,2026-11-25,kworb.net/spotify/listeners.html
+251,Himesh Reshammiya,28221156,2026-11-25,kworb.net/spotify/listeners.html
+252,Lord Huron,28184899,2026-11-25,kworb.net/spotify/listeners.html
+253,The Rolling Stones,28160051,2026-11-25,kworb.net/spotify/listeners.html
+254,Nickelback,28146028,2026-11-25,kworb.net/spotify/listeners.html
+255,Swedish House Mafia,28142479,2026-11-25,kworb.net/spotify/listeners.html
+256,Sade,28075056,2026-11-25,kworb.net/spotify/listeners.html
+257,James Arthur,28058931,2026-11-25,kworb.net/spotify/listeners.html
+258,El Bogueto,27907764,2026-11-25,kworb.net/spotify/listeners.html
+259,2Pac,27898736,2026-11-25,kworb.net/spotify/listeners.html
+260,Fred again..,27873867,2026-11-25,kworb.net/spotify/listeners.html
+261,Maná,27869105,2026-11-25,kworb.net/spotify/listeners.html
+262,Alka Yagnik,27850180,2026-11-25,kworb.net/spotify/listeners.html
+263,Bee Gees,27845761,2026-11-25,kworb.net/spotify/listeners.html
+264,Outkast,27765900,2026-11-25,kworb.net/spotify/listeners.html
+265,Nate Ruess,27744352,2026-11-25,kworb.net/spotify/listeners.html
+266,Fall Out Boy,27710171,2026-11-25,kworb.net/spotify/listeners.html
+267,Natanael Cano,27698640,2026-11-25,kworb.net/spotify/listeners.html
+268,DaBaby,27697293,2026-11-25,kworb.net/spotify/listeners.html
+269,Daryl Hall & John Oates,27596241,2026-11-25,kworb.net/spotify/listeners.html
+270,Mohit Chauhan,27583267,2026-11-25,kworb.net/spotify/listeners.html
+271,Chencho Corleone,27548332,2026-11-25,kworb.net/spotify/listeners.html
+272,Sonu Nigam,27436955,2026-11-25,kworb.net/spotify/listeners.html
+273,ZAYN,27335372,2026-11-25,kworb.net/spotify/listeners.html
+274,Alan Walker,27326192,2026-11-25,kworb.net/spotify/listeners.html
+275,Whitney Houston,27258862,2026-11-25,kworb.net/spotify/listeners.html
+276,Elvis Presley,27183755,2026-11-25,kworb.net/spotify/listeners.html
+277,Keyshia Cole,27178812,2026-11-25,kworb.net/spotify/listeners.html
+278,PARTYNEXTDOOR,27149686,2026-11-25,kworb.net/spotify/listeners.html
+279,Vance Joy,27049850,2026-11-25,kworb.net/spotify/listeners.html
+280,Anirudh Ravichander,27034591,2026-11-25,kworb.net/spotify/listeners.html
+281,Megan Thee Stallion,26852772,2026-11-25,kworb.net/spotify/listeners.html
+282,Kid Cudi,26818590,2026-11-25,kworb.net/spotify/listeners.html
+283,Rema,26797303,2026-11-25,kworb.net/spotify/listeners.html
+284,Ñengo Flow,26755514,2026-11-25,kworb.net/spotify/listeners.html
+285,Tito Double P,26750284,2026-11-25,kworb.net/spotify/listeners.html
+286,Oscar Maydon,26728975,2026-11-25,kworb.net/spotify/listeners.html
+287,Panic! At The Disco,26660880,2026-11-25,kworb.net/spotify/listeners.html
+288,Jess Glynne,26611922,2026-11-25,kworb.net/spotify/listeners.html
+289,Charli xcx,26604999,2026-11-25,kworb.net/spotify/listeners.html
+290,George Michael,26535479,2026-11-25,kworb.net/spotify/listeners.html
+291,Temper City,26504431,2026-11-25,kworb.net/spotify/listeners.html
+292,Tears For Fears,26462384,2026-11-25,kworb.net/spotify/listeners.html
+293,John Legend,26329667,2026-11-25,kworb.net/spotify/listeners.html
+294,Lorde,26323151,2026-11-25,kworb.net/spotify/listeners.html
+295,The Notorious B.I.G.,26240572,2026-11-25,kworb.net/spotify/listeners.html
+296,Dire Straits,26231841,2026-11-25,kworb.net/spotify/listeners.html
+297,Joji,26178032,2026-11-25,kworb.net/spotify/listeners.html
+298,System Of A Down,26166615,2026-11-25,kworb.net/spotify/listeners.html
+299,Manoj Muntashir,26164347,2026-11-25,kworb.net/spotify/listeners.html
+300,Chinmayi,26138035,2026-11-25,kworb.net/spotify/listeners.html
+301,Kehlani,26133547,2026-11-25,kworb.net/spotify/listeners.html
+302,Florence + The Machine,26092869,2026-11-25,kworb.net/spotify/listeners.html
+303,Aventura,26071484,2026-11-25,kworb.net/spotify/listeners.html
+304,TOTO,26064365,2026-11-25,kworb.net/spotify/listeners.html
+305,Beéle,25994309,2026-11-25,kworb.net/spotify/listeners.html
+306,ROSALÍA,25838491,2026-11-25,kworb.net/spotify/listeners.html
+307,Yandel,25801324,2026-11-25,kworb.net/spotify/listeners.html
+308,Tinashe,25780642,2026-11-25,kworb.net/spotify/listeners.html
+309,Laufey,25740834,2026-11-25,kworb.net/spotify/listeners.html
+310,benny blanco,25707059,2026-11-25,kworb.net/spotify/listeners.html
+311,Sean Kingston,25678898,2026-11-25,kworb.net/spotify/listeners.html
+312,Blessd,25635994,2026-11-25,kworb.net/spotify/listeners.html
+313,Vishal Mishra,25603650,2026-11-25,kworb.net/spotify/listeners.html
+314,B.o.B,25422663,2026-11-25,kworb.net/spotify/listeners.html
+315,Lily-Rose Depp,25365820,2026-11-25,kworb.net/spotify/listeners.html
+316,The Cure,25271946,2026-11-25,kworb.net/spotify/listeners.html
+317,Tory Lanez,25245533,2026-11-25,kworb.net/spotify/listeners.html
+318,Shankar-Ehsaan-Loy,25212030,2026-11-25,kworb.net/spotify/listeners.html
+319,Kygo,25195537,2026-11-25,kworb.net/spotify/listeners.html
+320,U2,25168149,2026-11-25,kworb.net/spotify/listeners.html
+321,Prince,25145502,2026-11-25,kworb.net/spotify/listeners.html
+322,Bizarrap,25040989,2026-11-25,kworb.net/spotify/listeners.html
+323,Grupo Firme,24991762,2026-11-25,kworb.net/spotify/listeners.html
+324,Nelly,24988431,2026-11-25,kworb.net/spotify/listeners.html
+325,DJ Khaled,24943411,2026-11-25,kworb.net/spotify/listeners.html
+326,Trippie Redd,24938372,2026-11-25,kworb.net/spotify/listeners.html
+327,Lewis Capaldi,24837492,2026-11-25,kworb.net/spotify/listeners.html
+328,Badshah,24813112,2026-11-25,kworb.net/spotify/listeners.html
+329,GIVĒON,24732207,2026-11-25,kworb.net/spotify/listeners.html
+330,AFROJACK,24598472,2026-11-25,kworb.net/spotify/listeners.html
+331,Yung Beef,24523055,2026-11-25,kworb.net/spotify/listeners.html
+332,Gucci Mane,24503790,2026-11-25,kworb.net/spotify/listeners.html
+333,Stevie Wonder,24418609,2026-11-25,kworb.net/spotify/listeners.html
+334,Bruce Springsteen,24364643,2026-11-25,kworb.net/spotify/listeners.html
+335,El Alfa,24265629,2026-11-25,kworb.net/spotify/listeners.html
+336,Jack Harlow,24208320,2026-11-25,kworb.net/spotify/listeners.html
+337,Natasha Bedingfield,24182432,2026-11-25,kworb.net/spotify/listeners.html
+338,TV Girl,24122638,2026-11-25,kworb.net/spotify/listeners.html
+339,Chris Stapleton,24076120,2026-11-25,kworb.net/spotify/listeners.html
+340,ROSÉ,24075298,2026-11-25,kworb.net/spotify/listeners.html
+341,T-Pain,24060740,2026-11-25,kworb.net/spotify/listeners.html
+342,Shaggy,23995388,2026-11-25,kworb.net/spotify/listeners.html
+343,Bastille,23962752,2026-11-25,kworb.net/spotify/listeners.html
+344,Jay Wheeler,23836332,2026-11-25,kworb.net/spotify/listeners.html
+345,Doechii,23779865,2026-11-25,kworb.net/spotify/listeners.html
+346,Robin Schulz,23753108,2026-11-25,kworb.net/spotify/listeners.html
+347,Lola Young,23635440,2026-11-25,kworb.net/spotify/listeners.html
+348,Limp Bizkit,23600550,2026-11-25,kworb.net/spotify/listeners.html
+349,a-ha,23591965,2026-11-25,kworb.net/spotify/listeners.html
+350,Gabito Ballesteros,23503513,2026-11-25,kworb.net/spotify/listeners.html
+351,Dolly Parton,23400937,2026-11-25,kworb.net/spotify/listeners.html
+352,The Smiths,23397546,2026-11-25,kworb.net/spotify/listeners.html
+353,Luis Fonsi,23393707,2026-11-25,kworb.net/spotify/listeners.html
+354,Keane,23287879,2026-11-25,kworb.net/spotify/listeners.html
+355,KPop Demon Hunters Cast,23287840,2026-11-25,kworb.net/spotify/listeners.html
+356,Shashwat Sachdev,23278290,2026-11-25,kworb.net/spotify/listeners.html
+357,The 1975,23269840,2026-11-25,kworb.net/spotify/listeners.html
+358,Journey,23238122,2026-11-25,kworb.net/spotify/listeners.html
+359,"Earth, Wind & Fire",23217683,2026-11-25,kworb.net/spotify/listeners.html
+360,Lenny Tavárez,23192814,2026-11-25,kworb.net/spotify/listeners.html
+361,Train,23191881,2026-11-25,kworb.net/spotify/listeners.html
+362,Tyga,23162436,2026-11-25,kworb.net/spotify/listeners.html
+363,Amy Winehouse,23160286,2026-11-25,kworb.net/spotify/listeners.html
+364,Dr. Dre,23159791,2026-11-25,kworb.net/spotify/listeners.html
+365,Luis Miguel,23113756,2026-11-25,kworb.net/spotify/listeners.html
+366,Vishal Dadlani,23089410,2026-11-25,kworb.net/spotify/listeners.html
+367,Sameer Anjaan,23069448,2026-11-25,kworb.net/spotify/listeners.html
+368,Amit Trivedi,23067901,2026-11-25,kworb.net/spotify/listeners.html
+369,Foo Fighters,23050667,2026-11-25,kworb.net/spotify/listeners.html
+370,Marco Antonio Solís,23016275,2026-11-25,kworb.net/spotify/listeners.html
+371,De La Ghetto,22953130,2026-11-25,kworb.net/spotify/listeners.html
+372,TLC,22921233,2026-11-25,kworb.net/spotify/listeners.html
+373,Sebastian Yatra,22897237,2026-11-25,kworb.net/spotify/listeners.html
+374,Brent Faiyaz,22722337,2026-11-25,kworb.net/spotify/listeners.html
+375,Glass Animals,22703546,2026-11-25,kworb.net/spotify/listeners.html
+376,Luke Combs,22673306,2026-11-25,kworb.net/spotify/listeners.html
+377,Meghan Trainor,22641873,2026-11-25,kworb.net/spotify/listeners.html
+378,The Offspring,22591124,2026-11-25,kworb.net/spotify/listeners.html
+379,Javed Ali,22589131,2026-11-25,kworb.net/spotify/listeners.html
+380,Marvin Gaye,22532187,2026-11-25,kworb.net/spotify/listeners.html
+381,Sech,22455442,2026-11-25,kworb.net/spotify/listeners.html
+382,Måneskin,22412838,2026-11-25,kworb.net/spotify/listeners.html
+383,Bryson Tiller,22402037,2026-11-25,kworb.net/spotify/listeners.html
+384,Rahat Fateh Ali Khan,22351776,2026-11-25,kworb.net/spotify/listeners.html
+385,Céline Dion,22262530,2026-11-25,kworb.net/spotify/listeners.html
+386,beabadoobee,22243247,2026-11-25,kworb.net/spotify/listeners.html
+387,Anderson .Paak,22228917,2026-11-25,kworb.net/spotify/listeners.html
+388,R.E.M.,22226620,2026-11-25,kworb.net/spotify/listeners.html
+389,De La Rose,22189494,2026-11-25,kworb.net/spotify/listeners.html
+390,Alok,22159684,2026-11-25,kworb.net/spotify/listeners.html
+391,Shilpa Rao,22115064,2026-11-25,kworb.net/spotify/listeners.html
+392,Muse,21966072,2026-11-25,kworb.net/spotify/listeners.html
+393,Rex Orange County,21958238,2026-11-25,kworb.net/spotify/listeners.html
+394,Bob Marley & The Wailers,21903817,2026-11-25,kworb.net/spotify/listeners.html
+395,Depeche Mode,21865372,2026-11-25,kworb.net/spotify/listeners.html
+396,Martin Garrix,21728707,2026-11-25,kworb.net/spotify/listeners.html
+397,Billy Idol,21685670,2026-11-25,kworb.net/spotify/listeners.html
+398,Conan Gray,21661980,2026-11-25,kworb.net/spotify/listeners.html
+399,Gym Class Heroes,21579791,2026-11-25,kworb.net/spotify/listeners.html
+400,De La Soul,21572573,2026-11-25,kworb.net/spotify/listeners.html
+401,Mac DeMarco,21558134,2026-11-25,kworb.net/spotify/listeners.html
+402,Tyla,21526379,2026-11-25,kworb.net/spotify/listeners.html
+403,Sajid-Wajid,21478638,2026-11-25,kworb.net/spotify/listeners.html
+404,Justice,21351932,2026-11-25,kworb.net/spotify/listeners.html
+405,Juanes,21311449,2026-11-25,kworb.net/spotify/listeners.html
+406,The Fray,21275245,2026-11-25,kworb.net/spotify/listeners.html
+407,Luis R Conriquez,21269437,2026-11-25,kworb.net/spotify/listeners.html
+408,BigXthaPlug,21241994,2026-11-25,kworb.net/spotify/listeners.html
+409,Diljit Dosanjh,21202519,2026-11-25,kworb.net/spotify/listeners.html
+410,Justin Quiles,21200986,2026-11-25,kworb.net/spotify/listeners.html
+411,Jessie J,21189059,2026-11-25,kworb.net/spotify/listeners.html
+412,Carly Rae Jepsen,21147502,2026-11-25,kworb.net/spotify/listeners.html
+413,Jubin Nautiyal,21095334,2026-11-25,kworb.net/spotify/listeners.html
+414,Zedd,21051620,2026-11-25,kworb.net/spotify/listeners.html
+415,David Bowie,21040664,2026-11-25,kworb.net/spotify/listeners.html
+416,EJAE,20975518,2026-11-25,kworb.net/spotify/listeners.html
+417,ILLIT,20856868,2026-11-25,kworb.net/spotify/listeners.html
+418,Led Zeppelin,20852224,2026-11-25,kworb.net/spotify/listeners.html
+419,Amaal Mallik,20852116,2026-11-25,kworb.net/spotify/listeners.html
+420,Banda MS de Sergio Lizárraga,20825138,2026-11-25,kworb.net/spotify/listeners.html
+421,Central Cee,20817975,2026-11-25,kworb.net/spotify/listeners.html
+422,Lauv,20776762,2026-11-25,kworb.net/spotify/listeners.html
+423,Mitski,20741244,2026-11-25,kworb.net/spotify/listeners.html
+424,5 Seconds of Summer,20732156,2026-11-25,kworb.net/spotify/listeners.html
+425,Imogen Heap,20731923,2026-11-25,kworb.net/spotify/listeners.html
+426,Three Days Grace,20727973,2026-11-25,kworb.net/spotify/listeners.html
+427,Zion,20694398,2026-11-25,kworb.net/spotify/listeners.html
+428,Anu Malik,20650019,2026-11-25,kworb.net/spotify/listeners.html
+429,Calle 24,20632303,2026-11-25,kworb.net/spotify/listeners.html
+430,The Ronettes,20606511,2026-11-25,kworb.net/spotify/listeners.html
+431,Disclosure,20570523,2026-11-25,kworb.net/spotify/listeners.html
+432,Scorpions,20524539,2026-11-25,kworb.net/spotify/listeners.html
+433,Skrillex,20521744,2026-11-25,kworb.net/spotify/listeners.html
+434,REI AMI,20452159,2026-11-25,kworb.net/spotify/listeners.html
+435,Mike Posner,20416469,2026-11-25,kworb.net/spotify/listeners.html
+436,MGMT,20401123,2026-11-25,kworb.net/spotify/listeners.html
+437,Big Sean,20364766,2026-11-25,kworb.net/spotify/listeners.html
+438,Victor Mendivil,20340882,2026-11-25,kworb.net/spotify/listeners.html
+439,Offset,20333673,2026-11-25,kworb.net/spotify/listeners.html
+440,A Boogie Wit da Hoodie,20271113,2026-11-25,kworb.net/spotify/listeners.html
+441,Yo Yo Honey Singh,20161040,2026-11-25,kworb.net/spotify/listeners.html
+442,Clairo,20157333,2026-11-25,kworb.net/spotify/listeners.html
+443,Alessia Cara,20155968,2026-11-25,kworb.net/spotify/listeners.html
+444,Migos,20149922,2026-11-25,kworb.net/spotify/listeners.html
+445,Reik,20107024,2026-11-25,kworb.net/spotify/listeners.html
+446,Troye Sivan,20091411,2026-11-25,kworb.net/spotify/listeners.html
+447,John Lennon,20061420,2026-11-25,kworb.net/spotify/listeners.html
+448,Bonnie Tyler,20048146,2026-11-25,kworb.net/spotify/listeners.html
+449,Julión Álvarez y su Norteño Banda,20030911,2026-11-25,kworb.net/spotify/listeners.html
+450,Paul McCartney,20024752,2026-11-25,kworb.net/spotify/listeners.html
+451,HUNTR/X,20017267,2026-11-25,kworb.net/spotify/listeners.html
+452,Chase Atlantic,19978982,2026-11-25,kworb.net/spotify/listeners.html
+453,Camilo,19960173,2026-11-25,kworb.net/spotify/listeners.html
+454,Kapo,19952466,2026-11-25,kworb.net/spotify/listeners.html
+455,Shaarib Toshi,19927909,2026-11-25,kworb.net/spotify/listeners.html
+456,Foreigner,19894328,2026-11-25,kworb.net/spotify/listeners.html
+457,Weezer,19888937,2026-11-25,kworb.net/spotify/listeners.html
+458,Jeremih,19888317,2026-11-25,kworb.net/spotify/listeners.html
+459,Mary J. Blige,19879051,2026-11-25,kworb.net/spotify/listeners.html
+460,Los Ángeles Azules,19868480,2026-11-25,kworb.net/spotify/listeners.html
+461,Rels B,19862131,2026-11-25,kworb.net/spotify/listeners.html
+462,Wisin,19855905,2026-11-25,kworb.net/spotify/listeners.html
+463,JVKE,19833122,2026-11-25,kworb.net/spotify/listeners.html
+464,Anuv Jain,19801347,2026-11-25,kworb.net/spotify/listeners.html
+465,Lost Frequencies,19755229,2026-11-25,kworb.net/spotify/listeners.html
+466,My Chemical Romance,19746389,2026-11-25,kworb.net/spotify/listeners.html
+467,blink-182,19742856,2026-11-25,kworb.net/spotify/listeners.html
+468,Summer Walker,19738672,2026-11-25,kworb.net/spotify/listeners.html
+469,Mazzy Star,19689502,2026-11-25,kworb.net/spotify/listeners.html
+470,Jamie Miller,19679348,2026-11-25,kworb.net/spotify/listeners.html
+471,Young Miko,19650434,2026-11-25,kworb.net/spotify/listeners.html
+472,AUDREY NUNA,19576465,2026-11-25,kworb.net/spotify/listeners.html
+473,Lynyrd Skynyrd,19521431,2026-11-25,kworb.net/spotify/listeners.html
+474,T.I.,19516722,2026-11-25,kworb.net/spotify/listeners.html
+475,Chino Pacas,19506411,2026-11-25,kworb.net/spotify/listeners.html
+476,Neeti Mohan,19496290,2026-11-25,kworb.net/spotify/listeners.html
+477,Lil Peep,19451897,2026-11-25,kworb.net/spotify/listeners.html
+478,Jasmine Sandlas,19446950,2026-11-25,kworb.net/spotify/listeners.html
+479,girl in red,19439275,2026-11-25,kworb.net/spotify/listeners.html
+480,Jowell & Randy,19431085,2026-11-25,kworb.net/spotify/listeners.html
+481,Rae Sremmurd,19426428,2026-11-25,kworb.net/spotify/listeners.html
+482,Macklemore & Ryan Lewis,19401169,2026-11-25,kworb.net/spotify/listeners.html
+483,Deftones,19314818,2026-11-25,kworb.net/spotify/listeners.html
+484,Alejandro Sanz,19312015,2026-11-25,kworb.net/spotify/listeners.html
+485,MC Ryan SP,19265173,2026-11-25,kworb.net/spotify/listeners.html
+486,Marc Anthony,19178226,2026-11-25,kworb.net/spotify/listeners.html
+487,Grupo Marca Registrada,19170365,2026-11-25,kworb.net/spotify/listeners.html
+488,LISA,19168614,2026-11-25,kworb.net/spotify/listeners.html
+489,Disturbed,19158671,2026-11-25,kworb.net/spotify/listeners.html
+490,Hoobastank,19140466,2026-11-25,kworb.net/spotify/listeners.html
+491,MC Meno K,19129591,2026-11-25,kworb.net/spotify/listeners.html
+492,Gotye,19107626,2026-11-25,kworb.net/spotify/listeners.html
+493,Christian Nodal,19095239,2026-11-25,kworb.net/spotify/listeners.html
+494,Annie Lennox,19086343,2026-11-25,kworb.net/spotify/listeners.html
+495,"Tito ""El Bambino""",19051168,2026-11-25,kworb.net/spotify/listeners.html
+496,AURORA,19044600,2026-11-25,kworb.net/spotify/listeners.html
+497,Lykke Li,19043799,2026-11-25,kworb.net/spotify/listeners.html
+498,Julieta Venegas,19001657,2026-11-25,kworb.net/spotify/listeners.html
+499,Xavi,19000091,2026-11-25,kworb.net/spotify/listeners.html
+500,Zain Zohaib,18992883,2026-11-25,kworb.net/spotify/listeners.html
+501,Bryant Myers,18983305,2026-11-25,kworb.net/spotify/listeners.html
+502,Jonas Brothers,18974562,2026-11-25,kworb.net/spotify/listeners.html
+503,Joan Sebastian,18945637,2026-11-25,kworb.net/spotify/listeners.html
+504,Sam Fender,18945175,2026-11-25,kworb.net/spotify/listeners.html
+505,Lenny Kravitz,18930206,2026-11-25,kworb.net/spotify/listeners.html
+506,Eladio Carrion,18921212,2026-11-25,kworb.net/spotify/listeners.html
+507,Stromae,18915464,2026-11-25,kworb.net/spotify/listeners.html
+508,Ajay-Atul,18893056,2026-11-25,kworb.net/spotify/listeners.html
+509,Calum Scott,18887546,2026-11-25,kworb.net/spotify/listeners.html
+510,Stephen Sanchez,18879423,2026-11-25,kworb.net/spotify/listeners.html
+511,Noriel,18850152,2026-11-25,kworb.net/spotify/listeners.html
+512,Sachet-Parampara,18820506,2026-11-25,kworb.net/spotify/listeners.html
+513,FloyyMenor,18811038,2026-11-25,kworb.net/spotify/listeners.html
+514,Dei V,18757654,2026-11-25,kworb.net/spotify/listeners.html
+515,Raim Laode,18753716,2026-11-25,kworb.net/spotify/listeners.html
+516,Jonas Blue,18752452,2026-11-25,kworb.net/spotify/listeners.html
+517,Black Sabbath,18750935,2026-11-25,kworb.net/spotify/listeners.html
+518,Fetty Wap,18703683,2026-11-25,kworb.net/spotify/listeners.html
+519,Mc Gw,18682649,2026-11-25,kworb.net/spotify/listeners.html
+520,Brenda Lee,18665875,2026-11-25,kworb.net/spotify/listeners.html
+521,Mon Laferte,18595660,2026-11-25,kworb.net/spotify/listeners.html
+522,Ayra Starr,18592080,2026-11-25,kworb.net/spotify/listeners.html
+523,KISS,18590732,2026-11-25,kworb.net/spotify/listeners.html
+524,S. P. Balasubrahmanyam,18581550,2026-11-25,kworb.net/spotify/listeners.html
+525,Brytiago,18558002,2026-11-25,kworb.net/spotify/listeners.html
+526,Bob Sinclar,18550264,2026-11-25,kworb.net/spotify/listeners.html
+527,Christina Perri,18531335,2026-11-25,kworb.net/spotify/listeners.html
+528,Tulsi Kumar,18517682,2026-11-25,kworb.net/spotify/listeners.html
+529,Destiny's Child,18491826,2026-11-25,kworb.net/spotify/listeners.html
+530,will.i.am,18468762,2026-11-25,kworb.net/spotify/listeners.html
+531,Jeet Gannguli,18464381,2026-11-25,kworb.net/spotify/listeners.html
+532,Kylie Minogue,18410092,2026-11-25,kworb.net/spotify/listeners.html
+533,Aitana,18316034,2026-11-25,kworb.net/spotify/listeners.html
+534,Lil Durk,18286917,2026-11-25,kworb.net/spotify/listeners.html
+535,YoungBoy Never Broke Again,18280427,2026-11-25,kworb.net/spotify/listeners.html
+536,Jason Mraz,18248951,2026-11-25,kworb.net/spotify/listeners.html
+537,Yeat,18246712,2026-11-25,kworb.net/spotify/listeners.html
+538,Daya,18212159,2026-11-25,kworb.net/spotify/listeners.html
+539,Cyndi Lauper,18159372,2026-11-25,kworb.net/spotify/listeners.html
+540,The Jackson 5,18156955,2026-11-25,kworb.net/spotify/listeners.html
+541,Dido,18139560,2026-11-25,kworb.net/spotify/listeners.html
+542,Mora,18126602,2026-11-25,kworb.net/spotify/listeners.html
+543,Kimbra,18079638,2026-11-25,kworb.net/spotify/listeners.html
+544,*NSYNC,18079048,2026-11-25,kworb.net/spotify/listeners.html
+545,Bill Withers,18068523,2026-11-25,kworb.net/spotify/listeners.html
+546,Karan Aujla,18048180,2026-11-25,kworb.net/spotify/listeners.html
+547,Sachet Tandon,17996207,2026-11-25,kworb.net/spotify/listeners.html
+548,Lenin Ramírez,17994693,2026-11-25,kworb.net/spotify/listeners.html
+549,Roddy Ricch,17985388,2026-11-25,kworb.net/spotify/listeners.html
+550,La Arrolladora Banda El Limón De Rene Camacho,17979782,2026-11-25,kworb.net/spotify/listeners.html
+551,Sai Abhyankkar,17951132,2026-11-25,kworb.net/spotify/listeners.html
+552,bôa,17933554,2026-11-25,kworb.net/spotify/listeners.html
+553,BLACKPINK,17911926,2026-11-25,kworb.net/spotify/listeners.html
+554,F1 The Album,17887886,2026-11-25,kworb.net/spotify/listeners.html
+555,John Mayer,17883154,2026-11-25,kworb.net/spotify/listeners.html
+556,Tulus,17877214,2026-11-25,kworb.net/spotify/listeners.html
+557,Sixpence None The Richer,17874704,2026-11-25,kworb.net/spotify/listeners.html
+558,3 Doors Down,17851054,2026-11-25,kworb.net/spotify/listeners.html
+559,Darell,17845884,2026-11-25,kworb.net/spotify/listeners.html
+560,Pearl Jam,17843265,2026-11-25,kworb.net/spotify/listeners.html
+561,Dean Martin,17748634,2026-11-25,kworb.net/spotify/listeners.html
+562,Gesaffelstein,17718541,2026-11-25,kworb.net/spotify/listeners.html
+563,Jonita Gandhi,17713721,2026-11-25,kworb.net/spotify/listeners.html
+564,Lil Nas X,17701235,2026-11-25,kworb.net/spotify/listeners.html
+565,Skepta,17667219,2026-11-25,kworb.net/spotify/listeners.html
+566,Palak Muchhal,17666862,2026-11-25,kworb.net/spotify/listeners.html
+567,Beach House,17582214,2026-11-25,kworb.net/spotify/listeners.html
+568,Eslabon Armado,17578512,2026-11-25,kworb.net/spotify/listeners.html
+569,Asees Kaur,17573584,2026-11-25,kworb.net/spotify/listeners.html
+570,Calibre 50,17563707,2026-11-25,kworb.net/spotify/listeners.html
+571,Coolio,17561445,2026-11-25,kworb.net/spotify/listeners.html
+572,Kelly Rowland,17559458,2026-11-25,kworb.net/spotify/listeners.html
+573,Fergie,17531644,2026-11-25,kworb.net/spotify/listeners.html
+574,LE SSERAFIM,17512281,2026-11-25,kworb.net/spotify/listeners.html
+575,Foster The People,17500049,2026-11-25,kworb.net/spotify/listeners.html
+576,Omar Apollo,17467624,2026-11-25,kworb.net/spotify/listeners.html
+577,Lata Mangeshkar,17465543,2026-11-25,kworb.net/spotify/listeners.html
+578,Shaboozey,17464021,2026-11-25,kworb.net/spotify/listeners.html
+579,COLORS,17461980,2026-11-25,kworb.net/spotify/listeners.html
+580,The Lumineers,17455604,2026-11-25,kworb.net/spotify/listeners.html
+581,Steve Aoki,17443437,2026-11-25,kworb.net/spotify/listeners.html
+582,Cosculluela,17411724,2026-11-25,kworb.net/spotify/listeners.html
+583,Ray Dalton,17328793,2026-11-25,kworb.net/spotify/listeners.html
+584,John Newman,17315847,2026-11-25,kworb.net/spotify/listeners.html
+585,Blondie,17283114,2026-11-25,kworb.net/spotify/listeners.html
+586,Myles Smith,17282320,2026-11-25,kworb.net/spotify/listeners.html
+587,Electric Light Orchestra,17274452,2026-11-25,kworb.net/spotify/listeners.html
+588,Duran Duran,17257113,2026-11-25,kworb.net/spotify/listeners.html
+589,Harris Jayaraj,17236569,2026-11-25,kworb.net/spotify/listeners.html
+590,Shania Twain,17232129,2026-11-25,kworb.net/spotify/listeners.html
+591,M83,17213149,2026-11-25,kworb.net/spotify/listeners.html
+592,Devi Sri Prasad,17211326,2026-11-25,kworb.net/spotify/listeners.html
+593,Labrinth,17204405,2026-11-25,kworb.net/spotify/listeners.html
+594,Rick Ross,17199291,2026-11-25,kworb.net/spotify/listeners.html
+595,The Smashing Pumpkins,17146762,2026-11-25,kworb.net/spotify/listeners.html
+596,Alejandro Fernández,17128580,2026-11-25,kworb.net/spotify/listeners.html
+597,Sexyy Red,17127023,2026-11-25,kworb.net/spotify/listeners.html
+598,Creed,17125876,2026-11-25,kworb.net/spotify/listeners.html
+599,Nat King Cole,17115096,2026-11-25,kworb.net/spotify/listeners.html
+600,Paulo Londra,17111843,2026-11-25,kworb.net/spotify/listeners.html
+601,The Strokes,17095468,2026-11-25,kworb.net/spotify/listeners.html
+602,FISHER,17084751,2026-11-25,kworb.net/spotify/listeners.html
+603,DJ Luian,17047460,2026-11-25,kworb.net/spotify/listeners.html
+604,Tones And I,17016090,2026-11-25,kworb.net/spotify/listeners.html
+605,Roxette,17006664,2026-11-25,kworb.net/spotify/listeners.html
+606,Kunaal Vermaa,16994094,2026-11-25,kworb.net/spotify/listeners.html
+607,Piso 21,16987716,2026-11-25,kworb.net/spotify/listeners.html
+608,League of Legends,16952982,2026-11-25,kworb.net/spotify/listeners.html
+609,Los Enanitos Verdes,16943875,2026-11-25,kworb.net/spotify/listeners.html
+610,Santana,16929276,2026-11-25,kworb.net/spotify/listeners.html
+611,The Verve,16918284,2026-11-25,kworb.net/spotify/listeners.html
+612,Bon Iver,16893210,2026-11-25,kworb.net/spotify/listeners.html
+613,Tony Dize,16860688,2026-11-25,kworb.net/spotify/listeners.html
+614,Wale,16849642,2026-11-25,kworb.net/spotify/listeners.html
+615,Hotel Ugly,16848193,2026-11-25,kworb.net/spotify/listeners.html
+616,GIMS,16843838,2026-11-25,kworb.net/spotify/listeners.html
+617,Alphaville,16809583,2026-11-25,kworb.net/spotify/listeners.html
+618,Juan Luis Guerra 4.40,16798678,2026-11-25,kworb.net/spotify/listeners.html
+619,Kacey Musgraves,16794949,2026-11-25,kworb.net/spotify/listeners.html
+620,Slipknot,16794559,2026-11-25,kworb.net/spotify/listeners.html
+621,Meek Mill,16784108,2026-11-25,kworb.net/spotify/listeners.html
+622,NIKI,16742460,2026-11-25,kworb.net/spotify/listeners.html
+623,Aya Nakamura,16726836,2026-11-25,kworb.net/spotify/listeners.html
+624,Dave Stewart,16722436,2026-11-25,kworb.net/spotify/listeners.html
+625,felix jaehn,16717523,2026-11-25,kworb.net/spotify/listeners.html
+626,STELLA LEFTY,16681714,2026-11-25,kworb.net/spotify/listeners.html
+627,Jatin-Lalit,16676518,2026-11-25,kworb.net/spotify/listeners.html
+628,The Pussycat Dolls,16675016,2026-11-25,kworb.net/spotify/listeners.html
+629,Carlos Vives,16671134,2026-11-25,kworb.net/spotify/listeners.html
+630,Rod Stewart,16664006,2026-11-25,kworb.net/spotify/listeners.html
+631,Ricky Martin,16655007,2026-11-25,kworb.net/spotify/listeners.html
+632,Randy Nota Loca,16630807,2026-11-25,kworb.net/spotify/listeners.html
+633,Topic,16604853,2026-11-25,kworb.net/spotify/listeners.html
+634,Bleachers,16571666,2026-11-25,kworb.net/spotify/listeners.html
+635,Yan Block,16566031,2026-11-25,kworb.net/spotify/listeners.html
+636,Hariharan,16564039,2026-11-25,kworb.net/spotify/listeners.html
+637,Armaan Malik,16558168,2026-11-25,kworb.net/spotify/listeners.html
+638,ROA,16540451,2026-11-25,kworb.net/spotify/listeners.html
+639,Chris Isaak,16532384,2026-11-25,kworb.net/spotify/listeners.html
+640,Boney M.,16469333,2026-11-25,kworb.net/spotify/listeners.html
+641,Benny Dayal,16452982,2026-11-25,kworb.net/spotify/listeners.html
+642,Disco Lines,16437778,2026-11-25,kworb.net/spotify/listeners.html
+643,Mustafa Zahid,16436155,2026-11-25,kworb.net/spotify/listeners.html
+644,Kumar Sanu,16422023,2026-11-25,kworb.net/spotify/listeners.html
+645,Sting,16405845,2026-11-25,kworb.net/spotify/listeners.html
+646,Henrique & Juliano,16402029,2026-11-25,kworb.net/spotify/listeners.html
+647,Jasleen Royal,16396600,2026-11-25,kworb.net/spotify/listeners.html
+648,Banjaare,16390986,2026-11-25,kworb.net/spotify/listeners.html
+649,Roop Kumar Rathod,16380692,2026-11-25,kworb.net/spotify/listeners.html
+650,Lil Tecca,16376338,2026-11-25,kworb.net/spotify/listeners.html
+651,No Doubt,16368781,2026-11-25,kworb.net/spotify/listeners.html
+652,America,16364513,2026-11-25,kworb.net/spotify/listeners.html
+653,Sid Sriram,16359253,2026-11-25,kworb.net/spotify/listeners.html
+654,Alleh,16349503,2026-11-25,kworb.net/spotify/listeners.html
+655,LATIN MAFIA,16337842,2026-11-25,kworb.net/spotify/listeners.html
+656,Eurythmics,16318138,2026-11-25,kworb.net/spotify/listeners.html
+657,Ultra Naté,16308662,2026-11-25,kworb.net/spotify/listeners.html
+658,Zé Neto & Cristiano,16293508,2026-11-25,kworb.net/spotify/listeners.html
+659,Alemán,16289143,2026-11-25,kworb.net/spotify/listeners.html
+660,Lyanno,16281195,2026-11-25,kworb.net/spotify/listeners.html
+661,fun.,16261186,2026-11-25,kworb.net/spotify/listeners.html
+662,Mambo Kingz,16220868,2026-11-25,kworb.net/spotify/listeners.html
+663,Los Dareyes De La Sierra,16182319,2026-11-25,kworb.net/spotify/listeners.html
+664,Alfredo Olivas,16165315,2026-11-25,kworb.net/spotify/listeners.html
+665,Faheem Abdullah,16160429,2026-11-25,kworb.net/spotify/listeners.html
+666,Felipe e Rodrigo,16156701,2026-11-25,kworb.net/spotify/listeners.html
+667,LOS DOS DE TAMAULIPAS,16145684,2026-11-25,kworb.net/spotify/listeners.html
+668,Rochak Kohli,16142116,2026-11-25,kworb.net/spotify/listeners.html
+669,Melody,16131394,2026-11-25,kworb.net/spotify/listeners.html
+670,Cage The Elephant,16113232,2026-11-25,kworb.net/spotify/listeners.html
+671,Ice Cube,16102650,2026-11-25,kworb.net/spotify/listeners.html
+672,Kailash Kher,16101731,2026-11-25,kworb.net/spotify/listeners.html
+673,Jhené Aiko,16088890,2026-11-25,kworb.net/spotify/listeners.html
+674,Bobby Helms,16062955,2026-11-25,kworb.net/spotify/listeners.html
+675,Papa Roach,16048081,2026-11-25,kworb.net/spotify/listeners.html
+676,Sufjan Stevens,16018398,2026-11-25,kworb.net/spotify/listeners.html
+677,The Game,16008174,2026-11-25,kworb.net/spotify/listeners.html
+678,Ms. Lauryn Hill,16001428,2026-11-25,kworb.net/spotify/listeners.html
+679,Audioslave,15992226,2026-11-25,kworb.net/spotify/listeners.html
+680,Alesso,15984832,2026-11-25,kworb.net/spotify/listeners.html
+681,NATTI NATASHA,15957159,2026-11-25,kworb.net/spotify/listeners.html
+682,Kavita Krishnamurthy,15915451,2026-11-25,kworb.net/spotify/listeners.html
+683,Noah Cyrus,15877390,2026-11-25,kworb.net/spotify/listeners.html
+684,Ian Asher,15858312,2026-11-25,kworb.net/spotify/listeners.html
+685,L.V.,15833714,2026-11-25,kworb.net/spotify/listeners.html
+686,Hamza Malik,15816787,2026-11-25,kworb.net/spotify/listeners.html
+687,Chief Keef,15801344,2026-11-25,kworb.net/spotify/listeners.html
+688,Elvis Crespo,15774176,2026-11-25,kworb.net/spotify/listeners.html
+689,The Cardigans,15752278,2026-11-25,kworb.net/spotify/listeners.html
+690,Quavo,15700564,2026-11-25,kworb.net/spotify/listeners.html
+691,Maria Becerra,15693654,2026-11-25,kworb.net/spotify/listeners.html
+692,SOLTO (FR),15672471,2026-11-25,kworb.net/spotify/listeners.html
+693,Kate Bush,15657960,2026-11-25,kworb.net/spotify/listeners.html
+694,Rashmi Virag,15634613,2026-11-25,kworb.net/spotify/listeners.html
+695,Lin-Manuel Miranda,15633613,2026-11-25,kworb.net/spotify/listeners.html
+696,Hugo & Guilherme,15624194,2026-11-25,kworb.net/spotify/listeners.html
+697,Madison Beer,15596592,2026-11-25,kworb.net/spotify/listeners.html
+698,Neha Kakkar,15576833,2026-11-25,kworb.net/spotify/listeners.html
+699,Jesse & Joy,15572254,2026-11-25,kworb.net/spotify/listeners.html
+700,Salim–Sulaiman,15547450,2026-11-25,kworb.net/spotify/listeners.html
+701,JID,15547341,2026-11-25,kworb.net/spotify/listeners.html
+702,K. S. Chithra,15431863,2026-11-25,kworb.net/spotify/listeners.html
+703,Marc Seguí,15420167,2026-11-25,kworb.net/spotify/listeners.html
+704,Asha Bhosle,15416640,2026-11-25,kworb.net/spotify/listeners.html
+705,Lloyd,15388673,2026-11-25,kworb.net/spotify/listeners.html
+706,Jaani,15379667,2026-11-25,kworb.net/spotify/listeners.html
+707,Juan Gabriel,15378425,2026-11-25,kworb.net/spotify/listeners.html
+708,MAGIC!,15374702,2026-11-25,kworb.net/spotify/listeners.html
+709,Icona Pop,15373574,2026-11-25,kworb.net/spotify/listeners.html
+710,Lukas Graham,15357472,2026-11-25,kworb.net/spotify/listeners.html
+711,The Temper Trap,15342974,2026-11-25,kworb.net/spotify/listeners.html
+712,Mc Jacaré,15342114,2026-11-25,kworb.net/spotify/listeners.html
+713,Yorghaki,15333895,2026-11-25,kworb.net/spotify/listeners.html
+714,Los Tigres Del Norte,15331571,2026-11-25,kworb.net/spotify/listeners.html
+715,d4vd,15324558,2026-11-25,kworb.net/spotify/listeners.html
+716,CeeLo Green,15319504,2026-11-25,kworb.net/spotify/listeners.html
+717,Rvssian,15311066,2026-11-25,kworb.net/spotify/listeners.html
+718,Wizkid,15304572,2026-11-25,kworb.net/spotify/listeners.html
+719,Sadhana Sargam,15289801,2026-11-25,kworb.net/spotify/listeners.html
+720,Jorge & Mateus,15288548,2026-11-25,kworb.net/spotify/listeners.html
+721,Jory Boy,15282100,2026-11-25,kworb.net/spotify/listeners.html
+722,Julia Michaels,15278765,2026-11-25,kworb.net/spotify/listeners.html
+723,Pamungkas,15273252,2026-11-25,kworb.net/spotify/listeners.html
+724,Matheus & Kauan,15270095,2026-11-25,kworb.net/spotify/listeners.html
+725,Omar Camacho,15253369,2026-11-25,kworb.net/spotify/listeners.html
+726,LANY,15248264,2026-11-25,kworb.net/spotify/listeners.html
+727,Parampara Tandon,15242539,2026-11-25,kworb.net/spotify/listeners.html
+728,GloRilla,15241152,2026-11-25,kworb.net/spotify/listeners.html
+729,Sukhwinder Singh,15238284,2026-11-25,kworb.net/spotify/listeners.html
+730,B Praak,15219797,2026-11-25,kworb.net/spotify/listeners.html
+731,The Clash,15200478,2026-11-25,kworb.net/spotify/listeners.html
+732,Luny Tunes,15196481,2026-11-25,kworb.net/spotify/listeners.html
+733,Ozzy Osbourne,15181099,2026-11-25,kworb.net/spotify/listeners.html
+734,Nusrat Fateh Ali Khan,15138446,2026-11-25,kworb.net/spotify/listeners.html
+735,Tracy Chapman,15136775,2026-11-25,kworb.net/spotify/listeners.html
+736,Jelly Roll,15123406,2026-11-25,kworb.net/spotify/listeners.html
+737,Soulja Boy,15123075,2026-11-25,kworb.net/spotify/listeners.html
+738,Crowded House,15111970,2026-11-25,kworb.net/spotify/listeners.html
+739,Madhubanti Bagchi,15110404,2026-11-25,kworb.net/spotify/listeners.html
+740,Eden Muñoz,15083518,2026-11-25,kworb.net/spotify/listeners.html
+741,Gabry Ponte,15064602,2026-11-25,kworb.net/spotify/listeners.html
+742,Cher,15058858,2026-11-25,kworb.net/spotify/listeners.html
+743,Korn,15029010,2026-11-25,kworb.net/spotify/listeners.html
+744,"Héctor ""El Father""",15016134,2026-11-25,kworb.net/spotify/listeners.html
+745,Duki,15016054,2026-11-25,kworb.net/spotify/listeners.html
+746,Gente De Zona,14999766,2026-11-25,kworb.net/spotify/listeners.html
+747,Riley Green,14996738,2026-11-25,kworb.net/spotify/listeners.html
+748,WILLOW,14991119,2026-11-25,kworb.net/spotify/listeners.html
+749,Selena Gomez & The Scene,14991041,2026-11-25,kworb.net/spotify/listeners.html
+750,Los Tucanes De Tijuana,14989852,2026-11-25,kworb.net/spotify/listeners.html
+751,Hans Zimmer,14966982,2026-11-25,kworb.net/spotify/listeners.html
+752,Phoebe Bridgers,14961013,2026-11-25,kworb.net/spotify/listeners.html
+753,Lil Yachty,14960821,2026-11-25,kworb.net/spotify/listeners.html
+754,Snow Patrol,14960264,2026-11-25,kworb.net/spotify/listeners.html
+755,Emmanuel Cortes,14947312,2026-11-25,kworb.net/spotify/listeners.html
+756,Capital Cities,14944685,2026-11-25,kworb.net/spotify/listeners.html
+757,Armin van Buuren,14938724,2026-11-25,kworb.net/spotify/listeners.html
+758,Robbie Williams,14893932,2026-11-25,kworb.net/spotify/listeners.html
+759,Pop Smoke,14822834,2026-11-25,kworb.net/spotify/listeners.html
+760,CYRIL,14816886,2026-11-25,kworb.net/spotify/listeners.html
+761,Pol Granch,14804202,2026-11-25,kworb.net/spotify/listeners.html
+762,Dalex,14787188,2026-11-25,kworb.net/spotify/listeners.html
+763,Dean Lewis,14775843,2026-11-25,kworb.net/spotify/listeners.html
+764,Leon Bridges,14767487,2026-11-25,kworb.net/spotify/listeners.html
+765,Eric Clapton,14763607,2026-11-25,kworb.net/spotify/listeners.html
+766,Nadeem Shravan,14752876,2026-11-25,kworb.net/spotify/listeners.html
+767,Yebba,14733238,2026-11-25,kworb.net/spotify/listeners.html
+768,Grelo,14716367,2026-11-25,kworb.net/spotify/listeners.html
+769,Luar La L,14713949,2026-11-25,kworb.net/spotify/listeners.html
+770,G. V. Prakash,14712971,2026-11-25,kworb.net/spotify/listeners.html
+771,James Blunt,14692211,2026-11-25,kworb.net/spotify/listeners.html
+772,The White Stripes,14653812,2026-11-25,kworb.net/spotify/listeners.html
+773,Elley Duhé,14650671,2026-11-25,kworb.net/spotify/listeners.html
+774,AP Dhillon,14628720,2026-11-25,kworb.net/spotify/listeners.html
+775,Taio Cruz,14622731,2026-11-25,kworb.net/spotify/listeners.html
+776,Lizzy McAlpine,14617558,2026-11-25,kworb.net/spotify/listeners.html
+777,Milky Chance,14609331,2026-11-25,kworb.net/spotify/listeners.html
+778,Little Mix,14587166,2026-11-25,kworb.net/spotify/listeners.html
+779,Nile Rodgers,14583334,2026-11-25,kworb.net/spotify/listeners.html
+780,Mc Rodrigo do CN,14569314,2026-11-25,kworb.net/spotify/listeners.html
+781,Blur,14562935,2026-11-25,kworb.net/spotify/listeners.html
+782,Darshan Raval,14560038,2026-11-25,kworb.net/spotify/listeners.html
+783,Haze,14526251,2026-11-25,kworb.net/spotify/listeners.html
+784,Frankie Valli,14514731,2026-11-25,kworb.net/spotify/listeners.html
+785,Addison Rae,14510834,2026-11-25,kworb.net/spotify/listeners.html
+786,Arcane,14448698,2026-11-25,kworb.net/spotify/listeners.html
+787,Dimitri Vegas,14430880,2026-11-25,kworb.net/spotify/listeners.html
+788,Yuvan Shankar Raja,14398297,2026-11-25,kworb.net/spotify/listeners.html
+789,Ruth B.,14368769,2026-11-25,kworb.net/spotify/listeners.html
+790,Alex Rose,14366368,2026-11-25,kworb.net/spotify/listeners.html
+791,La Factoria,14353839,2026-11-25,kworb.net/spotify/listeners.html
+792,Ben E. King,14327125,2026-11-25,kworb.net/spotify/listeners.html
+793,Edward Maya,14299475,2026-11-25,kworb.net/spotify/listeners.html
+794,Zé Vaqueiro,14294606,2026-11-25,kworb.net/spotify/listeners.html
+795,R. D. Burman,14294509,2026-11-25,kworb.net/spotify/listeners.html
+796,Mc Livinho,14283710,2026-11-25,kworb.net/spotify/listeners.html
+797,Panda,14280488,2026-11-25,kworb.net/spotify/listeners.html
+798,Alec Benjamin,14276627,2026-11-25,kworb.net/spotify/listeners.html
+799,Mc Lele JP,14266763,2026-11-25,kworb.net/spotify/listeners.html
+800,Andy Williams,14261048,2026-11-25,kworb.net/spotify/listeners.html
+801,Kausar Munir,14252658,2026-11-25,kworb.net/spotify/listeners.html
+802,Indila,14242516,2026-11-25,kworb.net/spotify/listeners.html
+803,NLE Choppa,14227197,2026-11-25,kworb.net/spotify/listeners.html
+804,Milo j,14183072,2026-11-25,kworb.net/spotify/listeners.html
+805,Leon Thomas,14177110,2026-11-25,kworb.net/spotify/listeners.html
+806,Shaan,14173963,2026-11-25,kworb.net/spotify/listeners.html
+807,Baby Keem,14163610,2026-11-25,kworb.net/spotify/listeners.html
+808,Mario,14144889,2026-11-25,kworb.net/spotify/listeners.html
+809,Jung Kook,14143298,2026-11-25,kworb.net/spotify/listeners.html
+810,Ace of Base,14142050,2026-11-25,kworb.net/spotify/listeners.html
+811,Cardenales De Nuevo León,14141406,2026-11-25,kworb.net/spotify/listeners.html
+812,Ovi,14122801,2026-11-25,kworb.net/spotify/listeners.html
+813,Bob Dylan,14117560,2026-11-25,kworb.net/spotify/listeners.html
+814,Herencia De Grandes,14113082,2026-11-25,kworb.net/spotify/listeners.html
+815,TWICE,14107059,2026-11-25,kworb.net/spotify/listeners.html
+816,4 Non Blondes,14085734,2026-11-25,kworb.net/spotify/listeners.html
+817,Cassie,14085314,2026-11-25,kworb.net/spotify/listeners.html
+818,New West,14085282,2026-11-25,kworb.net/spotify/listeners.html
+819,Artemas,14073714,2026-11-25,kworb.net/spotify/listeners.html
+820,Leona Lewis,14051731,2026-11-25,kworb.net/spotify/listeners.html
+821,Divya Kumar,14045165,2026-11-25,kworb.net/spotify/listeners.html
+822,Survivor,14042782,2026-11-25,kworb.net/spotify/listeners.html
+823,Tego Calderón,14038478,2026-11-25,kworb.net/spotify/listeners.html
+824,Melanie Martinez,14034320,2026-11-25,kworb.net/spotify/listeners.html
+825,6ix9ine,14022326,2026-11-25,kworb.net/spotify/listeners.html
+826,Mc IG,14020171,2026-11-25,kworb.net/spotify/listeners.html
+827,Fifth Harmony,14009867,2026-11-25,kworb.net/spotify/listeners.html
+828,Yeah Yeah Yeahs,13994255,2026-11-25,kworb.net/spotify/listeners.html
+829,Suki Waterhouse,13983818,2026-11-25,kworb.net/spotify/listeners.html
+830,54 Ultra,13969498,2026-11-25,kworb.net/spotify/listeners.html
+831,Busta Rhymes,13960407,2026-11-25,kworb.net/spotify/listeners.html
+832,Karthik,13953739,2026-11-25,kworb.net/spotify/listeners.html
+833,Miranda!,13917687,2026-11-25,kworb.net/spotify/listeners.html
+834,blackbear,13915210,2026-11-25,kworb.net/spotify/listeners.html
+835,Anand Raj Anand,13900008,2026-11-25,kworb.net/spotify/listeners.html
+836,Marília Mendonça,13887755,2026-11-25,kworb.net/spotify/listeners.html
+837,mgk,13887216,2026-11-25,kworb.net/spotify/listeners.html
+838,The Outfield,13885686,2026-11-25,kworb.net/spotify/listeners.html
+839,João Gustavo e Murilo,13875128,2026-11-25,kworb.net/spotify/listeners.html
+840,Olly Alexander (Years & Years),13872478,2026-11-25,kworb.net/spotify/listeners.html
+841,Talking Heads,13844500,2026-11-25,kworb.net/spotify/listeners.html
+842,ANOTR,13832779,2026-11-25,kworb.net/spotify/listeners.html
+843,Dimitri Vegas & Like Mike,13825096,2026-11-25,kworb.net/spotify/listeners.html
+844,TINI,13818849,2026-11-25,kworb.net/spotify/listeners.html
+845,Kris R.,13813432,2026-11-25,kworb.net/spotify/listeners.html
+846,DJ Japa NK,13783589,2026-11-25,kworb.net/spotify/listeners.html
+847,Grupo Menos É Mais,13776575,2026-11-25,kworb.net/spotify/listeners.html
+848,Lunay,13772616,2026-11-25,kworb.net/spotify/listeners.html
+849,Jorja Smith,13771405,2026-11-25,kworb.net/spotify/listeners.html
+850,Sal Priadi,13771040,2026-11-25,kworb.net/spotify/listeners.html
+851,Rammstein,13769327,2026-11-25,kworb.net/spotify/listeners.html
+852,Clave Especial,13767610,2026-11-25,kworb.net/spotify/listeners.html
+853,Nicki Nicole,13752698,2026-11-25,kworb.net/spotify/listeners.html
+854,Abhijeet,13744640,2026-11-25,kworb.net/spotify/listeners.html
+855,Aditya Rikhari,13697777,2026-11-25,kworb.net/spotify/listeners.html
+856,MC Jvila,13696047,2026-11-25,kworb.net/spotify/listeners.html
+857,Eddy Lover,13670813,2026-11-25,kworb.net/spotify/listeners.html
+858,The Beach Boys,13654565,2026-11-25,kworb.net/spotify/listeners.html
+859,Majid Jordan,13643936,2026-11-25,kworb.net/spotify/listeners.html
+860,Mahalakshmi Iyer,13638361,2026-11-25,kworb.net/spotify/listeners.html
+861,Ari Lesmana,13637814,2026-11-25,kworb.net/spotify/listeners.html
+862,eńau,13630252,2026-11-25,kworb.net/spotify/listeners.html
+863,José Feliciano,13612055,2026-11-25,kworb.net/spotify/listeners.html
+864,Bad Gyal,13608253,2026-11-25,kworb.net/spotify/listeners.html
+865,EsDeeKid,13597702,2026-11-25,kworb.net/spotify/listeners.html
+866,Tippu,13586631,2026-11-25,kworb.net/spotify/listeners.html
+867,Plain White T's,13586441,2026-11-25,kworb.net/spotify/listeners.html
+868,Tiago PZK,13585712,2026-11-25,kworb.net/spotify/listeners.html
+869,Portugal. The Man,13580830,2026-11-25,kworb.net/spotify/listeners.html
+870,Bazzi,13578581,2026-11-25,kworb.net/spotify/listeners.html
+871,Nadhif Basalamah,13578167,2026-11-25,kworb.net/spotify/listeners.html
+872,Morat,13574197,2026-11-25,kworb.net/spotify/listeners.html
+873,Silk Sonic,13550909,2026-11-25,kworb.net/spotify/listeners.html
+874,MARINA,13527008,2026-11-25,kworb.net/spotify/listeners.html
+875,Yung Lean,13521065,2026-11-25,kworb.net/spotify/listeners.html
+876,Willie Colón,13503835,2026-11-25,kworb.net/spotify/listeners.html
+877,Jeff Buckley,13502209,2026-11-25,kworb.net/spotify/listeners.html
+878,t.A.T.u.,13487068,2026-11-25,kworb.net/spotify/listeners.html
+879,Galantis,13484026,2026-11-25,kworb.net/spotify/listeners.html
+880,She & Him,13472316,2026-11-25,kworb.net/spotify/listeners.html
+881,Ankit Tiwari,13444680,2026-11-25,kworb.net/spotify/listeners.html
+882,mikeeysmind,13435104,2026-11-25,kworb.net/spotify/listeners.html
+883,Vicente Fernández,13398681,2026-11-25,kworb.net/spotify/listeners.html
+884,Bobby Pulido,13391911,2026-11-25,kworb.net/spotify/listeners.html
+885,Chayanne,13377162,2026-11-25,kworb.net/spotify/listeners.html
+886,Fontaines D.C.,13375779,2026-11-25,kworb.net/spotify/listeners.html
+887,Zendaya,13353923,2026-11-25,kworb.net/spotify/listeners.html
+888,WALK THE MOON,13349012,2026-11-25,kworb.net/spotify/listeners.html
+889,Satinder Sartaaj,13348208,2026-11-25,kworb.net/spotify/listeners.html
+890,NewJeans,13338593,2026-11-25,kworb.net/spotify/listeners.html
+891,Iyaz,13335652,2026-11-25,kworb.net/spotify/listeners.html
+892,Haddaway,13323371,2026-11-25,kworb.net/spotify/listeners.html
+893,Ciara,13311001,2026-11-25,kworb.net/spotify/listeners.html
+894,Latto,13304377,2026-11-25,kworb.net/spotify/listeners.html
+895,El Americano 4KT,13277319,2026-11-25,kworb.net/spotify/listeners.html
+896,bees & honey,13270360,2026-11-25,kworb.net/spotify/listeners.html
+897,Priya Saraiya,13264761,2026-11-25,kworb.net/spotify/listeners.html
+898,John Williams,13257269,2026-11-25,kworb.net/spotify/listeners.html
+899,Ikky,13254428,2026-11-25,kworb.net/spotify/listeners.html
+900,La Oreja de Van Gogh,13249752,2026-11-25,kworb.net/spotify/listeners.html
+901,Polo G,13241524,2026-11-25,kworb.net/spotify/listeners.html
+902,LMFAO,13240494,2026-11-25,kworb.net/spotify/listeners.html
+903,NATTAN,13230487,2026-11-25,kworb.net/spotify/listeners.html
+904,070 Shake,13215791,2026-11-25,kworb.net/spotify/listeners.html
+905,Vivek,13209398,2026-11-25,kworb.net/spotify/listeners.html
+906,Cristian Castro,13197939,2026-11-25,kworb.net/spotify/listeners.html
+907,Starship,13186234,2026-11-25,kworb.net/spotify/listeners.html
+908,Raj Shekhar,13183010,2026-11-25,kworb.net/spotify/listeners.html
+909,F3miii,13182503,2026-11-25,kworb.net/spotify/listeners.html
+910,Hades66,13176147,2026-11-25,kworb.net/spotify/listeners.html
+911,J Alvarez,13169198,2026-11-25,kworb.net/spotify/listeners.html
+912,Jósean Log,13143321,2026-11-25,kworb.net/spotify/listeners.html
+913,Alice In Chains,13139412,2026-11-25,kworb.net/spotify/listeners.html
+914,Gusttavo Lima,13138728,2026-11-25,kworb.net/spotify/listeners.html
+915,Cody Johnson,13129364,2026-11-25,kworb.net/spotify/listeners.html
+916,Anuradha Paudwal,13126904,2026-11-25,kworb.net/spotify/listeners.html
+917,Bring Me The Horizon,13094147,2026-11-25,kworb.net/spotify/listeners.html
+918,Nio Garcia,13092808,2026-11-25,kworb.net/spotify/listeners.html
+919,Gajendra Verma,13083645,2026-11-25,kworb.net/spotify/listeners.html
+920,Neeraj Shridhar,13047063,2026-11-25,kworb.net/spotify/listeners.html
+921,Laura Pausini,13031932,2026-11-25,kworb.net/spotify/listeners.html
+922,Shekhar Ravjiani,13028771,2026-11-25,kworb.net/spotify/listeners.html
+923,MC GP,13024490,2026-11-25,kworb.net/spotify/listeners.html
+924,Morad,12997448,2026-11-25,kworb.net/spotify/listeners.html
+925,WizTheMc,12995147,2026-11-25,kworb.net/spotify/listeners.html
+926,ELENA ROSE,12962482,2026-11-25,kworb.net/spotify/listeners.html
+927,Lady A,12958971,2026-11-25,kworb.net/spotify/listeners.html
+928,Flume,12940184,2026-11-25,kworb.net/spotify/listeners.html
+929,Jay Sean,12917442,2026-11-25,kworb.net/spotify/listeners.html
+930,Belinda,12904702,2026-11-25,kworb.net/spotify/listeners.html
+931,Banda El Recodo,12883157,2026-11-25,kworb.net/spotify/listeners.html
+932,Pablo Alborán,12882007,2026-11-25,kworb.net/spotify/listeners.html
+933,Chrystal,12880482,2026-11-25,kworb.net/spotify/listeners.html
+934,Mumford & Sons,12878878,2026-11-25,kworb.net/spotify/listeners.html
+935,Soda Stereo,12865577,2026-11-25,kworb.net/spotify/listeners.html
+936,Yng Lvcas,12860407,2026-11-25,kworb.net/spotify/listeners.html
+937,David Kushner,12853640,2026-11-25,kworb.net/spotify/listeners.html
+938,Spice Girls,12848549,2026-11-25,kworb.net/spotify/listeners.html
+939,Slayyyter,12839257,2026-11-25,kworb.net/spotify/listeners.html
+940,Zoé,12821260,2026-11-25,kworb.net/spotify/listeners.html
+941,Bradley Cooper,12757169,2026-11-25,kworb.net/spotify/listeners.html
+942,Dhanda Nyoliwala,12738728,2026-11-25,kworb.net/spotify/listeners.html
+943,Passenger,12737581,2026-11-25,kworb.net/spotify/listeners.html
+944,Men At Work,12724964,2026-11-25,kworb.net/spotify/listeners.html
+945,Akhil Sachdeva,12719135,2026-11-25,kworb.net/spotify/listeners.html
+946,Neil Young,12715253,2026-11-25,kworb.net/spotify/listeners.html
+947,Phantogram,12709168,2026-11-25,kworb.net/spotify/listeners.html
+948,Jyotica Tangri,12707431,2026-11-25,kworb.net/spotify/listeners.html
+949,John Summit,12705264,2026-11-25,kworb.net/spotify/listeners.html
+950,Espinoza Paz,12704361,2026-11-25,kworb.net/spotify/listeners.html
+951,Staind,12701717,2026-11-25,kworb.net/spotify/listeners.html
+952,The Walters,12658395,2026-11-25,kworb.net/spotify/listeners.html
+953,Jaideep Sahni,12646677,2026-11-25,kworb.net/spotify/listeners.html
+954,Jasiel Nuñez,12641174,2026-11-25,kworb.net/spotify/listeners.html
+955,Tina Turner,12631899,2026-11-25,kworb.net/spotify/listeners.html
+956,DJ Nelson,12624743,2026-11-25,kworb.net/spotify/listeners.html
+957,Ricardo Arjona,12622518,2026-11-25,kworb.net/spotify/listeners.html
+958,Thaman S,12617984,2026-11-25,kworb.net/spotify/listeners.html
+959,Shafqat Amanat Ali,12607567,2026-11-25,kworb.net/spotify/listeners.html
+960,MC Tuto,12598785,2026-11-25,kworb.net/spotify/listeners.html
+961,Boy Wonder CF,12582245,2026-11-25,kworb.net/spotify/listeners.html
+962,Altamash Faridi,12568778,2026-11-25,kworb.net/spotify/listeners.html
+963,Trueno,12554275,2026-11-25,kworb.net/spotify/listeners.html
+964,SYML,12546813,2026-11-25,kworb.net/spotify/listeners.html
+965,Clarent,12546596,2026-11-25,kworb.net/spotify/listeners.html
+966,Kenny Rogers,12534913,2026-11-25,kworb.net/spotify/listeners.html
+967,Guru Randhawa,12503911,2026-11-25,kworb.net/spotify/listeners.html
+968,Luan Santana,12503502,2026-11-25,kworb.net/spotify/listeners.html
+969,Roni,12503030,2026-11-25,kworb.net/spotify/listeners.html
+970,Chicago,12493204,2026-11-25,kworb.net/spotify/listeners.html
+971,Natalia Lafourcade,12490606,2026-11-25,kworb.net/spotify/listeners.html
+972,Counting Crows,12484213,2026-11-25,kworb.net/spotify/listeners.html
+973,Brray,12475381,2026-11-25,kworb.net/spotify/listeners.html
+974,Avenged Sevenfold,12463226,2026-11-25,kworb.net/spotify/listeners.html
+975,Harshdeep Kaur,12462820,2026-11-25,kworb.net/spotify/listeners.html
+976,Léo Foguete,12460227,2026-11-25,kworb.net/spotify/listeners.html
+977,Jon Z,12459733,2026-11-25,kworb.net/spotify/listeners.html
+978,Soundgarden,12447596,2026-11-25,kworb.net/spotify/listeners.html
+979,PNAU,12441618,2026-11-25,kworb.net/spotify/listeners.html
+980,Diego & Victor Hugo,12428361,2026-11-25,kworb.net/spotify/listeners.html
+981,Virlan Garcia,12410273,2026-11-25,kworb.net/spotify/listeners.html
+982,Brooks & Dunn,12369945,2026-11-25,kworb.net/spotify/listeners.html
+983,Mari Fernandez,12369896,2026-11-25,kworb.net/spotify/listeners.html
+984,Adolescent's Orquesta,12357652,2026-11-25,kworb.net/spotify/listeners.html
+985,José José,12346794,2026-11-25,kworb.net/spotify/listeners.html
+986,Diddy,12345631,2026-11-25,kworb.net/spotify/listeners.html
+987,KHEA,12343855,2026-11-25,kworb.net/spotify/listeners.html
+988,RÜFÜS DU SOL,12332929,2026-11-25,kworb.net/spotify/listeners.html
+989,Luan Pereira,12324628,2026-11-25,kworb.net/spotify/listeners.html
+990,Seeb,12314930,2026-11-25,kworb.net/spotify/listeners.html
+991,Groove Armada,12308577,2026-11-25,kworb.net/spotify/listeners.html
+992,Franz Ferdinand,12303578,2026-11-25,kworb.net/spotify/listeners.html
+993,Ñejo,12299542,2026-11-25,kworb.net/spotify/listeners.html
+994,6LACK,12298217,2026-11-25,kworb.net/spotify/listeners.html
+995,A$AP Ferg,12291258,2026-11-25,kworb.net/spotify/listeners.html
+996,Edgardo Nuñez,12290546,2026-11-25,kworb.net/spotify/listeners.html
+997,Arko,12287381,2026-11-25,kworb.net/spotify/listeners.html
+998,YNW Melly,12274467,2026-11-25,kworb.net/spotify/listeners.html
+999,Danger Mouse,12266730,2026-11-25,kworb.net/spotify/listeners.html
+1000,Simone Mendes,12248476,2026-11-25,kworb.net/spotify/listeners.html
