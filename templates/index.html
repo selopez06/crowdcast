@@ -1,178 +1,55 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">  <!-- text encoding, so symbols like % show correctly -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">  <!-- fit phone screens -->
-  <title>CrowdCast</title>
-  <style>
-    /* ---- Colors in one place (CSS variables): dark theme with an orange accent ---- */
-    :root {
-      color-scheme: dark;     /* tells the browser to draw dropdowns, checkboxes and scrollbars in dark style */
-      --bg: #0d0f14;          /* page background (near black) */
-      --card: #161a22;        /* card background (slightly lighter) */
-      --field: #1d222c;       /* input box background */
-      --line: #2a303c;        /* thin borders and dividers */
-      --ink: #e8eaf0;         /* main text (off-white, easier on the eyes than pure white) */
-      --muted: #9aa3b5;       /* gray helper text */
-      --accent: #ff7a1a;      /* orange: brand color for button, highlights, top 3 */
-      --accent-dark: #e8650a; /* button hover */
-      --accent-soft: rgba(255, 122, 26, 0.14);  /* see-through orange for highlighted rows */
-      --on-accent: #1a0e04;   /* dark text on orange, so it stays readable */
-      --high: #3ddc84;        /* green: likely to sell well */
-      --mid: #f5c542;         /* yellow: middle */
-      --low: #ff5c5c;         /* red: risky */
-    }
-    * { box-sizing: border-box; }  /* widths include padding, so things line up */
-    body {
-      margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--ink);
-      background: radial-gradient(900px 400px at 50% -120px, rgba(255, 122, 26, 0.18), transparent 70%), var(--bg);  /* soft orange glow at the top */
-      background-attachment: fixed; min-height: 100vh;  /* glow stays put while scrolling; fill the whole window */
-    }
+{% extends "base.html" %}  {# use the shared outline (header, footer, styles) from base.html #}
 
-    /* ---- Header ---- */
-    header { padding: 36px 16px 22px; }
-    .wrap { max-width: 760px; margin: 0 auto; }  /* centered column */
-    header h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: 0.3px; }
-    header h1 .accent { color: var(--accent); }  /* "Cast" in orange */
-    header p { margin: 8px 0 0; color: var(--muted); line-height: 1.45; }
-
-    /* ---- Cards (the boxes) ---- */
-    main { padding: 0 16px 40px; }
-    .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); padding: 22px; }
-    .card + .card { margin-top: 18px; }  /* space between stacked cards */
-
-    /* ---- Form ---- */
-    label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.6px; }
-    input[type=text], select { width: 100%; padding: 11px 12px; font-size: 16px; color: var(--ink); background: var(--field); border: 1px solid var(--line); border-radius: 8px; }
-    input::placeholder { color: #6b7385; }  /* gray example text */
-    input[type=text]:focus, select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }  /* orange glow when typing */
-    .field { margin-bottom: 16px; }
-    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }  /* two inputs side by side */
-    .check { display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--ink); text-transform: none; letter-spacing: 0; font-weight: 500; }
-    .check input { width: 18px; height: 18px; accent-color: var(--accent); }  /* orange checkbox */
-    button { width: 100%; margin-top: 6px; padding: 13px; font-size: 16px; font-weight: 700; color: var(--on-accent); background: var(--accent); border: 0; border-radius: 8px; cursor: pointer; }
-    button:hover { background: var(--accent-dark); }
-
-    /* ---- Messages ---- */
-    .error { margin-top: 16px; padding: 12px 14px; border-radius: 8px; background: rgba(255, 92, 92, 0.1); color: #ff9a9a; border-left: 4px solid var(--low); }
-    .found { margin-top: 16px; padding: 12px 14px; border-radius: 8px; background: rgba(61, 220, 132, 0.1); color: var(--high); border-left: 4px solid var(--high); }  /* green confirmation */
-    .hint { margin: -6px 0 16px; font-size: 13px; color: var(--muted); }  /* small gray tip under the artist row */
-
-    /* ---- Results ---- */
-    .results-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px; }
-    .results-head h2 { margin: 0; font-size: 20px; }
-    .scenario { color: var(--muted); font-size: 14px; }
-    .city { display: grid; grid-template-columns: 34px 1fr 64px; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
-    .city:last-child { border-bottom: 0; }
-    .rank { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 700; background: var(--field); color: var(--muted); }
-    .top .rank { background: var(--accent); color: var(--on-accent); }  /* top 3 get an orange badge */
-    .name { font-weight: 600; }
-    .name small { color: var(--muted); font-weight: 400; }
-    .track { height: 8px; background: #262c38; border-radius: 99px; margin-top: 6px; overflow: hidden; }  /* dark bar behind */
-    .fill { height: 100%; border-radius: 99px; }  /* colored bar on top */
-    .pct { text-align: right; font-weight: 700; font-size: 17px; }
-    .high .fill { background: var(--high); } .high .pct { color: var(--high); }
-    .mid  .fill { background: var(--mid); }  .mid  .pct { color: var(--mid); }
-    .low  .fill { background: var(--low); }  .low  .pct { color: var(--low); }
-    .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin: 10px 0 4px; }
-    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
-
-    /* ---- Fan view ---- */
-    .pick { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-left: 6px solid var(--accent); }
-    .pick .big { font-size: 46px; font-weight: 800; line-height: 1; }
-    .pick .where { font-size: 21px; font-weight: 700; margin: 2px 0 4px; }
-    .pick .sub { color: var(--muted); font-size: 14px; }
-    .pick.high .big { color: var(--high); } .pick.mid .big { color: var(--mid); } .pick.low .big { color: var(--low); }
-    .city.mine { background: var(--accent-soft); box-shadow: inset 0 0 0 1px rgba(255, 122, 26, 0.4); border-radius: 8px; padding-left: 8px; padding-right: 8px; }  /* the fan's city in the list */
-
-    /* ---- Venue finder ---- */
-    .venue h2 { margin: 0 0 14px; font-size: 20px; }
-    .demand { color: var(--muted); margin-bottom: 14px; }
-    .demand b { color: var(--ink); font-size: 22px; }
-    .bestfit { background: var(--accent-soft); box-shadow: inset 0 0 0 1px rgba(255, 122, 26, 0.4); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
-    .bestfit .label { font-size: 12px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--accent); }
-    .bestfit .vname { font-size: 20px; font-weight: 700; margin: 2px 0; }
-    .vtable { width: 100%; border-collapse: collapse; font-size: 14px; }
-    .vtable th { text-align: left; color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; padding: 6px 8px; border-bottom: 1px solid var(--line); }
-    .vtable td { padding: 8px; border-bottom: 1px solid var(--line); }
-    .vtable td.num, .vtable th.num { text-align: right; }  /* numbers AND their headings line up on the right */
-    .vtable td.fitcol { color: var(--muted); padding-left: 18px; white-space: nowrap; }  /* fit label on one line */
-    .vtable td.fit-good-size { color: var(--high); font-weight: 600; }  /* green */
-    .vtable td.fit-too-small { color: var(--mid); }  /* yellow: fans left out */
-    .warnline { color: var(--mid); margin-top: 4px; }  /* yellow note under the best fit */
-    .vtable th:last-child { padding-left: 18px; }  /* line the Fit heading up with its column */
-    .fill { background: var(--accent); }  /* demand bars are orange */
-    .pct { color: var(--ink); font-variant-numeric: tabular-nums; }  /* tabular-nums: every digit the same width, so numbers line up */
-    .pick .big { color: var(--accent); text-align: right; }
-    .pick .unit { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-top: 4px; }
-    .pricerow { display: flex; align-items: center; gap: 16px; }  /* box and toggle side by side */
-    .pricerow input[type=text] { flex: 1; }  /* box takes the leftover width */
-    .toggle { margin: 0; white-space: nowrap; }  /* keep "Use this price" on one line */
-    .hint#price_hint { margin: 6px 0 0; }
-    input:disabled { opacity: 0.45; cursor: not-allowed; }  /* greyed-out price box when the toggle is off */
-    .vtable tr.is-best td { background: var(--accent-soft); }  /* highlight the best-fit row */
-    .vtable a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--muted); }  /* venue name links to its source */
-    .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 99px; margin-left: 6px; vertical-align: middle; }
-    .tag.fit { background: var(--accent); color: var(--on-accent); }
-    .tag.warn { background: rgba(245, 197, 66, 0.15); color: var(--mid); }
-    .small { font-size: 13px; color: var(--muted); margin: 12px 0 0; }
-    .small b { color: var(--ink); }
-    .place { color: var(--muted); font-size: 12px; margin-left: 6px; }  /* suburb name next to a venue */
-
-    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 22px; }
-    @media (max-width: 520px) { .row { grid-template-columns: 1fr; } }  /* phones: stack the inputs */
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <h1>Crowd<span class="accent">Cast</span></h1>
-      <p>Artists: see which of 27 Southeast cities a show would sell best in. Fans: pick your city to see how a show there would do.</p>
-    </div>
-  </header>
-
-  <main>
-    <div class="wrap">
+{% block content %}
       {# The form sends its values back to the same page with POST #}
       <form method="post" class="card">
-        <div class="row">  {# artist name and listener count side by side #}
-          <div class="field">
-            <label for="artist">Artist (top 1,000 on Spotify)</label>
-            {# list="artist-list" connects this box to the suggestions below, so names appear as you type #}
-            <input type="text" id="artist" name="artist" value="{{ form.artist }}" list="artist-list" placeholder="e.g. Noah Kahan" autocomplete="off">
-            <datalist id="artist-list">
-              {% for name in artist_names %}<option value="{{ name }}">{% endfor %}  {# 1,000 suggestions #}
-            </datalist>
+        <div class="group">
+          <div class="step"><span class="num">1</span> Artist</div>
+          <div class="row">  {# artist name and listener count side by side #}
+            <div class="field">
+              <label for="artist">Artist (top 1,000 on Spotify)</label>
+              {# list="artist-list" connects this box to the suggestions below, so names appear as you type #}
+              <input type="text" id="artist" name="artist" value="{{ form.artist }}" list="artist-list" placeholder="e.g. Noah Kahan" autocomplete="off">
+              <datalist id="artist-list">
+                {% for name in artist_names %}<option value="{{ name }}">{% endfor %}  {# 1,000 suggestions #}
+              </datalist>
+            </div>
+            <div class="field">
+              <label for="listeners">Or Spotify monthly listeners</label>
+              <input type="text" id="listeners" name="listeners" value="{{ form.listeners }}" placeholder="e.g. 250,000">
+            </div>
           </div>
-          <div class="field">
-            <label for="listeners">Or Spotify monthly listeners</label>
-            <input type="text" id="listeners" name="listeners" value="{{ form.listeners }}" placeholder="e.g. 250,000">
-          </div>
+          <p class="hint">Not in the top 1,000? Type their monthly listeners from their Spotify artist page.</p>
         </div>
-        <p class="hint">Not in the top 1,000? Type their monthly listeners from their Spotify artist page.</p>
-        <div class="field">
-          <label for="price">Ticket price ($)</label>
-          <div class="pricerow">  {# price box and its on/off toggle on one line #}
-            <input type="text" id="price" name="price" value="{{ form.price }}" {% if not form.use_price %}disabled{% endif %}>  {# greyed out when the toggle is off #}
-            {# Toggle: checked = use the price typed in the box; unchecked = use the typical price #}
-            <label class="check toggle"><input type="checkbox" id="use_price" name="use_price" {% if form.use_price %}checked{% endif %}> Use this price</label>
+
+        <div class="group">
+          <div class="step"><span class="num">2</span> Show</div>
+          <div class="field minor">  {# "minor" class makes the price section smaller and quieter (see the CSS) #}
+            <label for="price">Ticket price ($)</label>
+            <div class="pricerow">  {# price box and its on/off toggle on one line #}
+              <input type="text" id="price" name="price" value="{{ form.price }}" {% if not form.use_price %}disabled{% endif %}>  {# greyed out when the toggle is off #}
+              {# Toggle: checked = use the price typed in the box; unchecked = use the typical price #}
+              <label class="check toggle"><input type="checkbox" id="use_price" name="use_price" {% if form.use_price %}checked{% endif %}> Use this price</label>
+            </div>
+            <p class="hint" style="margin-top: 6px">Uncheck to use a typical price (${{ typical_price }}).</p>
           </div>
-          <div class="hint" id="price_hint">Uncheck to use a typical price (${{ typical_price }}).</div>
+          {# Show the box as checked if form.weekend is True #}
+          <label class="check"><input type="checkbox" name="weekend" {% if form.weekend %}checked{% endif %}> Weekend show (Friday or Saturday)</label>
         </div>
-        <div class="field">
-          <label for="city">City (optional): see its outlook and best venue</label>
-          <select id="city" name="city">
+
+        <div class="group">
+          <div class="step"><span class="num">3</span> City <span class="hint" style="text-transform: none; font-family: var(--body)">(optional)</span></div>
+          <select id="city" name="city" aria-label="City">
             <option value="">No city, just rank all 27</option>  {# value "" = no city picked #}
             {% for option in city_options %}  {# one choice per city, alphabetical #}
               <option value="{{ option }}" {% if option == form.city %}selected{% endif %}>{{ option }}</option>  {# keep the choice after submitting #}
             {% endfor %}
           </select>
+          <p class="hint" style="margin-top: 6px">Pick one to go to its page: best match venue and % sold at every venue.</p>
         </div>
-        <div class="field">
-          {# Show the box as checked if form.weekend is True #}
-          <label class="check"><input type="checkbox" name="weekend" {% if form.weekend %}checked{% endif %}> Weekend show (Friday or Saturday)</label>
-        </div>
-        <button type="submit">Rank the cities</button>
+
+        {# Button text depends on the city choice; the script at the bottom also updates it live #}
+        <button type="submit" id="go">{{ "Find the venue →" if form.city else "Rank the cities →" }}</button>
 
         {% if error %}  {# only shown when an input was missing or invalid #}
           <div class="error">{{ error }}</div>
@@ -182,89 +59,40 @@
         {% endif %}
       </form>
 
-      {% if pick %}  {# city view: only shown when a city was picked #}
-        <section class="card pick">
-          <div>
-            <div class="sub">Projected ticket demand in</div>
-            <div class="where">{{ pick.label }}</div>
-            <div class="sub">Ranks #{{ pick.rank }} of {{ pick.total }} Southeast cities · likely {{ '{:,}'.format(pick.low) }} to {{ '{:,}'.format(pick.high) }}</div>
-          </div>
-          <div class="big">{{ '{:,}'.format(pick.demand) }}<span class="unit">tickets</span></div>
-        </section>
-      {% endif %}
-
-      {% if plan %}  {# venue finder: only shown when a city was picked #}
-        <section class="card venue">
-          <h2 class="venue-title">Best venue in {{ plan.city }}</h2>
-
-          <div class="bestfit">  {# the venue whose size is closest to projected demand #}
-            <div class="label">Best fit</div>
-            <div class="vname">{{ plan.best.name }}</div>
-            <div class="sub">{{ '{:,}'.format(plan.best.capacity) }} seats · the closest size to about {{ '{:,}'.format(plan.demand) }} expected buyers</div>
-            {# If even the best option isn't a good size, say why instead of implying a perfect match #}
-            {% if plan.best.fit == "Too big" %}
-              <div class="sub warnline">Bigger than needed: it's the smallest {{ "venue with a published capacity" if plan.real else "room size we compare" }} here.</div>
-            {% elif plan.best.fit == "Too small" %}
-              <div class="sub warnline">Likely to sell out and turn fans away: it's the biggest {{ "venue with a published capacity" if plan.real else "room size we compare" }} here.</div>
-            {% endif %}
-          </div>
-
-          <table class="vtable">
-            <tr><th>Venue</th><th class="num">Seats</th><th>Fit</th></tr>
-            {% for v in plan.options %}  {# every venue (or room size), smallest to largest #}
-              <tr class="{{ 'is-best' if v.best }}">
-                <td>
-                  {% if v.source %}<a href="{{ v.source }}" target="_blank" rel="noopener">{{ v.name }}</a>{% else %}{{ v.name }}{% endif %}  {# link to where the capacity came from #}
-                  {% if v.place %}<span class="place">{{ v.place }}</span>{% endif %}  {# suburb, if outside the main city #}
-                  {% if v.best %}<span class="tag fit">Best fit</span>{% endif %}
-                  {% if v.beyond_model %}<span class="tag warn">Bigger than any room the model learned from</span>{% endif %}
-                </td>
-                <td class="num">{{ '{:,}'.format(v.capacity) }}</td>
-                <td class="fitcol fit-{{ v.fit | lower | replace(' ', '-') }}">{{ v.fit }}</td>  {# Too small / Good size / Too big; the class colors it #}
-              </tr>
-            {% endfor %}
-          </table>
-          {% if plan.no_capacity %}  {# venues we know about but couldn't find a published capacity for #}
-            <p class="small"><b>Also in {{ plan.city }}</b> (capacity not published, so not ranked): {{ plan.no_capacity | join(", ") }}.</p>
-          {% endif %}
-          {% if not plan.real %}
-            <p class="small">No venue list for {{ plan.city }} yet, so these are generic room sizes. Venue lists cover Atlanta, Charlotte and Charleston.</p>
-          {% endif %}
-          <p class="small">Best fit = the venue whose size is closest to projected demand. Same price and day as above. Capacities from Wikipedia and venue websites (click a name for the source).</p>
-        </section>
-      {% endif %}
-
       {% if results %}  {# only shown after a successful prediction #}
         <section class="card">
           <div class="results-head">
-            <h2>Best cities for {{ form.artist if form.artist else "this show" }}</h2>
+            <h2>The tour: {{ form.artist if form.artist else "this show" }}</h2>
             {# Repeat the inputs so it's clear every city gets the same hypothetical show #}
-            <span class="scenario">{{ used_listeners }} listeners · {{ form.price_text }} · {{ "weekend" if form.weekend else "weekday" }}</span>
+            <span class="scenario">{{ form.listeners_text }} listeners · {{ form.price_text }} · {{ "weekend" if form.weekend else "weekday" }}</span>
           </div>
-          <p class="small">Projected ticket demand: how many people would buy if the room were big enough.</p>
+          <p class="small">Cities ranked by projected ticket demand: how many people would buy if the room were big enough. Click a city to see its venues.</p>
 
           {% for row in results %}  {# one line per city, already sorted biggest demand first #}
-            <div class="city {% if loop.index <= 3 %}top{% endif %} {% if row.label == form.city %}mine{% endif %}">  {# "mine" highlights the picked city #}
+            {# Each row is a link to that city's page; **show_params passes along the same show details #}
+            <a class="city {% if loop.index <= 3 %}top{% endif %}" href="{{ url_for('city_page', city=row.label, **show_params) }}">
               <div class="rank">{{ loop.index }}</div>  {# loop.index counts 1, 2, 3... #}
               <div>
-                <div class="name">{{ row.city }} <small>{{ row.state }}</small></div>
+                <div class="name">{{ row.city }} <small>{{ row.state }}</small><span class="go-arrow">→</span></div>
                 <div class="track"><div class="fill" style="width: {{ '%.0f'|format(row.bar) }}%"></div></div>  {# bar length vs the top city #}
               </div>
               <div class="pct">{{ '{:,}'.format(row.demand) }}</div>
-            </div>
+            </a>
           {% endfor %}
         </section>
       {% endif %}
 
       <script>
         // Grey out the price box right away when the toggle is clicked (no page reload needed)
-        const toggle = document.getElementById("use_price");  // the "Set a ticket price" checkbox
+        const toggle = document.getElementById("use_price");  // the "Use this price" checkbox
         const priceBox = document.getElementById("price");     // the price text box
         toggle.addEventListener("change", () => { priceBox.disabled = !toggle.checked; });  // ! flips true/false
-      </script>
 
-      <footer>Placeholder model trained mostly on synthetic data. Not real-world results. · Clemson Forge</footer>
-    </div>
-  </main>
-</body>
-</html>
+        // Button says "Find the venue" when a city is picked, "Rank the cities" when not
+        const citySelect = document.getElementById("city");  // the city dropdown
+        const goButton = document.getElementById("go");      // the submit button
+        citySelect.addEventListener("change", () => {
+          goButton.textContent = citySelect.value ? "Find the venue →" : "Rank the cities →";  // "" (no city) counts as false
+        });
+      </script>
+{% endblock %}

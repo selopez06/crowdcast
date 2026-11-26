@@ -9,25 +9,32 @@ predictions are for building and demoing the app, not real-world results.
 """
 
 import json  # reads the saved feature order
+import os  # builds file paths that work on any computer
 import joblib  # loads the saved model pipeline
 import numpy as np  # fast math on arrays (log, median) for the ticket projection
 import pandas as pd  # builds the table of cities to predict
-from flask import Flask, render_template, request  # Flask = the web framework; request = what the user submitted
+from flask import Flask, render_template, request, redirect, url_for  # request = what the user submitted; redirect + url_for send the browser to another page
 
 app = Flask(__name__)  # create the web app; __name__ tells Flask where to find the templates folder
+HERE = os.path.dirname(os.path.abspath(__file__))  # the folder app.py lives in, wherever that is
+
+
+def path(name):
+    """Full path to a file next to app.py, so it works no matter which folder the app is started from."""
+    return os.path.join(HERE, name)  # join glues folder + file name with the right slash for the system
 
 # ---------------------------------------------------------------------------
 # Load everything ONCE when the app starts (not on every request, which would be slow)
 # ---------------------------------------------------------------------------
-model = joblib.load("model.joblib")  # the trained pipeline: imputer + gradient boosting
-with open("model_features.json") as f:  # open the saved feature order for reading
+model = joblib.load(path("model.joblib"))  # the trained pipeline: imputer + gradient boosting
+with open(path("model_features.json")) as f:  # open the saved feature order for reading
     FEATURES = json.load(f)  # list of 8 column names, in the order the model expects
-cities = pd.read_csv("cities.csv")  # 27 Southeast cities with their city facts
+cities = pd.read_csv(path("cities.csv"))  # 27 Southeast cities with their city facts
 cities["label"] = cities["city"] + ", " + cities["state"]  # e.g. "Greenville, SC"; used by the dropdown and to find the fan's city
 CITY_OPTIONS = sorted(cities["label"])  # alphabetical list for the "Your city" dropdown
 
 # Artist lookup: top 1,000 artists by Spotify monthly listeners (kworb.net snapshot, see artists.csv)
-artists = pd.read_csv("artists.csv")  # columns: rank, artist, spotify_listeners, snapshot_date, source
+artists = pd.read_csv(path("artists.csv"))  # columns: rank, artist, spotify_listeners, snapshot_date, source
 ARTIST_DATE = artists["snapshot_date"].iloc[0]  # .iloc[0] = first row; every row has the same date
 
 
@@ -40,7 +47,7 @@ ARTIST_LOOKUP = {name_key(n): (n, int(l)) for n, l in zip(artists["artist"], art
 ARTIST_NAMES = list(artists["artist"])  # for the autocomplete suggestions in the artist box
 
 # Venue finder: real venues for 5 demo cities (venues.csv, Wikipedia sources); generic sizes everywhere else
-venues = pd.read_csv("venues.csv")  # columns: city, state, venue, location, type, capacity, source_url, notes
+venues = pd.read_csv(path("venues.csv"))  # columns: city, state, venue, location, type, capacity, source_url, notes
 venues["label"] = venues["city"] + ", " + venues["state"]  # same "City, ST" format as the cities table
 venues["source_url"] = venues["source_url"].fillna("")  # blank links become "" instead of NaN (not a number)
 # Some venues don't publish a capacity: keep them in a separate list instead of guessing a number
@@ -147,10 +154,13 @@ def venue_plan(city_label, listeners, price, weekend):
     # Closest by RATIO, not by plain difference: 300 seats for 460 buyers (65%) is a worse fit than
     # 650 seats (141%). Comparing logs treats "half as big" and "twice as big" as equally far off.
     best = int(np.argmin(np.abs(np.log(caps / demand))))  # position of the best-fitting venue
+    # Ask the model for pct_sold at each venue's real capacity (one prediction per venue, 0 to 1)
+    pcts = predict_city(city_row, listeners, caps, price, weekend)
     options = [{  # one dictionary per venue, for the table on the page
         "name": n, "capacity": int(c), "source": s, "place": pl, "fit": fit_label(c, demand),
+        "pct": int(round(p * 100)),  # predicted % sold as a whole number, e.g. 0.874 -> 87
         "best": i == best, "beyond_model": c > MODEL_MAX_CAPACITY,  # flag rooms bigger than anything in training
-    } for i, (n, c, s, pl) in enumerate(zip(names, caps, sources, places))]
+    } for i, (n, c, s, pl, p) in enumerate(zip(names, caps, sources, places, pcts))]  # p = this venue's prediction
     no_capacity = list(unpublished.loc[unpublished["label"] == city_label, "venue"])  # venues we know of but can't size
     return {
         "city": city_label, "real": real,
@@ -160,63 +170,98 @@ def venue_plan(city_label, listeners, price, weekend):
     }
 
 
+def read_inputs(source):
+    """Read and check the show details. Both pages use this, so the safety rules are the same everywhere.
+
+    source = request.form (the form was submitted) or request.args (details in the URL, after the "?").
+    Returns (form, listeners, model_price, error, lookup_note). If error isn't None, don't predict.
+    """
+    form = {  # keep what they typed, so the form doesn't reset after submitting
+        "artist": source.get("artist", "").strip(),  # artist name, or "" if left blank
+        "listeners": source.get("listeners", "").strip(),  # .get(name, "") avoids a crash if missing
+        "use_price": source.get("use_price") == "on",  # price toggle: checked sends "on"
+        "price": source.get("price", "").strip(),
+        "weekend": source.get("weekend") == "on",  # a checked checkbox sends "on"; unchecked sends nothing
+        "city": source.get("city", ""),  # the dropdown choice, or "" if none
+    }
+    if not form["use_price"] and not form["price"]:  # a greyed-out box isn't sent, so it arrives empty
+        form["price"] = DEFAULTS["price"]  # refill it, so turning the toggle back on shows a price
+    listeners = to_number(form["listeners"])  # convert each text box to a number (or None)
+    price = to_number(form["price"]) if form["use_price"] else None  # ignore the price box when the toggle is off
+    error, lookup_note, model_price = None, None, None
+
+    # Artist lookup: a name in our top 1,000 supplies the listener count automatically.
+    # We never copy the found number into the listeners box, so a stale number can't
+    # get reused later for a different, unknown artist.
+    found = ARTIST_LOOKUP.get(name_key(form["artist"])) if form["artist"] else None  # (name, listeners) or None
+    if found:  # the artist is in our list
+        form["artist"] = found[0]  # show the official spelling
+        listeners = found[1]  # use the looked-up count (wins over anything typed)
+        lookup_note = f"Found {found[0]}: {found[1]:,} Spotify monthly listeners (kworb.net, {ARTIST_DATE})."  # :, adds commas
+
+    # Safety rule 1: no listener count, no prediction. The model's imputer would
+    # quietly fill a blank with a median, which would be a made-up guess.
+    if listeners is None or listeners <= 0:
+        if form["artist"]:  # they named an artist we don't have
+            error = f"\"{form['artist']}\" isn't in our top 1,000 artists. Type their Spotify monthly listeners in the listeners box."
+        else:  # no artist and no count
+            error = "Enter an artist from the top 1,000, or type their Spotify monthly listeners. CrowdCast won't guess this one."
+    elif form["use_price"] and (price is None or price < 0):  # elif = "otherwise, if"; only checked when the toggle is on
+        error = "Enter a ticket price of $0 or more, or turn the price toggle off."
+    else:  # every input is valid
+        form["listeners_text"] = f"{int(listeners):,}"  # e.g. "1,250,000", shown in the results summary
+        # Toggle off: send a blank (np.nan) and let the model's imputer fill in the typical price
+        model_price = price if form["use_price"] else np.nan
+        form["price_text"] = f"${price:,.0f}" if form["use_price"] else f"typical price (${TYPICAL_PRICE:.0f})"  # for the summary line
+    return form, listeners, model_price, error, lookup_note
+
+
+def show_params(form):
+    """The show details as URL settings, so a link to another page carries the same show along."""
+    params = {"artist": form["artist"], "listeners": form["listeners"], "price": form["price"]}
+    if form["use_price"]:
+        params["use_price"] = "on"  # same value a checked checkbox sends; left out when unchecked
+    if form["weekend"]:
+        params["weekend"] = "on"
+    return params
+
+
 @app.route("/", methods=["GET", "POST"])  # this function handles the home page; GET = open it, POST = submit the form
 def home():
     form = dict(DEFAULTS)  # start with the defaults (dict() makes a copy we can change)
-    results, error, pick = None, None, None  # nothing to show until the user submits; pick = the fan's city result
-    lookup_note, used_listeners = None, None  # message about the artist lookup; the listener count we actually used
-    plan = None  # venue finder result, only when a city is picked
+    results, error, lookup_note = None, None, None  # nothing to show until the user submits
 
-    if request.method == "POST":  # the user clicked the Predict button
-        form = {  # keep what they typed, so the form doesn't reset after submitting
-            "artist": request.form.get("artist", "").strip(),  # artist name, or "" if left blank
-            "listeners": request.form.get("listeners", "").strip(),  # .get(name, "") avoids a crash if missing
-            "use_price": request.form.get("use_price") == "on",  # price toggle: checked sends "on"
-            "price": request.form.get("price", "").strip(),
-            "weekend": request.form.get("weekend") == "on",  # a checked checkbox sends "on"; unchecked sends nothing
-            "city": request.form.get("city", ""),  # the dropdown choice, or "" if none
-        }
-        if not form["use_price"] and not form["price"]:  # a greyed-out box isn't sent, so it arrives empty
-            form["price"] = DEFAULTS["price"]  # refill it, so turning the toggle back on shows a price
-        listeners = to_number(form["listeners"])  # convert each text box to a number (or None)
-        price = to_number(form["price"]) if form["use_price"] else None  # ignore the price box when the toggle is off
-
-        # Artist lookup: a name in our top 1,000 supplies the listener count automatically.
-        # We never copy the found number into the listeners box, so a stale number can't
-        # get reused later for a different, unknown artist.
-        found = ARTIST_LOOKUP.get(name_key(form["artist"])) if form["artist"] else None  # (name, listeners) or None
-        if found:  # the artist is in our list
-            form["artist"] = found[0]  # show the official spelling
-            listeners = found[1]  # use the looked-up count (wins over anything typed)
-            lookup_note = f"Found {found[0]}: {found[1]:,} Spotify monthly listeners (kworb.net, {ARTIST_DATE})."  # :, adds commas
-
-        # Safety rule 1: no listener count, no prediction. The model's imputer would
-        # quietly fill a blank with a median, which would be a made-up guess.
-        if listeners is None or listeners <= 0:
-            if form["artist"]:  # they named an artist we don't have
-                error = f"\"{form['artist']}\" isn't in our top 1,000 artists. Type their Spotify monthly listeners in the listeners box."
-            else:  # no artist and no count
-                error = "Enter an artist from the top 1,000, or type their Spotify monthly listeners. CrowdCast won't guess this one."
-        elif form["use_price"] and (price is None or price < 0):  # elif = "otherwise, if"; only checked when the toggle is on
-            error = "Enter a ticket price of $0 or more, or turn the price toggle off."
-        else:  # every input is valid, so predict
-            used_listeners = f"{int(listeners):,}"  # e.g. "1,250,000", shown in the results summary
-            # Toggle off: send a blank (np.nan) and let the model's imputer fill in the typical price
-            model_price = price if form["use_price"] else np.nan
-            form["price_text"] = f"${price:,.0f}" if form["use_price"] else f"typical price (${TYPICAL_PRICE:.0f})"  # for the summary line
+    # POST = the form was submitted. GET with details in the URL = the "All cities" link from a city page.
+    source = request.form if request.method == "POST" else request.args
+    if request.method == "POST" or request.args:  # request.args is empty when someone just opens the page
+        form, listeners, model_price, error, lookup_note = read_inputs(source)
+        if not error and form["city"] in CITY_OPTIONS:  # a valid city was picked: go to that city's page
+            # url_for builds "/city?city=...&artist=..." ; redirect tells the browser to open it
+            return redirect(url_for("city_page", city=form["city"], **show_params(form)))  # ** unpacks the dict into named settings
+        if not error:
             results = rank_cities(listeners, model_price, form["weekend"])  # all 27 cities, biggest demand first
 
-            # City view: if a city was picked, find its rank (position in the sorted list) and its best venue
-            for position, row in enumerate(results, start=1):  # enumerate counts 1, 2, 3... alongside each row
-                if row["label"] == form["city"]:  # this is the picked city
-                    pick = dict(row, rank=position, total=len(results))  # copy the row and add rank info
-                    plan = venue_plan(form["city"], listeners, model_price, form["weekend"])  # best venue for that demand
-                    break  # found it, stop looping
-
     # Fill in the HTML template with these values and send the page to the browser
-    return render_template("index.html", form=form, results=results, error=error, pick=pick, city_options=CITY_OPTIONS,
-                           artist_names=ARTIST_NAMES, lookup_note=lookup_note, used_listeners=used_listeners, plan=plan,
+    return render_template("index.html", form=form, results=results, error=error, city_options=CITY_OPTIONS,
+                           artist_names=ARTIST_NAMES, lookup_note=lookup_note, show_params=show_params(form),
                            typical_price=f"{TYPICAL_PRICE:.0f}")  # shown next to the price toggle
+
+
+@app.route("/city")  # the city page; its show details arrive in the URL (GET), e.g. /city?city=Atlanta%2C+GA&artist=...
+def city_page():
+    form, listeners, model_price, error, lookup_note = read_inputs(request.args)
+    if error or form["city"] not in CITY_OPTIONS:  # bad inputs or an unknown city: back to the home page,
+        # which re-reads the same details and shows the error (or the ranking). show_params has no city, so no loop.
+        return redirect(url_for("home", **show_params(form)))
+
+    results = rank_cities(listeners, model_price, form["weekend"])  # needed to say "#3 of 27 cities"
+    for position, row in enumerate(results, start=1):  # enumerate counts 1, 2, 3... alongside each row
+        if row["label"] == form["city"]:  # this is the picked city
+            pick = dict(row, rank=position, total=len(results))  # copy the row and add rank info
+            break  # found it, stop looping
+    plan = venue_plan(form["city"], listeners, model_price, form["weekend"])  # best match venue + % sold at every venue
+    return render_template("city.html", form=form, pick=pick, plan=plan, city_options=CITY_OPTIONS,
+                           show_params=show_params(form))
 
 
 if __name__ == "__main__":  # only true when you run "python app.py" directly

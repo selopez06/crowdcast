@@ -1,0 +1,62 @@
+{% extends "base.html" %}  {# same header, footer and styles as the home page #}
+
+{% block title %}{{ plan.city }}: CrowdCast{% endblock %}  {# browser tab shows the city name #}
+
+{% block content %}
+      {# Back to the ranking, keeping the same show details (without a city, so it ranks all 27) #}
+      <a class="back" href="{{ url_for('home', **show_params) }}">← All cities</a>
+
+      {# ---- 1. The headline: best match venue and its predicted % sold ---- #}
+      <section class="card venue">
+        <div class="venue-head">
+          <h2>Best match in</h2>
+          <span class="sign">{{ plan.city }}</span>  {# street-sign style city name #}
+        </div>
+
+        <div class="bestfit">  {# the venue whose size is closest to projected demand #}
+          <div>  {# left side: venue name and details #}
+            <div class="label">best match</div>
+            <div class="vname">{{ plan.best.name }}</div>
+            <div class="sub">{{ '{:,}'.format(plan.best.capacity) }} seats · the closest size to about {{ '{:,}'.format(plan.demand) }} expected buyers</div>
+            {# If even the best option isn't a good size, say why instead of implying a perfect match #}
+            {% if plan.best.fit == "Too big" %}
+              <div class="sub warnline">Bigger than needed: it's the smallest {{ "venue with a published capacity" if plan.real else "room size we compare" }} here.</div>
+            {% elif plan.best.fit == "Too small" %}
+              <div class="sub warnline">Likely to sell out and turn fans away: it's the biggest {{ "venue with a published capacity" if plan.real else "room size we compare" }} here.</div>
+            {% endif %}
+          </div>
+          <div class="bigpct">{{ plan.best.pct }}%<span>predicted sold</span></div>  {# right side: the headline number #}
+        </div>
+
+        {# The show this prediction is for, so the numbers are never shown without their inputs #}
+        <p class="small" style="margin-top: 0">{{ form.artist if form.artist else "This show" }} · {{ form.listeners_text }} listeners · {{ form.price_text }} · {{ "weekend" if form.weekend else "weekday" }} · #{{ pick.rank }} of {{ pick.total }} cities for demand (likely {{ '{:,}'.format(plan.low) }} to {{ '{:,}'.format(plan.high) }} buyers)</p>
+      </section>
+
+      {# ---- 2. Every venue in the city with its predicted % sold ---- #}
+      <section class="card">
+        <h2 style="margin-bottom: 12px">All venues in {{ plan.city }}</h2>
+        <table class="vtable">
+          <tr><th>Venue</th><th class="num">Seats</th><th class="num">% sold</th><th>Fit</th></tr>
+          {% for v in plan.options %}  {# every venue (or room size), smallest to largest #}
+            <tr class="{{ 'is-best' if v.best }}">
+              <td>
+                {% if v.source %}<a href="{{ v.source }}" target="_blank" rel="noopener">{{ v.name }}</a>{% else %}{{ v.name }}{% endif %}  {# link to where the capacity came from #}
+                {% if v.place %}<span class="place">{{ v.place }}</span>{% endif %}  {# suburb, if outside the main city #}
+                {% if v.best %}<span class="tag fit">Best match</span>{% endif %}
+                {% if v.beyond_model %}<span class="tag warn" title="Bigger than any room the model learned from, so treat it as a rough guess">Beyond model</span>{% endif %}  {# title = text shown on hover #}
+              </td>
+              <td class="num">{{ '{:,}'.format(v.capacity) }}</td>
+              <td class="num pctcell">{{ v.pct }}%<div class="minibar"><div style="width: {{ v.pct }}%"></div></div></td>  {# predicted % sold, with a bar #}
+              <td class="fitcol fit-{{ v.fit | lower | replace(' ', '-') }}">{{ v.fit }}</td>  {# Too small / Good size / Too big; the class colors it #}
+            </tr>
+          {% endfor %}
+        </table>
+        {% if plan.no_capacity %}  {# venues we know about but couldn't find a published capacity for #}
+          <p class="small"><b>Also in {{ plan.city }}</b> (capacity not published, so not ranked): {{ plan.no_capacity | join(", ") }}.</p>
+        {% endif %}
+        {% if not plan.real %}
+          <p class="small">No venue list for {{ plan.city }} yet, so these are generic room sizes. Venue lists cover Atlanta, Charlotte and Charleston.</p>
+        {% endif %}
+        <p class="small">Best match = the venue whose size is closest to projected demand. % sold = the model's prediction for that room. "Beyond model" = bigger than any room the model learned from. Capacities from Wikipedia and venue websites (click a name for the source).</p>
+      </section>
+{% endblock %}

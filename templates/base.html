@@ -1,0 +1,35 @@
+<!doctype html>
+{# Shared outline for every page. Other templates "extend" this one and fill in the blocks below. #}
+<html lang="en">
+<head>
+  <meta charset="utf-8">  <!-- text encoding, so symbols like ★ show correctly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">  <!-- fit phone screens -->
+  <title>{% block title %}CrowdCast: where should the show go?{% endblock %}</title>  {# a page can replace this title #}
+  <!-- Google Fonts: Bowlby One (chunky gig-poster headlines), Archivo (clean body text), Yellowtail (script accent) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Bowlby+One&family=Yellowtail&display=swap" rel="stylesheet">
+  {# url_for('static', ...) builds the address of static/style.css, which Flask serves automatically #}
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="poster">
+    <div class="wrap">
+      <div class="kicker">CrowdCtrl presents</div>
+      <h1 class="wordmark">CROWDCAST</h1>
+      <div class="tagline">where should the show go?</div>
+      <p class="lede">...</p>
+    </div>
+  </header>
+  {# Tour-date strip: every city we cover, like the bottom of a gig poster #}
+  <div class="marquee">{% for option in city_options %}{{ option.split(",")[0] }}{% if not loop.last %}<span>★</span>{% endif %}{% endfor %}</div>
+
+  <main>
+    <div class="wrap">
+      {% block content %}{% endblock %}  {# each page puts its own cards here #}
+    </div>
+  </main>
+
+  <footer><b>CROWDCAST</b> · CrowdCTRL · Placeholder model trained mostly on synthetic data. Not real-world results.</footer>
+</body>
+</html>
