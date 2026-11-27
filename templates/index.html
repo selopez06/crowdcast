@@ -33,6 +33,11 @@
             </div>
             <p class="hint" style="margin-top: 6px">Uncheck to use a typical price (${{ typical_price }}).</p>
           </div>
+          <div class="field minor">  {# room size for comparing cities in the ranking #}
+            <label for="room">Room size for the ranking (seats)</label>
+            <div class="pricerow"><input type="text" id="room" name="room" value="{{ form.room }}"></div>
+            <p class="hint" style="margin-top: 6px">Every city is compared at this size. City pages check every real venue.</p>
+          </div>
           {# Show the box as checked if form.weekend is True #}
           <label class="check"><input type="checkbox" name="weekend" {% if form.weekend %}checked{% endif %}> Weekend show (Friday or Saturday)</label>
         </div>
@@ -64,19 +69,19 @@
           <div class="results-head">
             <h2>The tour: {{ form.artist if form.artist else "this show" }}</h2>
             {# Repeat the inputs so it's clear every city gets the same hypothetical show #}
-            <span class="scenario">{{ form.listeners_text }} listeners · {{ form.price_text }} · {{ "weekend" if form.weekend else "weekday" }}</span>
+            <span class="scenario">{{ form.listeners_text }} listeners · {{ '{:,}'.format(form.room_seats) }} seats · {{ form.price_text }} · {{ "weekend" if form.weekend else "weekday" }}</span>
           </div>
-          <p class="small">Cities ranked by projected ticket demand: how many people would buy if the room were big enough. Click a city to see its venues.</p>
+          <p class="small">Cities ranked by predicted % of tickets sold for the same show in a {{ '{:,}'.format(form.room_seats) }}-seat room. Click a city to see its venues.</p>
 
-          {% for row in results %}  {# one line per city, already sorted biggest demand first #}
+          {% for row in results %}  {# one line per city, already sorted highest % first #}
             {# Each row is a link to that city's page; **show_params passes along the same show details #}
             <a class="city {% if loop.index <= 3 %}top{% endif %}" href="{{ url_for('city_page', city=row.label, **show_params) }}">
               <div class="rank">{{ loop.index }}</div>  {# loop.index counts 1, 2, 3... #}
               <div>
                 <div class="name">{{ row.city }} <small>{{ row.state }}</small><span class="go-arrow">→</span></div>
-                <div class="track"><div class="fill" style="width: {{ '%.0f'|format(row.bar) }}%"></div></div>  {# bar length vs the top city #}
+                <div class="track"><div class="fill" style="width: {{ '%.0f'|format(row.bar) }}%"></div></div>  {# bar length = % sold #}
               </div>
-              <div class="pct">{{ '{:,}'.format(row.demand) }}</div>
+              <div class="pct">{{ row.pct }}%</div>
             </a>
           {% endfor %}
         </section>

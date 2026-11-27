@@ -1,0 +1,381 @@
+week,tier,artist,tickets_sold,venue,city,state,gross,dates,num_shows
+2024-01-04,T1,Billy Joel,18582,Madison Square Garden,New York,NY,4063801,Dec. 19,1
+2024-01-04,T2,HARDY,9637,Mississippi Coast Coliseum,Biloxi,MS,856982,Dec. 9,1
+2024-01-04,T2,Queens of the Stone Age,5837,Moody Center,Austin,TX,354455,Dec. 8,1
+2024-01-04,T3,HARDY,7190,Enmarket Arena,Savannah,GA,703201,Dec. 7,1
+2024-01-04,T3,HARDY,6631,Propst Arena,Huntsville,AL,591835,Dec. 8,1
+2024-01-04,T3,Meshuggah,3886,MGM Music Hall at Fenway,Boston,MA,169811,Dec. 9,1
+2024-01-04,T4,El Alfa,4055,Rosemont Theatre,Rosemont,IL,468529,Dec. 15,1
+2024-01-11,T1,Depeche Mode,28749,Crypto.com Arena,Los Angeles,CA,4283201,Dec. 15-17,2
+2024-01-11,T1,Travis Scott,17703,Madison Square Garden,New York,NY,3533062,Dec. 21,1
+2024-01-11,T1,Billy Joel,16773,UBS Arena,Belmont Park,NY,3813415,Dec. 31,1
+2024-01-11,T1,Travis Scott,16576,Prudential Center,Newark,NJ,2734072,Dec. 26,1
+2024-01-11,T2,Rod Wave,11939,Moody Center,Austin,TX,1423970,Dec. 10,1
+2024-01-11,T2,For King & Country,11597,Dickies Arena,Fort Worth,TX,613462,Dec. 15,1
+2024-01-11,T2,Billy Strings,9179,Petersen Events Center,Pittsburgh,PA,576323,Dec. 12-13,2
+2024-01-11,T3,Billy Strings,5635,Mohegan Sun Arena at Casey Plaza,Wilkes-Barre,PA,366022,Dec. 15,1
+2024-01-11,T3,Kelly Chen,5560,Mohegan Sun Arena,Uncasville,CT,1208710,Dec. 24,1
+2024-01-11,T3,Steve Miller Band,3756,The Sound Amphitheatre,Clearwater,FL,385617,Dec. 14,1
+2024-01-11,T4,Carrie Underwood,9208,The Theatre at Resorts World,Las Vegas,NV,1387032,Dec. 13-16,3
+2024-01-11,T4,Billy Strings,5621,The Oncenter Crouse Hinds Theatre,Syracuse,NY,362159,Dec. 16,1
+2024-01-11,T4,Gov't Mule,5227,Beacon Theatre,New York,NY,363532,Dec. 30-31,2
+2024-01-18,T1,Madonna,37781,Barclays Center,Brooklyn,NY,7774698,Dec. 13-16,3
+2024-01-18,T1,Travis Scott,32118,Barclays Center,Brooklyn,NY,3757972,Dec. 18-19,2
+2024-01-18,T2,Mariah Carey,12687,CFG Bank Arena,Baltimore,MD,1829219,Dec. 15,1
+2024-01-18,T2,Lil Wayne,8931,CFG Bank Arena,Baltimore,MD,1136366,Dec. 16,1
+2024-01-18,T2,Gaither Vocal Band,3499,Lawrence Joel Veterans Memorial Coliseum,Winston-Salem,NC,138822,Dec. 16,1
+2024-01-18,T3,Styx,5981,The Sound Amphitheatre,Clearwater,FL,459552,Jan. 5,1
+2024-01-18,T3,Lindsey Stirling,3596,Santander Arena,Reading,PA,276735,Dec. 11,1
+2024-01-18,T4,Mt. Joy,13200,The Salt Shed,Chicago,IL,682870,Dec. 28-31,4
+2024-01-25,T2,Pentatonix,10774,Moody Center,Austin,TX,802547,Dec. 21,1
+2024-01-25,T3,Bruno Mars,26055,Dolby Live at Park MGM,Las Vegas,NV,10318849,Dec. 22-31,5
+2024-01-25,T3,LCD Soundsystem,15095,Bill Graham Civic Auditorium,San Francisco,CA,1608603,Dec. 30-31,2
+2024-01-25,T4,Mannheim Steamroller,6979,Orpheum Theater,Omaha,NE,344597,Dec. 22-23,3
+2024-01-25,T4,The String Cheese Incident,5977,Fox Theater,Oakland,CA,491746,Dec. 29-31,3
+2024-01-25,T4,Umphrey's McGee,5376,Riviera Theatre,Chicago,IL,290520,Dec. 29-31,3
+2024-01-25,T4,Lauren Daigle,4910,Beacon Theatre,New York,NY,308676,Dec. 18-19,2
+2024-02-01,T2,Parker McCollum,11463,Dickies Arena,Fort Worth,TX,864292,Dec. 31,1
+2024-02-01,T2,Cody Johnson,8600,Pechanga Arena,San Diego,CA,536740,Jan. 26,1
+2024-02-01,T3,Parker McCollum,5067,Angel of the Winds Arena,Everett,WA,278389,Jan. 19,1
+2024-02-01,T3,Parker McCollum,4446,Hero Arena at Mountain America Center,Idaho Falls,ID,244041,Jan. 26,1
+2024-02-08,T1,Madonna,27280,Madison Square Garden,New York,NY,6015696,Jan. 22-23,2
+2024-02-08,T1,Tool,25312,Madison Square Garden,New York,NY,3273508,Jan. 12,2
+2024-02-08,T3,TobyMac,5578,Ford Park Arena,Beaumont,TX,200139,Jan. 27,1
+2024-02-08,T4,Black Pumas,9657,The Salt Shed,Chicago,IL,622652,Jan. 25-27,3
+2024-02-15,T2,Cody Johnson,11188,INTRUST Bank Arena,Wichita,KS,734660,Feb. 9,1
+2024-02-22,T1,Illenium,71096,SoFi Stadium,Inglewood,CA,6375233,Feb. 2-3,2
+2024-02-22,T1,Excision,45917,Tacoma Dome,Tacoma,WA,3295537,Feb. 2-4,3
+2024-02-22,T2,Eagles,22091,Moody Center,Austin,TX,5695701,Feb. 2-3,2
+2024-02-22,T2,Cody Johnson,11652,VyStar Veterans Memorial Arena,Jacksonville,FL,761135,Feb. 17,1
+2024-02-22,T3,Excision,17453,Bill Graham Civic Auditorium,San Francisco,CA,1428324,Feb. 9-10,2
+2024-03-07,T1,Billy Joel / Sting,54540,Raymond James Stadium,Tampa,FL,13218628,Feb. 24,1
+2024-03-14,T1,Billy Joel / Stevie Nicks,54710,AT&T Stadium,Arlington,TX,10778136,March 9,1
+2024-03-14,T1,Bad Bunny,32749,T-Mobile Arena,Las Vegas,NV,8386944,Feb. 23-24,2
+2024-03-14,T1,Bad Bunny,31372,Chase Center,San Francisco,CA,10114132,March 1-2,2
+2024-03-14,T2,Blake Shelton,11552,Moody Center,Austin,TX,1128118,March 1,1
+2024-03-14,T2,Blake Shelton,9314,Brookshire Grocery Arena,Bossier City,LA,875424,March 2,1
+2024-03-14,T3,Billy Strings,18266,ExploreAsheville.com Arena,Asheville,NC,1247847,Feb. 16-18,3
+2024-03-14,T3,Mitski,12228,MGM Music Hall at Fenway,Boston,MA,703894,Feb. 15-18,3
+2024-03-21,T1,Madonna,64493,Kia Forum,Inglewood,CA,13360248,March 4-11,5
+2024-03-21,T2,Andrea Bocelli,11766,CFG Bank Arena,Baltimore,MD,2205580,Feb. 20,1
+2024-03-21,T2,Journey,11668,CFG Bank Arena,Baltimore,MD,1123915,Feb. 18,1
+2024-03-21,T2,Blake Shelton,9129,Cajundome,Lafayette,LA,919846,Feb. 29,1
+2024-03-21,T3,TobyMac,10694,Cable Dahmer Arena,Independence,MO,299575,March 8-9,2
+2024-03-21,T3,TobyMac,7040,Broadmoor World Arena,Colorado Springs,CO,293468,Feb. 25,1
+2024-03-21,T4,Mitski,9061,Kings Theatre,Brooklyn,NY,722737,Feb. 26-28,3
+2024-03-21,T4,Jason Isbell & The 400 Unit,6690,The Salt Shed,Chicago,IL,474401,Feb. 29-March 1,2
+2024-03-28,T1,Zach Bryan,33833,Prudential Center,Newark,NJ,7156021,March 14-15,2
+2024-03-28,T1,Drake,32003,Paycom Center,Oklahoma City,OK,6197397,March 18-19,2
+2024-03-28,T2,Cody Johnson,11599,CFG Bank Arena,Baltimore,MD,748570,March 23,1
+2024-03-28,T2,Blake Shelton,10277,Spokane Arena,Spokane,WA,1083203,March 14,1
+2024-03-28,T3,Dropkick Murphys,14273,MGM Music Hall at Fenway,Boston,MA,629970,March 15-17,3
+2024-03-28,T3,Eagles,11500,Hard Rock Live at Seminole Hard Rock Hotel & Casino,Hollywood,FL,6610983,March 1-2,2
+2024-03-28,T4,Carrie Underwood,19913,The Theatre at Resorts World,Las Vegas,NV,2543118,March 6-16,6
+2024-03-28,T4,Tedeschi Trucks Band,8307,Beacon Theatre,New York,NY,775955,Feb. 29-March 2,3
+2024-04-04,T1,Eagles,26595,United Center,Chicago,IL,7373172,March 8-9,2
+2024-04-04,T2,Blake Shelton,10060,INTRUST Bank Arena,Wichita,KS,896913,March 29,1
+2024-04-11,T1,Bad Bunny,48921,United Center,Chicago,IL,13426017,March 28-30,3
+2024-04-11,T1,Bad Bunny,47586,Crypto.com Arena,Los Angeles,CA,20226378,March 13-15,3
+2024-04-11,T1,Zach Bryan,32425,Barclays Center,Brooklyn,NY,5426125,March 27-28,2
+2024-04-11,T2,Cody Johnson,9819,Florida Strawberry Festival Grounds,Plant City,FL,738425,March 10,1
+2024-04-11,T2,Don Omar,9672,Acrisure Arena,Palm Desert,CA,1217614,March 29,1
+2024-04-11,T2,Blake Shelton,9454,Vibrant Arena at The Mark,Moline,IL,982298,March 27,1
+2024-04-11,T3,LANY,6451,Bill Graham Civic Auditorium,San Francisco,CA,369935,March 16,1
+2024-04-11,T4,Mitski,14956,Auditorium Theatre,Chicago,IL,883296,March 21-24,4
+2024-04-18,T1,Olivia Rodrigo,57943,Madison Square Garden,New York,NY,7754249,April 5-9,4
+2024-04-18,T1,Zach Bryan,32550,UBS Arena,Belmont Park,NY,5634008,March 30,1
+2024-04-18,T1,Drake,31264,Prudential Center,Newark,NJ,6825634,April 4-5,2
+2024-04-18,T2,Tyler Childers,12074,Moody Center,Austin,TX,1303404,April 10,1
+2024-04-18,T2,Fall Out Boy,11954,CFG Bank Arena,Baltimore,MD,1189845,March 20,1
+2024-04-18,T2,Nicki Minaj,11660,CFG Bank Arena,Baltimore,MD,1681717,April 2,1
+2024-04-18,T3,Bruce Springsteen & The E Street Band,8650,Mohegan Sun Arena,Uncasville,CT,3582945,April 12,1
+2024-04-18,T4,Old Dominion,11448,Coffee Butler Amphitheater,Key West,FL,954366,March 22-24,3
+2024-04-25,T1,Bad Bunny,45529,Barclays Center,Brooklyn,NY,17769046,April 11-13,3
+2024-04-25,T1,Billy Joel / Sting,39600,Petco Park,San Diego,CA,10541736,April 13,1
+2024-04-25,T1,Madonna,23726,American Airlines Center,Dallas,TX,5047270,March 24-25,2
+2024-04-25,T2,Don Omar,14578,EagleBank Arena,Fairfax,VA,1837033,April 14,2
+2024-04-25,T2,Tyler Childers,11664,Dickies Arena,Fort Worth,TX,1247827,April 13,1
+2024-04-25,T3,Don Omar,6979,Mohegan Sun Arena,Uncasville,CT,692312,April 11,1
+2024-04-25,T3,Riley Green,6888,BankPlus Amphitheater at Snowden Grove,Southaven,MS,323698,April 5,1
+2024-05-02,T1,Luke Combs,100671,Highmark Stadium,Orchard Park,NY,13489567,April 19-20,2
+2024-05-02,T1,Luke Combs,90828,American Family Field,Milwaukee,WI,12977673,April 12-13,2
+2024-05-02,T2,Riley Green,12067,Ameris Bank Amphitheatre,Alpharetta,GA,519731,April 19,1
+2024-05-02,T2,Don Omar,11465,MGM Grand Garden Arena,Las Vegas,NV,1353996,April 4,1
+2024-05-02,T3,Barry Manilow,27733,Radio City Music Hall,New York,NY,3662731,April 17-21,5
+2024-05-02,T3,Riley Green,7048,Mercedes-Benz Amphitheater,Tuscaloosa,AL,400970,April 18,1
+2024-05-09,T1,Luke Combs,73339,Beaver Stadium,University Park,PA,9226418,April 27,1
+2024-05-09,T1,Phish,65665,Sphere,Las Vegas,NV,13393996,April 18-21,4
+2024-05-09,T1,Kenny Chesney,60529,Raymond James Stadium,Tampa,FL,10637621,April 20,1
+2024-05-09,T1,Kenny Chesney,53460,Bank of America Stadium,Charlotte,NC,7319057,April 27,1
+2024-05-09,T2,Bad Bunny,27202,Moody Center,Austin,TX,8658361,April 26-27,2
+2024-05-09,T2,Madonna,22957,Moody Center,Austin,TX,5706268,April 14-15,2
+2024-05-09,T2,Riley Green,10756,CCNB Amphitheatre at Heritage Park,Simpsonville,SC,428923,April 20,1
+2024-05-09,T3,Mariah Carey,42096,Dolby Live at Park MGM,Las Vegas,NV,8294469,April 12-27,8
+2024-05-09,T3,Laufey,11894,Radio City Music Hall,New York,NY,635340,May 3-4,2
+2024-05-09,T3,Riley Green,10708,Walmart AMP,Rogers,AR,360535,April 27,1
+2024-05-16,T1,Aventura,58050,Crypto.com Arena,Los Angeles,CA,8741379,May 4-5,4
+2024-05-16,T1,George Strait,51132,Lucas Oil Stadium,Indianapolis,IN,13859149,May 4,1
+2024-05-16,T1,Kenny Chesney,46760,U.S. Bank Stadium,Minneapolis,MN,5169127,May 4,1
+2024-05-16,T2,Luis Miguel,12916,UTEP Don Haskins Center,El Paso,TX,3921538,May 1-2,2
+2024-05-16,T2,AJR,9571,Van Andel Arena,Grand Rapids,MI,735631,April 14,1
+2024-05-16,T3,Dabin,16300,Frost Amphitheatre,Stanford,CA,958173,April 27-28,2
+2024-05-23,T1,Luke Combs,90557,Alamodome,San Antonio,TX,12222751,May 10-11,2
+2024-05-23,T1,Luke Combs,84654,EverBank Stadium,Jacksonville,FL,10464892,May 3-4,2
+2024-05-23,T1,Kenny Chesney,48812,AT&T Stadium,Arlington,TX,5004570,May 11,1
+2024-05-23,T3,Homayoun Shajarian,11729,Peacock Theater,Los Angeles,CA,1847414,May 11-12,2
+2024-05-30,T1,Kenny Chesney,51379,Mercedes-Benz Stadium,Atlanta,GA,6537881,May 18,1
+2024-05-30,T1,George Strait,48399,EverBank Stadium,Jacksonville,FL,11601043,May 11,1
+2024-05-30,T1,Zach Bryan,33149,Paycom Center,Oklahoma City,OK,6101187,May 17-18,2
+2024-05-30,T3,Turnpike Troubadours,17858,Red Rocks Amphitheatre,Morrison,CO,1797247,May 9-10,2
+2024-05-30,T3,Sleep Token,9316,Red Rocks Amphitheatre,Morrison,CO,1126524,May 12,1
+2024-05-30,T3,Two Friends,9211,Red Rocks Amphitheatre,Morrison,CO,539637,May 1,1
+2024-06-06,T1,George Strait,51496,Jack Trice Stadium,Ames,IA,12593752,May 25,1
+2024-06-06,T1,Dead & Company,50275,Sphere,Las Vegas,NV,13405599,May 16-18,3
+2024-06-06,T1,Bad Bunny,49260,Kaseya Center,Miami,FL,18848446,May 24-26,3
+2024-06-06,T1,Billy Joel,39600,T-Mobile Park,Seattle,WA,7575827,May 24,1
+2024-06-06,T2,Aventura,17203,Toyota Arena,Ontario,CA,2872991,May 7-8,2
+2024-06-06,T3,Dave Matthews Band,9984,Daily's Place Amphitheater,Jacksonville,FL,1324290,May 28-29,2
+2024-06-06,T3,Riley Green,9336,Red Rocks Amphitheatre,Morrison,CO,493730,May 21,1
+2024-06-06,T3,Shane Smith & The Saints,9082,Red Rocks Amphitheatre,Morrison,CO,546349,May 7,1
+2024-06-13,T1,Luke Combs,106316,State Farm Stadium,Glendale,AZ,13221005,May 31-June 1,2
+2024-06-13,T1,Luke Combs,100670,Levi's Stadium,Santa Clara,CA,14069060,May 17-18,2
+2024-06-13,T1,Kenny Chesney,60126,Acrisure Stadium,Pittsburgh,PA,7142375,June 1,1
+2024-06-13,T1,Kenny Chesney,56292,Lincoln Financial Field,Philadelphia,PA,8493549,June 8,1
+2024-06-13,T1,Aventura,41636,Prudential Center,Newark,NJ,7516107,June 2-4,3
+2024-06-13,T2,Pearl Jam,25180,MGM Grand Garden Arena,Las Vegas,NV,4672853,May 16-18,2
+2024-06-13,T2,Tyler Childers,24119,Ameris Bank Amphitheatre,Alpharetta,GA,1944243,June 7-8,2
+2024-06-13,T2,Justin Timberlake,22462,Moody Center,Austin,TX,5616927,May 31-June 1,2
+2024-06-13,T3,Kenny Chesney,20769,Big Sky Brewing Company Amphitheater,Missoula,MT,1373522,June 6,1
+2024-06-13,T3,Aventura,13895,Santander Arena,Reading,PA,3154714,May 31-June 1,2
+2024-06-13,T3,Bryson Tiller,10095,Theater at Madison Square Garden,New York,NY,928668,June 3-4,2
+2024-06-13,T4,Noah Kahan,11168,Harrah's Cherokee Center,Asheville,NC,1866719,May 20-22,2
+2024-06-20,T1,Kenny Chesney,35454,Commanders Field,Landover,MD,4129137,May 25,1
+2024-06-20,T1,Aventura,30227,Capital One Arena,Washington,DC,4770488,May 25-26,2
+2024-06-20,T1,Pearl Jam,29423,Climate Pledge Arena,Seattle,WA,5893644,May 28-30,2
+2024-06-20,T2,Megan Thee Stallion,12078,CFG Bank Arena,Baltimore,MD,1472680,May 28,1
+2024-06-20,T2,Tyler Childers,11856,CFG Bank Arena,Baltimore,MD,1137926,May 27,1
+2024-06-20,T3,HARDY,10079,Walmart AMP,Rogers,AR,633521,May 30,1
+2024-06-20,T3,Tedeschi Trucks Band,9174,Greek Theatre at UC Berkeley,Berkeley,CA,835830,May 31-June 1,2
+2024-06-20,T3,Ian Munsick,9005,Red Rocks Amphitheatre,Morrison,CO,514783,June 5,1
+2024-06-20,T3,Bryson Tiller,8569,MGM Music Hall at Fenway,Boston,MA,524939,May 30-31,2
+2024-06-20,T3,Sarah McLachlan,7683,Greek Theatre at UC Berkeley,Berkeley,CA,748018,May 30,1
+2024-06-20,T4,Ian Munsick,5602,Deadwood Mountain Grand Event Center,Deadwood,SD,266178,June 7-8,2
+2024-06-27,T1,Dead & Company,144027,Sphere,Las Vegas,NV,44372019,May 30-June 15,7
+2024-06-27,T1,Billy Joel / Stevie Nicks,48965,Soldier Field,Chicago,IL,12462859,June 21,1
+2024-06-27,T1,Aventura,27646,Kia Center,Orlando,FL,4230625,June 14-15,2
+2024-06-27,T2,Justin Timberlake,11579,Dickies Arena,Fort Worth,TX,3112609,June 4,1
+2024-07-02,T1,Kenny Chesney,54638,Soldier Field,Chicago,IL,7552537,June 15,1
+2024-07-02,T1,Kenny Chesney,42967,American Family Field,Milwaukee,WI,5981967,June 22,1
+2024-07-02,T1,Noah Kahan,33142,Hollywood Bowl,Los Angeles,CA,5105827,June 20-21,2
+2024-07-02,T1,Aventura,29680,American Airlines Center,Dallas,TX,4826829,June 21-22,2
+2024-07-02,T1,Melanie Martinez,28903,Madison Square Garden,New York,NY,2707333,June 5-6,2
+2024-07-02,T2,Noah Kahan,22037,Moody Center,Austin,TX,3545402,June 14-15,2
+2024-07-02,T2,Dierks Bentley,10254,Dickies Arena,Fort Worth,TX,420853,June 7,1
+2024-07-02,T3,Martin Garrix,35201,Bill Graham Civic Auditorium,San Francisco,CA,2080250,June 12-15,4
+2024-07-02,T3,Odesza,17533,Greek Theatre at UC Berkeley,Berkeley,CA,2275907,June 13-14,2
+2024-07-02,T3,Vampire Weekend,16288,Greek Theatre at UC Berkeley,Berkeley,CA,1393848,June 15-16,2
+2024-07-02,T3,Lizzy McAlpine,12000,The Anthem,Washington,DC,579184,June 11-12,2
+2024-07-11,T1,Odesza,33611,Madison Square Garden,New York,NY,4341869,June 20-22,3
+2024-07-11,T1,Aventura,28947,Kaseya Center,Miami,FL,4798694,June 25-26,2
+2024-07-11,T1,Chris Brown,27018,Barclays Center,Brooklyn,NY,4680305,June 16-17,2
+2024-07-11,T3,Cody Johnson,16245,Fifth Third Bank Stadium,Kennesaw,GA,1182460,June 29,1
+2024-07-11,T3,Lizzy McAlpine,9957,MGM Music Hall at Fenway,Boston,MA,485311,June 21-22,2
+2024-07-11,T3,HARDY,8390,BankNH Pavilion,Gilford,NH,768200,June 22,1
+2024-07-11,T4,Goose,12795,Fox Theatre,Atlanta,GA,940882,June 20-22,3
+2024-07-11,T4,Wilco,8047,Beacon Theatre,New York,NY,826060,June 21-24,3
+2024-07-18,T1,blink-182,50492,SoFi Stadium,Inglewood,CA,5776472,July 6,1
+2024-07-18,T1,Billy Joel,44988,Coors Field,Denver,CO,7240832,July 12,1
+2024-07-18,T1,Aventura,41034,TD Garden,Boston,MA,6274876,July 3-6,3
+2024-07-18,T1,blink-182,40228,Petco Park,San Diego,CA,5085829,June 30,1
+2024-07-18,T2,blink-182,14664,Dickies Arena,Fort Worth,TX,2182153,June 25,1
+2024-07-18,T2,Melanie Martinez,12332,Dickies Arena,Fort Worth,TX,1196535,June 22,1
+2024-07-18,T2,Megan Thee Stallion,12056,MGM Grand Garden Arena,Las Vegas,NV,1556063,June 22,1
+2024-07-18,T2,Chris Brown,12040,CFG Bank Arena,Baltimore,MD,2296330,June 30,1
+2024-07-18,T2,Justin Timberlake,11694,CFG Bank Arena,Baltimore,MD,2212780,July 3,1
+2024-07-18,T3,Lady Gaga,37113,Dolby Live at Park MGM,Las Vegas,NV,11473416,June 19-July 6,7
+2024-07-18,T3,Noah Kahan,17145,Greek Theatre at UC Berkeley,Berkeley,CA,1838144,July 5-6,2
+2024-07-18,T3,Lizzy McAlpine,11192,Radio City Music Hall,New York,NY,761496,June 18-19,2
+2024-07-18,T3,Dom Dolla,8802,Bill Graham Civic Auditorium,San Francisco,CA,507679,June 21,1
+2024-07-18,T3,Cage The Elephant,7860,Bill Graham Civic Auditorium,San Francisco,CA,703470,July 2,1
+2024-07-18,T4,Brothers Osborne,5238,The Salt Shed - Outdoor,Chicago,IL,299531,June 22,1
+2024-07-25,T1,Kenny Chesney,53854,GEHA Field at Arrowhead Stadium,Kansas City,MO,5526306,July 6,1
+2024-07-25,T1,Kenny Chesney,50117,Lumen Field,Seattle,WA,5298440,July 13,1
+2024-07-25,T1,Noah Kahan,34960,RV Inn Style Resorts Amphitheater,Ridgefield,WA,2718900,June 30-July 1,2
+2024-07-25,T2,XSCAPE / SWV,11422,Toyota Pavilion at Concord,Concord,CA,551060,June 27,1
+2024-07-25,T2,Chris Brown,11295,Moody Center,Austin,TX,1773372,July 17,1
+2024-07-25,T2,Jhené Aiko,10829,Moody Center,Austin,TX,1391687,July 13,1
+2024-07-25,T2,AJR,10697,Dickies Arena,Fort Worth,TX,850657,July 10,1
+2024-07-25,T3,Tate McRae,8512,Bill Graham Civic Auditorium,San Francisco,CA,438731,July 9,1
+2024-07-25,T3,The Saw Doctors,7858,MGM Music Hall at Fenway,Boston,MA,486194,July 12-13,2
+2024-07-25,T4,Michael Franti & Spearhead,5983,Salvage Station,Asheville,NC,328400,June 28-29,2
+2024-08-01,T1,Noah Kahan,27636,Alpine Valley Music Theatre,East Troy,WI,2293488,July 13,1
+2024-08-01,T2,Lainey Wilson,12772,York State Fair Grandstand,York,PA,782695,July 21,1
+2024-08-01,T2,Cage The Elephant,10655,Moody Center,Austin,TX,666523,July 11,1
+2024-08-01,T3,Stick Figure,16513,The Rady Shell at Jacobs Park,San Diego,CA,1422758,July 13-14,2
+2024-08-01,T3,New Kids On The Block,9564,FirstBank Amphitheater,Franklin,TN,784111,July 16-17,2
+2024-08-01,T4,Ludacris,4383,Fraze Pavilion for the Performing Arts,Kettering,OH,236862,July 18,1
+2024-08-01,T4,Dark Star Orchestra,4374,Stone Pony Summer Stage,Asbury Park,NJ,164181,July 21,1
+2024-08-08,T1,Noah Kahan,76499,Fenway Park,Boston,MA,10620785,July 18-19,2
+2024-08-08,T1,Kenny Chesney,60529,Empower Field at Mile High,Denver,CO,7167654,July 27,1
+2024-08-08,T2,Chris Brown,23183,Dickies Arena,Fort Worth,TX,4999021,July 19-20,2
+2024-08-08,T2,Phish,14643,Chaifetz Arena,St. Louis,MO,1292646,July 30-31,2
+2024-08-08,T2,Jhené Aiko,11854,Dickies Arena,Fort Worth,TX,1585373,July 12,1
+2024-08-08,T3,Illenium,34817,Bill Graham Civic Auditorium,San Francisco,CA,2628587,July 19-27,4
+2024-08-08,T3,Los Bukis,18572,Dolby Live at Park MGM,Las Vegas,NV,4309276,July 12-20,4
+2024-08-08,T3,Stick Figure,18565,Red Rocks Amphitheatre,Morrison,CO,1426948,July 24-25,2
+2024-08-08,T4,The Marias,5957,Fox Theater,Oakland,CA,318500,July 16-17,2
+2024-08-08,T4,Fantasia,5800,Theater at MGM National Harbor,Oxon Hill,MD,770561,July 27-28,2
+2024-08-15,T1,Kenny Chesney,57523,Nissan Stadium,Nashville,TN,7289069,Aug. 3,1
+2024-08-15,T1,Kenny Chesney,46372,SoFi Stadium,Inglewood,CA,5450810,July 20,1
+2024-08-15,T2,Creed,13009,Jones County Fairgrounds,Monticello,IA,631665,July 19,1
+2024-08-15,T2,Lainey Wilson,12999,Jones County Fairgrounds,Monticello,IA,1077568,July 18,1
+2024-08-15,T2,Cody Johnson,12594,Jones County Fairgrounds,Monticello,IA,901192,July 20,1
+2024-08-15,T2,Peso Pluma,11682,Dickies Arena,Fort Worth,TX,1599662,July 28,1
+2024-08-15,T2,Janet Jackson,11427,Dickies Arena,Fort Worth,TX,1190042,July 25,1
+2024-08-15,T3,Nelly,8085,Porter County Fairgrounds,Valparaiso,IN,374815,July 22,1
+2024-08-15,T3,Randy Rogers / Wade Bowen,8004,Billy Bob's Texas,Fort Worth,TX,288505,July 19-20,2
+2024-08-15,T3,Slightly Stoopid / Dirty Heads,7985,The BayCare Sound,Clearwater,FL,535859,Aug. 3,1
+2024-08-15,T4,O.A.R.,7150,The Rooftop at Pier 17,New York,NY,434103,July 25-26,2
+2024-08-15,T4,Two Door Cinema Club,7004,The Rooftop at Pier 17,New York,NY,430808,July 23-24,2
+2024-08-15,T4,Partynextdoor,4850,Citizens House of Blues Boston,Boston,MA,292024,July 30-31,2
+2024-08-22,T1,Luke Combs,107226,Paycor Stadium,Cincinnati,OH,14661999,Aug. 2-3,2
+2024-08-22,T1,Luke Combs,90524,NRG Stadium,Houston,TX,11005874,Aug. 9-10,2
+2024-08-22,T1,Luke Combs,87733,Commanders Field,Landover,MD,10842359,July 26-27,2
+2024-08-22,T2,Phish,19730,Van Andel Arena,Grand Rapids,MI,1847914,Aug. 6-7,2
+2024-08-22,T2,Foo Fighters,12305,Toyota Pavilion at Concord,Concord,CA,1725698,Aug. 13,1
+2024-08-22,T3,Phish,18520,Mohegan Sun Arena,Uncasville,CT,1800914,July 23-24,2
+2024-08-22,T3,Tedeschi Trucks Band,18178,Red Rocks Amphitheatre,Morrison,CO,1482120,July 26-27,2
+2024-08-29,T1,Kenny Chesney,61011,MetLife Stadium,East Rutherford,NJ,8198634,Aug. 17,1
+2024-08-29,T1,Kenny Chesney,49812,Ford Field,Detroit,MI,7000326,Aug. 10,1
+2024-08-29,T3,Santana / Counting Crows,16727,Red Rocks Amphitheatre,Morrison,CO,2622174,July 29-30,2
+2024-08-29,T3,Tyler Childers,14276,Hayden Homes Amphitheater,Bend,OR,1323438,Aug. 10-11,2
+2024-08-29,T3,Jason Mraz,8984,Red Rocks Amphitheatre,Morrison,CO,783376,July 28,1
+2024-08-29,T3,Thirty Seconds To Mars,8822,Red Rocks Amphitheatre,Morrison,CO,695878,July 31,1
+2024-09-05,T1,Kenny Chesney,183224,Gillette Stadium,Foxborough,MA,26308336,Aug. 23-25,3
+2024-09-05,T1,Morgan Wallen,103089,Allegiant Stadium,Las Vegas,NV,32352203,Aug. 8-9,2
+2024-09-05,T1,Bruce Springsteen & The E Street Band,81530,Citizens Bank Park,Philadelphia,PA,13714665,Aug. 21-23,2
+2024-09-05,T2,Jhené Aiko,12342,MGM Grand Garden Arena,Las Vegas,NV,1390306,Aug. 10,1
+2024-09-05,T2,Slipknot,11334,CFG Bank Arena,Baltimore,MD,893327,Aug. 9,1
+2024-09-05,T2,Sammy Hagar,11198,MGM Grand Garden Arena,Las Vegas,NV,1228982,Aug. 9,1
+2024-09-05,T2,Phil Wickham / Brandon Lake,11025,Gas South Arena,Duluth,GA,532363,Aug. 4,1
+2024-09-05,T3,Mariah Carey,12945,Dolby Live at Park MGM,Las Vegas,NV,2294423,Aug. 7-10,3
+2024-09-05,T3,Young Miko,9098,Theater at Madison Square Garden,New York,NY,863053,Aug. 27-28,2
+2024-09-05,T4,Robert Plant / Alison Krauss,7427,KettleHouse Amphitheater,Bonner,MT,620805,Aug. 8-9,2
+2024-09-12,T1,System Of A Down / Deftones,50186,Golden Gate Park,San Francisco,CA,9600067,Aug. 17,1
+2024-09-12,T2,Los Temerarios,26253,EagleBank Arena,Fairfax,VA,3090249,Sep. 5-8,4
+2024-09-12,T2,Creed,10301,Oak Mountain Amphitheatre,Pelham,AL,970646,Aug. 14,1
+2024-09-12,T3,Khruangbin,25516,Greek Theatre at UC Berkeley,Berkeley,CA,2016514,Aug. 14-16,3
+2024-09-12,T3,Tipper,22576,Orion Amphitheater,Huntsville,AL,1005913,Aug. 30-Sep. 1,3
+2024-09-12,T3,Billy Strings,15821,Greek Theatre at UC Berkeley,Berkeley,CA,995900,Aug. 17-18,2
+2024-09-12,T3,Young Miko,12355,Peacock Theater,Los Angeles,CA,468003,Aug. 15-16,2
+2024-09-12,T3,Iration / Pepper,9312,Pacific Amphitheatre,Costa Mesa,CA,492061,Aug. 23-24,2
+2024-09-19,T1,Pearl Jam,81910,Wrigley Field,Chicago,IL,13689882,Aug. 29-31,2
+2024-09-19,T1,Bruce Springsteen & The E Street Band,39765,Nationals Park,Washington,DC,7052608,Sep. 7,1
+2024-09-19,T1,Creed,29171,Hersheypark Stadium,Hershey,PA,2209858,Aug. 23,1
+2024-09-19,T2,Usher,23131,CFG Bank Arena,Baltimore,MD,4530075,Aug. 23-24,2
+2024-09-19,T2,Santana / Counting Crows,10065,Moody Center,Austin,TX,897386,Aug. 18,1
+2024-09-19,T2,Cody Johnson,8632,First Interstate Arena at MetraPark,Billings,MT,596920,Sep. 7,1
+2024-09-19,T3,Jon Batiste,11735,Radio City Music Hall,New York,NY,1072102,Sep. 6-7,2
+2024-09-19,T3,Yellow Claw / Flosstradamus,8502,Bill Graham Civic Auditorium,San Francisco,CA,473939,Aug. 24,1
+2024-09-19,T3,Phil Wickham / Brandon Lake,8290,Angel of the Winds Arena,Everett,WA,452956,Aug. 25,1
+2024-09-19,T3,Creed,7975,BankNH Pavilion,Gilford,NH,723705,Aug. 20,1
+2024-09-19,T4,Mitski,11192,Fox Theatre,Atlanta,GA,1180585,Sep. 6-8,3
+2024-09-19,T4,Joe Russo's Almost Dead,6999,The Rooftop at Pier 17,New York,NY,503262,Sep. 6-7,2
+2024-09-19,T4,King Gizzard and the Lizard Wizard,6524,MegaCorp Pavilion,Newport,KY,339546,Aug. 25,1
+2024-09-19,T4,mike.,6354,The Rooftop at Pier 17,New York,NY,311277,Aug. 22-23,2
+2024-09-19,T4,The Avett Brothers,5682,MegaCorp Pavilion,Newport,KY,350516,Aug. 24,1
+2024-09-26,T1,Billy Joel / Rod Stewart,44553,Huntington Bank Field,Cleveland,OH,9676590,Sep. 13,1
+2024-09-26,T1,Bruce Springsteen & The E Street Band,39646,Oriole Park at Camden Yards,Baltimore,MD,6556587,Sep. 13,1
+2024-09-26,T1,Mitski,28210,Merriweather Post Pavilion,Columbia,MD,2095637,Aug. 30-Sep. 1,3
+2024-09-26,T2,Cody Johnson,11413,Brookshire Grocery Arena,Bossier City,LA,815515,Sep. 14,1
+2024-09-26,T2,HARDY,11367,Dudy Noble Field,Starkville,MS,1072431,Sep. 13,1
+2024-09-26,T3,Kings Of Leon,7913,Greek Theatre at UC Berkeley,Berkeley,CA,798501,Aug. 25,1
+2024-09-26,T3,Creed,7034,Brandon Amphitheater,Brandon,MS,671727,Sep. 16,1
+2024-09-26,T3,Counting Crows,6992,Pacific Amphitheatre,Costa Mesa,CA,479115,Aug. 31,1
+2024-09-26,T4,Goose,14508,The Salt Shed - Outdoor,Chicago,IL,947399,Sep. 11-13,3
+2024-09-26,T4,Luis Miguel,12218,The Colosseum at Caesars Palace,Las Vegas,NV,4320039,Sep. 12-15,3
+2024-09-26,T4,Flor Bertotti,4712,James L. Knight Center,Miami,FL,446633,Sep. 7-8,2
+2024-10-03,T1,Noah Kahan,27645,Alpine Valley Music Theatre,East Troy,WI,2295725,Sep. 11,1
+2024-10-03,T2,"Earth, Wind & Fire / Chicago",11988,Toyota Pavilion at Concord,Concord,CA,924662,Sep. 1,1
+2024-10-03,T2,Creed,10945,Walmart AMP,Rogers,AR,801952,Sep. 10,1
+2024-10-03,T3,Weezer,12000,The Anthem,Washington,DC,1632500,Sep. 14-15,2
+2024-10-03,T3,Pretty Lights,9791,Lake Tahoe Outdoor Arena at Harveys,Stateline,NV,799001,Sep. 6-7,2
+2024-10-03,T3,Goose,8693,MGM Music Hall at Fenway,Boston,MA,480307,Sep. 2-4,3
+2024-10-03,T3,Gracie Abrams,8546,Greek Theatre at UC Berkeley,Berkeley,CA,520740,Sep. 8,1
+2024-10-03,T3,Zedd,8524,MGM Music Hall at Fenway,Boston,MA,464231,Sep. 19-20,2
+2024-10-03,T4,Barry Manilow,7700,The International Theater at The Westgate,Las Vegas,NV,909609,Sep. 12-21,6
+2024-10-03,T4,Jane's Addiction / Love and Rockets,6998,The Rooftop at Pier 17,New York,NY,510361,Sep. 10-11,2
+2024-10-03,T4,Pulp,6736,Kings Theatre,Brooklyn,NY,627004,Sep. 13-14,2
+2024-10-10,T1,Billy Joel / Sting,35649,Busch Stadium,St. Louis,MO,7874053,Sep. 29,1
+2024-10-10,T1,Creed,20295,Coastal Credit Union Music Park at Walnut Creek,Raleigh,NC,1228939,Sep. 18,1
+2024-10-10,T3,Vance Joy,9618,Radio City Music Hall,New York,NY,650776,Sep. 26-27,2
+2024-10-17,T1,Hozier,38599,Kia Forum,Inglewood,CA,3093988,Sep. 17-20,3
+2024-10-17,T1,Creed,21771,Darien Lake Performing Arts Center,Darien Center,NY,1170283,Sep. 27,1
+2024-10-17,T2,Hozier,15075,Isleta Amphitheater,Albuquerque,NM,663405,Sep. 22,1
+2024-10-17,T2,Creed,12149,Ameris Bank Amphitheatre,Alpharetta,GA,1035216,Sep. 25,1
+2024-10-17,T2,Charli XCX / Troye Sivan,11874,CFG Bank Arena,Baltimore,MD,1113859,Sep. 26,1
+2024-10-17,T2,Maxwell,11474,CFG Bank Arena,Baltimore,MD,1102993,Sep. 21,1
+2024-10-17,T2,Twenty One Pilots,10854,CFG Bank Arena,Baltimore,MD,1367570,Sep. 15,1
+2024-10-17,T3,Khruangbin,12000,The Anthem,Washington,DC,794370,Sep. 23-24,2
+2024-10-17,T3,Sting,8175,MGM Music Hall at Fenway,Boston,MA,1123805,Oct. 4-6,2
+2024-10-17,T4,Remi Wolf,10105,Kings Theatre,Brooklyn,NY,453696,Sep. 30-Oct. 2,3
+2024-10-24,T3,Mitski,16434,Greek Theatre at UC Berkeley,Berkeley,CA,1408390,Sep. 23-24,2
+2024-10-24,T3,Billy Strings,14462,Orion Amphitheater,Huntsville,AL,917926,Oct. 18-19,2
+2024-10-24,T3,Vampire Weekend,12000,The Anthem,Washington,DC,735200,Sep. 30-Oct. 1,2
+2024-10-24,T3,Beabadoobee,8700,Bill Graham Civic Auditorium,San Francisco,CA,535654,Sep. 26,1
+2024-10-31,T1,Jelly Roll,17512,KFC Yum! Center,Louisville,KY,1652299,Oct. 12,1
+2024-10-31,T1,Billie Eilish,17106,Prudential Center,Newark,NJ,3094656,Oct. 9,1
+2024-10-31,T1,Billy Joel,16293,Intuit Dome,Inglewood,CA,4212197,Oct. 12,1
+2024-10-31,T2,Brandon Lake,9777,Allen County War Memorial Coliseum,Fort Wayne,IN,457697,Oct. 10,1
+2024-10-31,T3,Koe Wetzel,10210,Cook's Garage,Lubbock,TX,438000,Oct. 11,1
+2024-10-31,T3,Peso Pluma,8063,Mohegan Sun Arena,Uncasville,CT,1146409,Oct. 11,1
+2024-10-31,T4,Rex Orange County,12015,Beacon Theatre,New York,NY,784201,Oct. 11-16,5
+2024-10-31,T4,MercyMe,4775,Berglund Center,Roanoke,VA,211463,Oct. 6,1
+2024-11-07,T1,Imagine Dragons,67880,Hollywood Bowl,Los Angeles,CA,8717115,Oct. 22-27,4
+2024-11-07,T1,Imagine Dragons,56831,Utah First Credit Union Amphitheatre,West Valley City,UT,3648639,Oct. 11-15,3
+2024-11-07,T1,Phish,44822,MVP Arena,Albany,NY,4160091,Oct. 25-27,3
+2024-11-07,T1,Billy Joel / Sting,42316,Alamodome,San Antonio,TX,8128652,Oct. 25,1
+2024-11-07,T2,Usher,21490,Moody Center,Austin,TX,4135751,Oct. 7-8,2
+2024-11-07,T2,Imagine Dragons,14549,Isleta Amphitheater,Albuquerque,NM,1098229,Oct. 9,1
+2024-11-07,T2,Sabrina Carpenter,12203,Moody Center,Austin,TX,1346091,Oct. 28,1
+2024-11-07,T2,Jeff Lynne's ELO,10418,Moody Center,Austin,TX,1328159,Oct. 15,1
+2024-11-07,T3,Imagine Dragons,9350,Red Rocks Amphitheatre,Morrison,CO,1238903,Oct. 17,1
+2024-11-07,T3,Koe Wetzel,9029,Red Rocks Amphitheatre,Morrison,CO,468105,Oct. 13,1
+2024-11-07,T3,Benson Boone,7714,Orion Amphitheater,Huntsville,AL,511583,Oct. 16,1
+2024-11-07,T3,Brandon Lake,7226,Enmarket Arena,Savannah,GA,381791,Oct. 19,1
+2024-11-07,T4,Clairo,6580,The Salt Shed,Chicago,IL,585784,Oct. 16-17,2
+2024-11-14,T1,Billie Eilish,54866,Madison Square Garden,New York,NY,9498639,Oct. 16-18,3
+2024-11-14,T1,Cody Johnson,31341,The Cynthia Woods Mitchell Pavilion,The Woodlands,TX,1887057,Oct. 25-26,2
+2024-11-14,T1,P!NK,30145,Xcel Energy Center,Saint Paul,MN,6634423,Oct. 17-18,2
+2024-11-14,T2,Chris Tomlin,10617,Dickies Arena,Fort Worth,TX,380852,Nov. 2,1
+2024-11-14,T3,Dispatch,7094,MGM Music Hall at Fenway,Boston,MA,355521,Oct. 18-19,2
+2024-11-14,T3,Duran Duran,7023,Mohegan Sun Arena,Uncasville,CT,855386,Oct. 25,1
+2024-11-14,T3,Godsmack,6718,Mohegan Sun Arena,Uncasville,CT,475601,Oct. 26,1
+2024-11-21,T1,Eagles,65531,Sphere,Las Vegas,NV,18454198,Nov. 1-9,4
+2024-11-21,T1,David Gilmour,63523,Madison Square Garden,New York,NY,17018681,Nov. 4-10,5
+2024-11-21,T1,Los Temerarios,48744,Allstate Arena,Rosemont,IL,5038144,Nov. 6-9,4
+2024-11-21,T2,Billy Strings,18640,CFG Bank Arena,Baltimore,MD,1204078,Oct. 31-Nov. 1,2
+2024-11-21,T2,Kacey Musgraves,11492,CFG Bank Arena,Baltimore,MD,1405883,Nov. 9,1
+2024-11-21,T2,Cody Johnson,10906,Bryce Jordan Center,University Park,PA,710750,Nov. 16,1
+2024-11-21,T2,MercyMe / TobyMac,10246,CFG Bank Arena,Baltimore,MD,547373,Nov. 8,1
+2024-11-21,T4,Still Woozy,7054,The Rooftop at Pier 17,New York,NY,427623,Oct. 24-25,2
+2024-11-26,T1,David Gilmour,47677,Hollywood Bowl,Los Angeles,CA,10765477,Oct. 29-31,3
+2024-11-26,T1,SEVENTEEN,46820,Oakland Arena,Oakland,CA,2988713,Nov. 5-6,2
+2024-11-26,T1,Billy Joel / Sting,45814,Allegiant Stadium,Las Vegas,NV,11425704,Nov. 9,1
+2024-11-26,T2,Post Malone,24095,Germania Insurance Amphitheater,Austin,TX,3690559,Oct. 26-27,2
+2024-11-26,T2,Iron Maiden,9625,CFG Bank Arena,Baltimore,MD,985666,Nov. 12,1
+2024-11-26,T4,Sting,14493,Auditorium Theatre,Chicago,IL,2307819,Oct. 28-Nov. 2,4
+2024-11-26,T4,Sting,8837,The Wiltern,Los Angeles,CA,1929718,Nov. 12-17,5
+2024-11-26,T4,Clairo,7524,Fox Theatre,Atlanta,GA,536101,Nov. 7-8,2
+2024-12-05,T1,P!NK,50093,Camping World Stadium,Orlando,FL,5480021,Nov. 18,1
+2024-12-05,T2,P!NK,12511,Moody Center,Austin,TX,2814617,Nov. 3,1
+2024-12-05,T4,Tedeschi Trucks Band,7033,Fox Theatre,Atlanta,GA,691085,Nov. 15-16,2
+2024-12-12,T1,Dave Matthews Band,31871,Madison Square Garden,New York,NY,4223097,Nov. 22-23,2
+2024-12-12,T3,Dave Matthews Band,14973,Mohegan Sun Arena,Uncasville,CT,1924079,Nov. 19-20,2
+2024-12-12,T3,Trans-Siberian Orchestra,12332,Mohegan Sun Arena,Uncasville,CT,1135203,Dec. 1,2
+2024-12-12,T3,Trans-Siberian Orchestra,11311,Orleans Arena,Las Vegas,NV,911342,Nov. 29,2
+2024-12-12,T3,Sturgill Simpson,9926,MGM Music Hall at Fenway,Boston,MA,782519,Nov. 23-24,2
+2024-12-12,T3,Creed,8276,PPL Center,Allentown,PA,752374,Dec. 2,1
+2024-12-19,T2,Creed,11476,CFG Bank Arena,Baltimore,MD,849279,Nov. 23,1
+2024-12-19,T2,Rod Wave,10834,CFG Bank Arena,Baltimore,MD,1542761,Nov. 29,1
+2024-12-19,T4,Brett Eldredge,9707,Chicago Theatre,Chicago,IL,967899,Dec. 6-8,3

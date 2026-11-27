@@ -6,7 +6,7 @@ Standing instructions for Claude Code. Read this fully at the start of every ses
 
 CrowdCast is a machine learning project for Clemson Forge (a CS mentorship program). It predicts what **percentage of tickets a concert would sell** (`pct_sold`) in a Southeast US city before the show is booked.
 
-- **Venues:** independent, roughly 100 to 2,000 capacity
+- **Venues:** all sizes (was 100 to 2,000; widened so real Pollstar data at every capacity can be used). The app's venue lists still focus on independent rooms.
 - **Users:** artists (which cities have the strongest predicted demand) and fans (how likely a show in their city is to succeed)
 - **Demo Day (Dec 4) goal:** pick an artist, see a ranked list of Southeast cities with predicted % sold, plus the main factors behind each prediction
 - **Mentor:** Brigham. Weekly check-ins; he wants evidence that something was built or learned each week.
@@ -110,7 +110,10 @@ I am vibe coding, but I want to understand every line. So:
 - [x] Train baseline linear regression (`train_models.ipynb`; needs StandardScaler or the weights come out wrong)
 - [x] Train random forest and gradient boosting, compare to baseline (synthetic: GB MAE 8.8, RF 9.2, linear 17.6)
 - [x] Pick 1 to 3 models with reasons for Brigham (GB main, RF backup, linear baseline; all 5 answer key rules recovered)
-- [ ] Fix model caveats: clip predictions at 1.0, group split by artist, tune settings
+- [x] Fix model caveats: clip predictions at 1.0, group split by artist, tune settings (monotonic rules model chosen; see DEMO_NOTES.md)
+- [x] Real data: 374 Pollstar 2024 concerts (71% real), rebuilt by scripts listed in DATA_SOURCES.md
+- [x] App: separate city page, % sold per venue, best match (biggest room at 90%+), main factors, ranking by % sold
 - [ ] Messy version of the data for cleaning practice
-- [ ] Look for real data / API features (Last.fm)
-- [ ] Demo program: artist in, ranked cities out, with main factors
+- [ ] Look for more real small-venue data / API features (Last.fm)
+- [x] Demo program: artist in, ranked cities out, with main factors
+- [ ] Deploy (DEPLOY.md, PythonAnywhere) and Demo Day slides (caveats in DEMO_NOTES.md)

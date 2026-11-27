@@ -1,65 +1,65 @@
-city,state,venue,location,type,capacity,source_url,notes
-Atlanta,GA,Eddie's Attic,Decatur,listening room,175,https://eddiesattic.com/faqs/,About Us page says 177
-Atlanta,GA,The Masquerade (Altar),Atlanta,club room,250,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),
-Atlanta,GA,The Masquerade (Purgatory),Atlanta,club room,300,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),
-Atlanta,GA,Vinyl (Center Stage),Atlanta,club,300,https://en.wikipedia.org/wiki/Center_Stage_(Atlanta),
-Atlanta,GA,Strand Theatre,Marietta,theater,531,"https://en.wikipedia.org/wiki/Strand_Theatre_(Marietta,_Georgia)",
-Atlanta,GA,Terminal West,Atlanta,club,625,https://terminalwestatl.com/the-venue,standing room
-Atlanta,GA,The Masquerade (Hell),Atlanta,club room,650,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),
-Atlanta,GA,The Loft (Center Stage),Atlanta,club,650,https://en.wikipedia.org/wiki/Center_Stage_(Atlanta),standing room
-Atlanta,GA,Rialto Center for the Arts,Atlanta,theater,833,https://en.wikipedia.org/wiki/Rialto_Center_for_the_Arts,
-Atlanta,GA,Variety Playhouse,Atlanta,theater,1000,https://en.wikipedia.org/wiki/Variety_Playhouse,
-Atlanta,GA,Center Stage Theater,Atlanta,theater,1050,https://en.wikipedia.org/wiki/Center_Stage_(Atlanta),
-Atlanta,GA,The Masquerade (Heaven),Atlanta,club,1450,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),
-Atlanta,GA,Atlanta Symphony Hall,Atlanta,concert hall,1762,https://en.wikipedia.org/wiki/Atlanta_Symphony_Hall,seated
-Atlanta,GA,Buckhead Theatre,Atlanta,theater,1800,https://en.wikipedia.org/wiki/Buckhead_Theatre,being renamed Buckhead Theatre by Scana Energy
-Atlanta,GA,The Eastern,Atlanta,theater,2200,https://www.easternatl.com/the-venue,legal capacity per venue FAQ
-Atlanta,GA,Tabernacle,Atlanta,theater,2600,https://en.wikipedia.org/wiki/Tabernacle_(concert_hall),
-Atlanta,GA,Cobb Energy Performing Arts Centre,Cumberland,theater,2750,https://en.wikipedia.org/wiki/Cobb_Energy_Performing_Arts_Centre,seated
-Atlanta,GA,Coca-Cola Roxy,Cumberland,theater,3600,https://en.wikipedia.org/wiki/Coca-Cola_Roxy,at The Battery Atlanta
-Atlanta,GA,Fox Theatre,Atlanta,theater,4665,https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta),seated
-Atlanta,GA,Gateway Center Arena,College Park,arena,5000,https://en.wikipedia.org/wiki/Gateway_Center_Arena,concert setup
-Atlanta,GA,Synovus Bank Amphitheater (Chastain Park),Atlanta,amphitheater,6900,https://en.wikipedia.org/wiki/Synovus_Bank_Amphitheater,becoming Pinnacle Amphitheater in 2027
-Atlanta,GA,Ameris Bank Amphitheatre,Alpharetta,amphitheater,12000,https://en.wikipedia.org/wiki/Ameris_Bank_Amphitheatre,
-Atlanta,GA,Gas South Arena,Duluth,arena,13100,https://en.wikipedia.org/wiki/Gas_South_Arena,
-Atlanta,GA,State Farm Arena,Atlanta,arena,18000,https://en.wikipedia.org/wiki/State_Farm_Arena,"18,000+ for concerts"
-Atlanta,GA,Lakewood Amphitheatre,Atlanta,amphitheater,18920,https://en.wikipedia.org/wiki/Lakewood_Amphitheatre,"7,000 seats + 12,000 lawn; being renamed Scana Energy Amphitheatre"
-Atlanta,GA,Center Parc Stadium,Atlanta,stadium,24333,https://en.wikipedia.org/wiki/Center_Parc_Stadium,"stadium capacity, not a concert figure"
-Atlanta,GA,Mercedes-Benz Stadium,Atlanta,stadium,71000,https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium,"football capacity, not a concert figure"
-Atlanta,GA,The EARL,Atlanta,club,,https://en.wikipedia.org/wiki/The_EARL,capacity not published
-Atlanta,GA,Aisle 5,Atlanta,club,,https://aisle5atl.com/faq/,capacity not published
-Atlanta,GA,Believe Music Hall,Atlanta,club,,https://believeatl.com/faq/,capacity not published
-Atlanta,GA,Smith's Olde Bar,Atlanta,club,,,site blocked automated lookup
-Atlanta,GA,529,Atlanta,club,,,official site not found
-Charlotte,NC,The Milestone,Charlotte,club,170,https://en.wikipedia.org/wiki/The_Milestone,
-Charlotte,NC,Booth Playhouse (Blumenthal),Charlotte,theater,434,https://en.wikipedia.org/wiki/Blumenthal_Arts,seated
-Charlotte,NC,The Underground,Charlotte,club,750,https://en.wikipedia.org/wiki/AvidxChange_Music_Factory,at AvidxChange Music Factory
-Charlotte,NC,Knight Theater (Blumenthal),Charlotte,theater,1193,https://en.wikipedia.org/wiki/Blumenthal_Arts,seated
-Charlotte,NC,Belk Theater (Blumenthal),Charlotte,theater,2097,https://en.wikipedia.org/wiki/Blumenthal_Arts,"seated; 2,118 full configuration"
-Charlotte,NC,Ovens Auditorium,Charlotte,theater,2460,https://en.wikipedia.org/wiki/Ovens_Auditorium,seated
-Charlotte,NC,Grady Cole Center,Charlotte,arena,2500,https://en.wikipedia.org/wiki/Grady_Cole_Center,
-Charlotte,NC,Skyla Credit Union Amphitheatre,Charlotte,amphitheater,5000,https://en.wikipedia.org/wiki/AvidxChange_Music_Factory,"2,000 reserved + 3,000 lawn"
-Charlotte,NC,Bojangles Coliseum,Charlotte,arena,10829,https://www.boplex.com/our-venues/bojangles-coliseum,"Wikipedia infobox says 8,600"
-Charlotte,NC,Spectrum Center,Charlotte,arena,13376,https://en.wikipedia.org/wiki/Spectrum_Center,"end-stage concert setup; up to 18,504 center stage"
-Charlotte,NC,Truliant Amphitheater,Charlotte,amphitheater,19500,https://en.wikipedia.org/wiki/Truliant_Amphitheater,"formerly PNC Music Pavilion; includes 10,000 lawn"
-Charlotte,NC,Bank of America Stadium,Charlotte,stadium,75037,https://en.wikipedia.org/wiki/Bank_of_America_Stadium,"football capacity, not a concert figure"
-Charlotte,NC,The Fillmore Charlotte,Charlotte,theater,,http://www.fillmorenc.com/,capacity not published
-Charlotte,NC,Neighborhood Theatre,Charlotte,club,,https://neighborhoodtheatre.com/venue/,capacity not published
-Charlotte,NC,Visulite Theatre,Charlotte,club,,https://www.visulite.com/,capacity not published
-Charlotte,NC,Snug Harbor,Charlotte,club,,https://snugrock.com/?page_id=6579,capacity not published
-Charlotte,NC,The Evening Muse,Charlotte,club,,https://www.eveningmuse.com/,capacity not published
-Charlotte,NC,Amos' Southend,Charlotte,club,,https://amossouthend.com/tech-info/,capacity not published
-Charlotte,NC,Petra's,Charlotte,bar,,https://www.petrasbar.com/,capacity not published
-Charlotte,NC,U.S. National Whitewater Center,Charlotte,outdoor,,https://en.wikipedia.org/wiki/U.S._National_Whitewater_Center,capacity not published
-Charleston,SC,Music Farm,Charleston,club,800,https://en.wikipedia.org/wiki/Music_Farm_(music_venue),
-Charleston,SC,Charleston Music Hall,Charleston,theater,1198,https://charlestonmusichall.com/tech-specs/,GA floor + balcony; 965 fully seated
-Charleston,SC,Gaillard Center,Charleston,concert hall,1800,https://en.wikipedia.org/wiki/Gaillard_Center,"Rivers Performance Hall, seated"
-Charleston,SC,Credit One Stadium,Daniel Island,stadium,10200,https://en.wikipedia.org/wiki/Credit_One_Stadium,"tennis capacity; page also mentions 11,000"
-Charleston,SC,North Charleston Coliseum,North Charleston,arena,13000,https://en.wikipedia.org/wiki/North_Charleston_Coliseum,"up to 13,295 center stage"
-Charleston,SC,Charleston Pour House,Charleston,club,,https://charlestonpourhouse.com/faq/,capacity not published
-Charleston,SC,The Royal American,Charleston,bar,,https://www.theroyalamerican.com/,capacity not published
-Charleston,SC,The Windjammer,Isle of Palms,club,,https://the-windjammer.com/,capacity not published
-Charleston,SC,Firefly Distillery (outdoor field),North Charleston,outdoor,,https://fireflydistillery.com/concert-faq/,capacity not published
-Charleston,SC,Riverfront Park (High Water Festival),North Charleston,festival grounds,,https://highwaterfest.com/,capacity not published
-Charleston,SC,North Charleston Performing Arts Center,North Charleston,theater,,https://www.northcharlestoncoliseumpac.com/,capacity not published
-Charleston,SC,Memminger Auditorium,Charleston,theater,,https://en.wikipedia.org/wiki/Memminger_Auditorium,capacity not published
+city,state,venue,location,type,capacity,source_url,notes,capacity_estimate,estimate_basis
+Atlanta,GA,Eddie's Attic,Decatur,listening room,175.0,https://eddiesattic.com/faqs/,About Us page says 177,,
+Atlanta,GA,The Masquerade (Altar),Atlanta,club room,250.0,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),,,
+Atlanta,GA,The Masquerade (Purgatory),Atlanta,club room,300.0,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),,,
+Atlanta,GA,Vinyl (Center Stage),Atlanta,club,300.0,https://en.wikipedia.org/wiki/Center_Stage_(Atlanta),,,
+Atlanta,GA,Strand Theatre,Marietta,theater,531.0,"https://en.wikipedia.org/wiki/Strand_Theatre_(Marietta,_Georgia)",,,
+Atlanta,GA,Terminal West,Atlanta,club,625.0,https://terminalwestatl.com/the-venue,standing room,,
+Atlanta,GA,The Masquerade (Hell),Atlanta,club room,650.0,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),,,
+Atlanta,GA,The Loft (Center Stage),Atlanta,club,650.0,https://en.wikipedia.org/wiki/Center_Stage_(Atlanta),standing room,,
+Atlanta,GA,Rialto Center for the Arts,Atlanta,theater,833.0,https://en.wikipedia.org/wiki/Rialto_Center_for_the_Arts,,,
+Atlanta,GA,Variety Playhouse,Atlanta,theater,1000.0,https://en.wikipedia.org/wiki/Variety_Playhouse,,,
+Atlanta,GA,Center Stage Theater,Atlanta,theater,1050.0,https://en.wikipedia.org/wiki/Center_Stage_(Atlanta),,,
+Atlanta,GA,The Masquerade (Heaven),Atlanta,club,1450.0,https://en.wikipedia.org/wiki/The_Masquerade_(Atlanta),,,
+Atlanta,GA,Atlanta Symphony Hall,Atlanta,concert hall,1762.0,https://en.wikipedia.org/wiki/Atlanta_Symphony_Hall,seated,,
+Atlanta,GA,Buckhead Theatre,Atlanta,theater,1800.0,https://en.wikipedia.org/wiki/Buckhead_Theatre,being renamed Buckhead Theatre by Scana Energy,,
+Atlanta,GA,The Eastern,Atlanta,theater,2200.0,https://www.easternatl.com/the-venue,legal capacity per venue FAQ,,
+Atlanta,GA,Tabernacle,Atlanta,theater,2600.0,https://en.wikipedia.org/wiki/Tabernacle_(concert_hall),,,
+Atlanta,GA,Cobb Energy Performing Arts Centre,Cumberland,theater,2750.0,https://en.wikipedia.org/wiki/Cobb_Energy_Performing_Arts_Centre,seated,,
+Atlanta,GA,Coca-Cola Roxy,Cumberland,theater,3600.0,https://en.wikipedia.org/wiki/Coca-Cola_Roxy,at The Battery Atlanta,,
+Atlanta,GA,Fox Theatre,Atlanta,theater,4665.0,https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta),seated,,
+Atlanta,GA,Gateway Center Arena,College Park,arena,5000.0,https://en.wikipedia.org/wiki/Gateway_Center_Arena,concert setup,,
+Atlanta,GA,Synovus Bank Amphitheater (Chastain Park),Atlanta,amphitheater,6900.0,https://en.wikipedia.org/wiki/Synovus_Bank_Amphitheater,becoming Pinnacle Amphitheater in 2027,,
+Atlanta,GA,Ameris Bank Amphitheatre,Alpharetta,amphitheater,12000.0,https://en.wikipedia.org/wiki/Ameris_Bank_Amphitheatre,,,
+Atlanta,GA,Gas South Arena,Duluth,arena,13100.0,https://en.wikipedia.org/wiki/Gas_South_Arena,,,
+Atlanta,GA,State Farm Arena,Atlanta,arena,18000.0,https://en.wikipedia.org/wiki/State_Farm_Arena,"18,000+ for concerts",,
+Atlanta,GA,Lakewood Amphitheatre,Atlanta,amphitheater,18920.0,https://en.wikipedia.org/wiki/Lakewood_Amphitheatre,"7,000 seats + 12,000 lawn; being renamed Scana Energy Amphitheatre",,
+Atlanta,GA,Center Parc Stadium,Atlanta,stadium,24333.0,https://en.wikipedia.org/wiki/Center_Parc_Stadium,"stadium capacity, not a concert figure",,
+Atlanta,GA,Mercedes-Benz Stadium,Atlanta,stadium,71000.0,https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium,"football capacity, not a concert figure",,
+Atlanta,GA,The EARL,Atlanta,club,,https://en.wikipedia.org/wiki/The_EARL,capacity not published,300,small East Atlanta rock club; often described as about 300
+Atlanta,GA,Aisle 5,Atlanta,club,,https://aisle5atl.com/faq/,capacity not published,300,small Little Five Points club
+Atlanta,GA,Believe Music Hall,Atlanta,club,,https://believeatl.com/faq/,capacity not published,1000,large dance club; rough guess
+Atlanta,GA,Smith's Olde Bar,Atlanta,club,,,site blocked automated lookup,400,upstairs music room of a bar; rough guess
+Atlanta,GA,529,Atlanta,club,,,official site not found,150,small East Atlanta bar room; rough guess
+Charlotte,NC,The Milestone,Charlotte,club,170.0,https://en.wikipedia.org/wiki/The_Milestone,,,
+Charlotte,NC,Booth Playhouse (Blumenthal),Charlotte,theater,434.0,https://en.wikipedia.org/wiki/Blumenthal_Arts,seated,,
+Charlotte,NC,The Underground,Charlotte,club,750.0,https://en.wikipedia.org/wiki/AvidxChange_Music_Factory,at AvidxChange Music Factory,,
+Charlotte,NC,Knight Theater (Blumenthal),Charlotte,theater,1193.0,https://en.wikipedia.org/wiki/Blumenthal_Arts,seated,,
+Charlotte,NC,Belk Theater (Blumenthal),Charlotte,theater,2097.0,https://en.wikipedia.org/wiki/Blumenthal_Arts,"seated; 2,118 full configuration",,
+Charlotte,NC,Ovens Auditorium,Charlotte,theater,2460.0,https://en.wikipedia.org/wiki/Ovens_Auditorium,seated,,
+Charlotte,NC,Grady Cole Center,Charlotte,arena,2500.0,https://en.wikipedia.org/wiki/Grady_Cole_Center,,,
+Charlotte,NC,Skyla Credit Union Amphitheatre,Charlotte,amphitheater,5000.0,https://en.wikipedia.org/wiki/AvidxChange_Music_Factory,"2,000 reserved + 3,000 lawn",,
+Charlotte,NC,Bojangles Coliseum,Charlotte,arena,10829.0,https://www.boplex.com/our-venues/bojangles-coliseum,"Wikipedia infobox says 8,600",,
+Charlotte,NC,Spectrum Center,Charlotte,arena,13376.0,https://en.wikipedia.org/wiki/Spectrum_Center,"end-stage concert setup; up to 18,504 center stage",,
+Charlotte,NC,Truliant Amphitheater,Charlotte,amphitheater,19500.0,https://en.wikipedia.org/wiki/Truliant_Amphitheater,"formerly PNC Music Pavilion; includes 10,000 lawn",,
+Charlotte,NC,Bank of America Stadium,Charlotte,stadium,75037.0,https://en.wikipedia.org/wiki/Bank_of_America_Stadium,"football capacity, not a concert figure",,
+Charlotte,NC,The Fillmore Charlotte,Charlotte,theater,,http://www.fillmorenc.com/,capacity not published,2000,"Live Nation Fillmore; often listed around 2,000"
+Charlotte,NC,Neighborhood Theatre,Charlotte,club,,https://neighborhoodtheatre.com/venue/,capacity not published,950,converted NoDa movie theater; often listed around 950
+Charlotte,NC,Visulite Theatre,Charlotte,club,,https://www.visulite.com/,capacity not published,600,small converted theater; often listed around 600
+Charlotte,NC,Snug Harbor,Charlotte,club,,https://snugrock.com/?page_id=6579,capacity not published,200,small Plaza Midwood bar venue; rough guess
+Charlotte,NC,The Evening Muse,Charlotte,club,,https://www.eveningmuse.com/,capacity not published,120,small listening room; rough guess
+Charlotte,NC,Amos' Southend,Charlotte,club,,https://amossouthend.com/tech-info/,capacity not published,1200,"mid-size club; often listed around 1,200"
+Charlotte,NC,Petra's,Charlotte,bar,,https://www.petrasbar.com/,capacity not published,100,small bar stage; rough guess
+Charlotte,NC,U.S. National Whitewater Center,Charlotte,outdoor,,https://en.wikipedia.org/wiki/U.S._National_Whitewater_Center,capacity not published,5000,outdoor lawn shows; very rough guess
+Charleston,SC,Music Farm,Charleston,club,800.0,https://en.wikipedia.org/wiki/Music_Farm_(music_venue),,,
+Charleston,SC,Charleston Music Hall,Charleston,theater,1198.0,https://charlestonmusichall.com/tech-specs/,GA floor + balcony; 965 fully seated,,
+Charleston,SC,Gaillard Center,Charleston,concert hall,1800.0,https://en.wikipedia.org/wiki/Gaillard_Center,"Rivers Performance Hall, seated",,
+Charleston,SC,Credit One Stadium,Daniel Island,stadium,10200.0,https://en.wikipedia.org/wiki/Credit_One_Stadium,"tennis capacity; page also mentions 11,000",,
+Charleston,SC,North Charleston Coliseum,North Charleston,arena,13000.0,https://en.wikipedia.org/wiki/North_Charleston_Coliseum,"up to 13,295 center stage",,
+Charleston,SC,Charleston Pour House,Charleston,club,,https://charlestonpourhouse.com/faq/,capacity not published,400,club with an outdoor deck stage; rough guess
+Charleston,SC,The Royal American,Charleston,bar,,https://www.theroyalamerican.com/,capacity not published,200,small bar venue; rough guess
+Charleston,SC,The Windjammer,Isle of Palms,club,,https://the-windjammer.com/,capacity not published,1000,beachfront club; rough guess
+Charleston,SC,Firefly Distillery (outdoor field),North Charleston,outdoor,,https://fireflydistillery.com/concert-faq/,capacity not published,5000,outdoor field concerts; very rough guess
+Charleston,SC,Riverfront Park (High Water Festival),North Charleston,festival grounds,,https://highwaterfest.com/,capacity not published,10000,festival grounds; very rough guess
+Charleston,SC,North Charleston Performing Arts Center,North Charleston,theater,,https://www.northcharlestoncoliseumpac.com/,capacity not published,2300,"large theater; often listed around 2,300"
+Charleston,SC,Memminger Auditorium,Charleston,theater,,https://en.wikipedia.org/wiki/Memminger_Auditorium,capacity not published,1000,flexible historic hall; rough guess

@@ -104,9 +104,9 @@ button:hover { background: var(--red); color: var(--ink); }
 .vtable td.fitcol, .vtable th:last-child { padding-left: 18px; white-space: nowrap; }
 .vtable tr.is-best td { background: #f6dccf; font-weight: 700; }  /* best-fit row */
 .vtable a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.fit-good-size { color: var(--good); font-weight: 800; }
-.fit-too-small { color: var(--warn); font-weight: 600; }
-.fit-too-big { color: var(--muted); }
+.fit-good-fit { color: var(--good); font-weight: 800; }
+.fit-sellout-likely { color: var(--good); font-weight: 600; }
+.fit-hard-to-fill { color: var(--warn); font-weight: 600; }
 .place { color: var(--muted); font-size: 12px; margin-left: 6px; }
 .tag { display: inline-block; font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 2px 6px; margin-left: 6px; vertical-align: middle; border: 2px solid var(--ink); }
 .tag.fit { background: var(--red); color: var(--ink); }
@@ -149,3 +149,12 @@ a.city:hover .name { text-decoration: underline; }
 .go-arrow { color: var(--red); margin-left: 4px; }  /* small arrow after each city name */
 .back { display: inline-block; font-family: var(--display); text-transform: uppercase; font-size: 14px; color: var(--ink); margin-bottom: 18px; text-decoration: none; }  /* "back" link on the city page */
 .back:hover { color: var(--red); }
+.tag.est { background: #fff; color: var(--muted); font-size: 10px; margin-left: 4px; }  /* "Est." tag on estimated capacities */
+
+/* ---- Main factors (city page) ---- */
+.factors { border: 2px solid var(--ink); background: #fff; padding: 12px 14px; margin-bottom: 14px; }
+.factors-head { font-family: var(--display); text-transform: uppercase; font-size: 14px; margin-bottom: 6px; }
+.factor { display: flex; gap: 12px; align-items: baseline; padding: 3px 0; font-weight: 600; }
+.fpts { font-family: var(--display); min-width: 74px; font-variant-numeric: tabular-nums; }  /* the +/- number column */
+.fpts.up { color: var(--good); }    /* green: helps sales */
+.fpts.down { color: var(--red-dark); }  /* red: hurts sales */

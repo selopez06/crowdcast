@@ -5,6 +5,7 @@
   "is_weekend",
   "metro_population",
   "metro_college_students",
-  "market_tickets_sold",
-  "listeners_per_seat"
+  "listeners_per_seat",
+  "local_fans",
+  "local_fans_per_seat"
 ]

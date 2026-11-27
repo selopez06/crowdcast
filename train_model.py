@@ -1,127 +1,200 @@
 """
-CrowdCast: train the PLACEHOLDER model for the Flask app.
+CrowdCast: train and compare models, then save the best one for the Flask app.
 
 Run from the project folder with the venv active:  python train_model.py
-It rebuilds model.joblib (and its helper files) the same way every time.
+It rebuilds model.joblib, model_features.json, model_report.json and cities.csv the same way every time.
 
-Data: crowdcast_real_shows.csv mixes 43 real Pollstar rows with 150 synthetic rows
-(the data_source column says which is which). Scores from this model are NOT
-real-world findings: most rows are synthetic, and the real rows are big hit shows.
+Data: crowdcast_real_shows.csv = real Pollstar 2024 concerts + synthetic small-venue rows
+(the data_source column says which is which). Rules from CLAUDE.md:
+  - synthetic rows are NEVER in the test set; we score on real rows only
+  - same split for every model (80/20, random_state=42), here split BY ARTIST so no artist
+    is in both training and testing (otherwise the model just remembers Kenny Chesney)
+Real rows are top-selling shows at mostly big venues, so scores are NOT a general real-world result.
 """
 
-import pandas as pd  # pandas loads and handles tables of data
-from sklearn.impute import SimpleImputer  # fills blank values with a simple stand-in (we use the median)
-from sklearn.ensemble import GradientBoostingRegressor  # our model: small trees in a row, each fixing earlier mistakes
-from sklearn.pipeline import Pipeline  # chains steps so they always run together, in order
-from sklearn.metrics import mean_absolute_error, r2_score  # the two scoring tools (MAE and R²)
-import joblib  # saves and loads Python objects (like a trained pipeline) to and from a file
 import json  # reads and writes simple text files of lists and dictionaries
+import numpy as np
+import pandas as pd  # pandas loads and handles tables of data
+import joblib  # saves and loads Python objects (like a trained pipeline) to and from a file
+from sklearn.impute import SimpleImputer  # fills blank values with a simple stand-in (we use the median)
+from sklearn.preprocessing import StandardScaler  # rescales features so linear regression weights come out right
+from sklearn.linear_model import LinearRegression  # the straight-line baseline
+from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor, HistGradientBoostingRegressor
+from sklearn.pipeline import Pipeline  # chains steps so they always run together, in order
+from sklearn.model_selection import GroupShuffleSplit, GroupKFold  # splits that keep each artist on one side
+from sklearn.inspection import permutation_importance  # "how much worse does it get if we scramble this feature?"
+from sklearn.metrics import mean_absolute_error, r2_score  # the two scoring tools (MAE and R²)
 
 # ---------------------------------------------------------------------------
 # Settings: the decisions already made, kept in one place so they're easy to find
 # ---------------------------------------------------------------------------
 DATA_FILE = "crowdcast_real_shows.csv"  # one row per show, real + synthetic
-
-FEATURES = [  # the 8 inputs, in a fixed order; the app must send them in this same order
+FEATURES = [  # the 9 inputs, in a fixed order; the app must send them in this same order
     "artist_listeners",  # how popular the artist is
     "venue_capacity",  # how many people the room holds
-    "ticket_price",  # price per ticket in dollars
+    "ticket_price",  # average price per ticket in dollars
     "is_weekend",  # 1 = Friday or Saturday, 0 = other days
     "metro_population",  # size of the city's metro area
     "metro_college_students",  # college students in the metro area
-    "market_tickets_sold",  # how many concert tickets the market buys overall (some blanks)
+    # market_tickets_sold was removed Nov 27: blank for half the real rows and for 3 app cities (Gainesville,
+    # Tallahassee, Athens). The imputer filled those with a big-city median, which pushed those college towns to
+    # the top of every ranking. CV MAE without it: 9.91 pts vs 9.71 with it (within the normal ±1 fold spread).
     "listeners_per_seat",  # artist_listeners / venue_capacity; we calculate this below
+    "local_fans",  # artist_listeners x the metro's share of the US population: fans who live nearby (answer key rule 1)
+    "local_fans_per_seat",  # local_fans / venue_capacity
 ]
+US_POPULATION = 340_000_000  # about the 2024 US population; turns metro_population into a share of the country
+# Monotonic constraints, one per feature in the order above: +1 = "more of this can only raise pct_sold",
+# -1 = "can only lower it", 0 = "no rule, let the data decide". These are the answer key rules.
+MONOTONIC = [1, -1, -1, 1, 0, 0, 1, 1, 1]
 TARGET = "pct_sold"  # what we predict: share of tickets sold (0 to 1)
 NEVER_FEATURES = ["tickets_sold", "num_shows", "date", "artist", "venue", "city"]  # leakage or labels
 
 # ---------------------------------------------------------------------------
 # Step 1: load the data and apply the decisions
 # ---------------------------------------------------------------------------
-df = pd.read_csv(DATA_FILE)  # read the CSV into a DataFrame (a table)
-print("Loaded:", df.shape[0], "rows")  # shape[0] = number of rows
-print(df["data_source"].value_counts().to_string(), "\n")  # how many real vs synthetic rows
+df = pd.read_csv(DATA_FILE, encoding_errors="replace")
+print("Loaded:", len(df), "rows")
+print(df["data_source"].value_counts().to_string(), "\n")
 
-# Drop rows with no artist_listeners. We do NOT fill these: they are all small artists,
-# so filling with the median (a big-artist number) would be very wrong.
-before = len(df)  # row count before dropping, so we can report how many went
-df = df.dropna(subset=["artist_listeners"])  # keep only rows where artist_listeners is filled in
-print("Dropped", before - len(df), "rows with blank artist_listeners")  # should be 11 (all real rows)
+# Drop rows with no artist_listeners. We do NOT fill these: they are small artists (under kworb's
+# ~500k cutoff), so filling with the median (a big-artist number) would be very wrong.
+before = len(df)
+df = df.dropna(subset=["artist_listeners"]).reset_index(drop=True)  # reset_index renumbers rows 0, 1, 2...
+print("Dropped", before - len(df), "rows with blank artist_listeners")
 
-# Our own feature: how big the artist's fan base is compared to the room size
-df["listeners_per_seat"] = df["artist_listeners"] / df["venue_capacity"]  # divides row by row
-
-# Cap the target at 1.0: anything over 100% (standing room, extra seats) counts as sold out
-over = (df[TARGET] > 1.0).sum()  # count rows above 100% before capping
-df[TARGET] = df[TARGET].clip(upper=1.0)  # .clip(upper=1.0) turns any value above 1.0 into 1.0
+df["listeners_per_seat"] = df["artist_listeners"] / df["venue_capacity"]  # fan base compared to room size
+# Added Nov 27: without these, the real data gave city size almost no effect, so every city ranked the same.
+# CV MAE with them: 9.71 pts vs 9.75 without (no worse), and cities now differ.
+df["local_fans"] = df["artist_listeners"] * df["metro_population"] / US_POPULATION
+df["local_fans_per_seat"] = df["local_fans"] / df["venue_capacity"]
+over = (df[TARGET] > 1.0).sum()
+df[TARGET] = df[TARGET].clip(upper=1.0)  # anything over 100% (standing room, extra seats) counts as sold out
 print("Capped", over, "rows above 100% sold down to 1.0")
 
-X = df[FEATURES]  # X = the 8 feature columns, in the fixed order
-y = df[TARGET]  # y = the answers the model learns from
+X = df[FEATURES]
+y = df[TARGET]
 assert not set(NEVER_FEATURES) & set(X.columns), "a banned column got into X"  # leakage guard
-
-print("\nRows left by source:")  # report what we will train on
-print(df["data_source"].value_counts().to_string())
-print("X shape:", X.shape, " y shape:", y.shape)  # (rows, 8) and (rows,)
-print("Blanks left per feature:")  # only market_tickets_sold should have any (the imputer fills them)
-print(X.isna().sum().to_string())
+is_real = (df["data_source"] != "synthetic").to_numpy()  # True for real Pollstar rows
+groups = df["artist"].to_numpy()  # each artist is one group (synthetic artists are all different)
+print(f"Training table: {len(df)} rows ({is_real.sum()} real, {(~is_real).sum()} synthetic), {X.shape[1]} features")
 
 # ---------------------------------------------------------------------------
-# Step 2: build the pipeline (imputer, then model). Nothing is learned yet.
+# Step 2: the split. Hold out 20% of REAL artists for testing; synthetic rows always train.
 # ---------------------------------------------------------------------------
-pipeline = Pipeline([  # a list of (name, step) pairs; data flows through them top to bottom
-    ("imputer", SimpleImputer(strategy="median")),  # blank -> that column's median, learned from training rows
-    ("model", GradientBoostingRegressor(random_state=42)),  # 100 small trees; seed makes results repeatable
-])
-print("\nPipeline built:")  # \n = start with a blank line
-print(pipeline)  # shows each step and its settings
+real_idx = np.where(is_real)[0]  # positions of the real rows
+splitter = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=42)  # 20% of artists, same every run
+tr, te = next(splitter.split(real_idx, groups=groups[real_idx]))  # next() takes the one split it makes
+test_idx = real_idx[te]  # real rows of the held-out artists
+train_idx = np.setdiff1d(np.arange(len(df)), test_idx)  # everything else: other real artists + all synthetic
+assert not set(groups[train_idx]) & set(groups[test_idx]), "an artist is on both sides"
+assert is_real[test_idx].all(), "a synthetic row got into the test set"
+print(f"Split: train {len(train_idx)} rows, test {len(test_idx)} real rows "
+      f"({len(set(groups[test_idx]))} artists the model never sees in training)\n")
 
 # ---------------------------------------------------------------------------
-# Step 3: train on ALL remaining rows, then a quick score
+# Step 3: the candidates. Each is a pipeline: imputer first, then the model.
 # ---------------------------------------------------------------------------
-pipeline.fit(X, y)  # imputer learns the medians and fills blanks, then the model learns from every row
-pred = pipeline.predict(X)  # predict the same rows it just studied
+def make(model, scale=False):
+    steps = [("imputer", SimpleImputer(strategy="median"))]  # blank -> that column's median (from training rows)
+    if scale:
+        steps.append(("scaler", StandardScaler()))  # only linear regression needs this
+    steps.append(("model", model))
+    return Pipeline(steps)
 
-# WARNING: this is a TRAINING score (graded on rows the model studied), so it is optimistic.
-# It only proves the pipeline runs. Honest scores come from the later cross-validation experiment.
-print("\nTRAINING score (optimistic; mostly synthetic data, not a real-world result):")
-print(f"  All rows:  MAE {mean_absolute_error(y, pred) * 100:.1f} pts, R² {r2_score(y, pred):.3f}")  # * 100 = percentage points
-is_real = df["data_source"] != "synthetic"  # True for real Pollstar rows, False for synthetic ones
-for label, mask in [("Real rows", is_real), ("Synthetic", ~is_real)]:  # ~ flips True/False
-    print(f"  {label}: MAE {mean_absolute_error(y[mask], pred[mask]) * 100:.1f} pts  ({mask.sum()} rows)")  # score each group
-print("  Predictions above 100%:", (pred > 1).sum(), " highest:", round(pred.max(), 3))  # boosting can overshoot 1.0
-
-# ---------------------------------------------------------------------------
-# Step 4: save the trained pipeline and the feature order for the Flask app
-# ---------------------------------------------------------------------------
-MODEL_FILE = "model.joblib"  # the whole pipeline: imputer medians + 100 trained trees
-FEATURES_FILE = "model_features.json"  # the 8 feature names, in the order the model expects
-
-joblib.dump(pipeline, MODEL_FILE)  # "dump" = write the trained object to a file on disk
-with open(FEATURES_FILE, "w") as f:  # open the file for writing ("w"); closes itself when the block ends
-    json.dump(FEATURES, f, indent=2)  # write the list as readable JSON text, one name per line
-
-# Prove the save worked: load it back as if we were the app, and compare predictions
-loaded = joblib.load(MODEL_FILE)  # read the pipeline back from disk
-with open(FEATURES_FILE) as f:  # open the features file for reading (the default)
-    loaded_features = json.load(f)  # turn the JSON text back into a Python list
-assert loaded_features == FEATURES, "feature order changed on save"  # same names, same order
-assert (loaded.predict(X[loaded_features]) == pred).all(), "loaded model predicts differently"  # every prediction matches
-print(f"\nSaved {MODEL_FILE} and {FEATURES_FILE}; reloaded copy gives identical predictions")
+CANDIDATES = {
+    "Linear regression (baseline)": make(LinearRegression(), scale=True),
+    "Random forest": make(RandomForestRegressor(n_estimators=300, min_samples_leaf=3, random_state=42)),
+    "Gradient boosting": make(GradientBoostingRegressor(random_state=42)),
+    # Same idea as gradient boosting, plus the answer key rules built in, so bigger rooms can never look easier to fill
+    # Settings tuned with 5-fold CV on real rows (Nov 27): learning slowly with fewer trees overfits less.
+    # Tried learning_rate 0.03/0.05/0.1, min_samples_leaf 5/10/20, max_iter 150/300, l2 0/1.
+    "Gradient boosting + rules": make(HistGradientBoostingRegressor(monotonic_cst=MONOTONIC, max_iter=150,
+                                                                    learning_rate=0.03, min_samples_leaf=10,
+                                                                    l2_regularization=1.0, random_state=42)),
+}
 
 # ---------------------------------------------------------------------------
-# Step 5: cities.csv, the lookup table of Southeast cities for the app
+# Step 4: score every candidate the same way
+#   (a) the one 80/20 split above        (b) 5-fold cross-validation by artist, real rows scored only
+# Cross-validation = repeat the train/test split 5 times with different held-out artists and average,
+# which is steadier than one small test set.
 # ---------------------------------------------------------------------------
-CITIES_FILE = "cities.csv"  # one row per city
+cv = GroupKFold(n_splits=5)
+report = {}
+for name, pipe in CANDIDATES.items():
+    pipe.fit(X.iloc[train_idx], y.iloc[train_idx])
+    pred = pipe.predict(X.iloc[test_idx]).clip(0, 1)  # clip: predictions can't be below 0% or above 100%
+    mae, r2 = mean_absolute_error(y.iloc[test_idx], pred) * 100, r2_score(y.iloc[test_idx], pred)
+    fold_mae = []
+    for f_tr, f_te in cv.split(real_idx, groups=groups[real_idx]):  # folds over REAL artists
+        hold = real_idx[f_te]
+        fit_rows = np.setdiff1d(np.arange(len(df)), hold)  # synthetic rows always train
+        pipe.fit(X.iloc[fit_rows], y.iloc[fit_rows])
+        fold_mae.append(mean_absolute_error(y.iloc[hold], pipe.predict(X.iloc[hold]).clip(0, 1)) * 100)
+    report[name] = {"test_mae_pts": round(mae, 1), "test_r2": round(r2, 3),
+                    "cv_mae_pts": round(float(np.mean(fold_mae)), 1), "cv_mae_spread": round(float(np.std(fold_mae)), 1)}
+    print(f"{name:30s} test MAE {mae:5.1f} pts  R² {r2:6.3f}  | 5-fold CV MAE {np.mean(fold_mae):5.1f} ± {np.std(fold_mae):.1f}")
+
+always_mean = mean_absolute_error(y.iloc[test_idx], np.full(len(test_idx), y.iloc[train_idx].mean())) * 100
+print(f"{'(guess the average every time)':30s} test MAE {always_mean:5.1f} pts   <- any useful model must beat this")
+
+# ---------------------------------------------------------------------------
+# Step 5: pick the model. Lowest CV MAE wins, BUT it must obey the answer key: holding everything
+# else fixed, a bigger room must never predict a higher pct_sold. We test that directly.
+# ---------------------------------------------------------------------------
+def bigger_room_never_easier(pipe):
+    """Check 30 typical shows at room sizes 100 to 20,000: pct_sold must never go up as rooms grow."""
+    sizes = np.geomspace(100, 20000, 25)  # 25 sizes spaced evenly on a log scale
+    for _, row in X.sample(30, random_state=0).iterrows():
+        grid = pd.DataFrame([row] * len(sizes))
+        grid["venue_capacity"] = sizes
+        grid["listeners_per_seat"] = grid["artist_listeners"] / sizes
+        grid["local_fans_per_seat"] = grid["local_fans"] / sizes
+        p = pipe.predict(grid[FEATURES])
+        if np.any(np.diff(p) > 1e-9):  # np.diff = each value minus the one before; > 0 means it went UP
+            return False
+    return True
+
+ranked = sorted(report, key=lambda n: report[n]["cv_mae_pts"])  # best CV score first
+print("\nAnswer key check (bigger room never easier to fill):")
+for name in CANDIDATES:
+    CANDIDATES[name].fit(X.iloc[train_idx], y.iloc[train_idx])
+    report[name]["obeys_room_rule"] = bigger_room_never_easier(CANDIDATES[name])
+    print(f"  {name:30s} {'yes' if report[name]['obeys_room_rule'] else 'NO'}")
+chosen = next(n for n in ranked if report[n]["obeys_room_rule"])  # best-scoring model that obeys the rule
+print(f"\nChosen: {chosen}")
+
+# Feature importance on the held-out real rows: scramble one column at a time and see how much MAE gets worse
+imp = permutation_importance(CANDIDATES[chosen], X.iloc[test_idx], y.iloc[test_idx], scoring="neg_mean_absolute_error",
+                             n_repeats=20, random_state=42)
+importance = {f: round(float(v) * 100, 2) for f, v in sorted(zip(FEATURES, imp.importances_mean), key=lambda t: -t[1])}
+print("Feature importance (MAE gets this many pts worse when the feature is scrambled):")
+for f, v in importance.items():
+    print(f"  {f:25s} {v:5.2f}")
+
+# ---------------------------------------------------------------------------
+# Step 6: retrain the chosen model on ALL rows and save it for the app
+# ---------------------------------------------------------------------------
+final = CANDIDATES[chosen]
+final.fit(X, y)  # more data for the final model; the scores above are from the held-out runs
+joblib.dump(final, "model.joblib")
+with open("model_features.json", "w") as f:
+    json.dump(FEATURES, f, indent=2)
+with open("model_report.json", "w") as f:  # the numbers for Brigham and the Demo Day slides
+    json.dump({"chosen": chosen, "scores": report, "guess_average_mae_pts": round(always_mean, 1),
+               "importance_pts": importance, "train_rows": int(len(train_idx)), "test_real_rows": int(len(test_idx)),
+               "real_rows_total": int(is_real.sum()), "synthetic_rows_total": int((~is_real).sum())}, f, indent=2)
+loaded = joblib.load("model.joblib")  # prove the save worked
+assert (loaded.predict(X) == final.predict(X)).all(), "loaded model predicts differently"
+print("\nSaved model.joblib, model_features.json, model_report.json")
+
+# ---------------------------------------------------------------------------
+# Step 7: cities.csv, the lookup table of Southeast cities for the app
+# ---------------------------------------------------------------------------
 CITY_COLUMNS = ["city", "state", "metro_population", "metro_college_students", "market_tickets_sold"]
-
-raw = pd.read_csv(DATA_FILE)  # fresh copy: Step 1 dropped some shows, but their city facts are still good
-southeast = raw[raw["region"] == "Southeast"]  # keep only rows whose region is Southeast
-cities = southeast[CITY_COLUMNS].drop_duplicates()  # many shows per city -> one row per city
-assert not cities.duplicated(subset=["city", "state"]).any(), "a city has conflicting numbers"  # one row per city/state
-cities = cities.sort_values(["state", "city"])  # tidy order: by state, then city name
-cities.to_csv(CITIES_FILE, index=False)  # save; index=False skips pandas' row numbers
-
-print(f"\nSaved {CITIES_FILE}: {len(cities)} Southeast cities")
-blank = cities.loc[cities["market_tickets_sold"].isna(), "city"].tolist()  # cities missing market size
-print("  Blank market_tickets_sold (the model's imputer fills these):", ", ".join(blank))
+raw = pd.read_csv(DATA_FILE, encoding_errors="replace")  # fresh copy: Step 1 dropped some shows, but city facts are still good
+cities = raw[raw["region"] == "Southeast"][CITY_COLUMNS].drop_duplicates()
+assert not cities.duplicated(subset=["city", "state"]).any(), "a city has conflicting numbers"
+cities.sort_values(["state", "city"]).to_csv("cities.csv", index=False)
+print(f"Saved cities.csv: {len(cities)} Southeast cities")

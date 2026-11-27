@@ -13,23 +13,36 @@
           <span class="sign">{{ plan.city }}</span>  {# street-sign style city name #}
         </div>
 
-        <div class="bestfit">  {# the venue whose size is closest to projected demand #}
+        <div class="bestfit">  {# the biggest venue predicted to sell at least 90% #}
           <div>  {# left side: venue name and details #}
             <div class="label">best match</div>
             <div class="vname">{{ plan.best.name }}</div>
-            <div class="sub">{{ '{:,}'.format(plan.best.capacity) }} seats · the closest size to about {{ '{:,}'.format(plan.demand) }} expected buyers</div>
-            {# If even the best option isn't a good size, say why instead of implying a perfect match #}
-            {% if plan.best.fit == "Too big" %}
-              <div class="sub warnline">Bigger than needed: it's the smallest {{ "venue with a published capacity" if plan.real else "room size we compare" }} here.</div>
-            {% elif plan.best.fit == "Too small" %}
-              <div class="sub warnline">Likely to sell out and turn fans away: it's the biggest {{ "venue with a published capacity" if plan.real else "room size we compare" }} here.</div>
+            <div class="sub">{% if plan.best.estimated %}About {% endif %}{{ '{:,}'.format(plan.best.capacity) }} seats{% if plan.best.estimated %} (estimated){% endif %} · the biggest room here predicted to sell at least 90%</div>
+            {# If no room reaches 90%, say so instead of implying a good match #}
+            {% if not plan.reached_goal %}
+              <div class="sub warnline">No room here is predicted to reach 90%, so this is the one with the highest predicted %.</div>
+            {% elif plan.best.fit == "Sellout likely" and plan.best == plan.options[-1] %}
+              <div class="sub warnline">Even the biggest {{ "venue" if plan.real else "room size we compare" }} here is predicted to sell out.</div>
             {% endif %}
           </div>
           <div class="bigpct">{{ plan.best.pct }}%<span>predicted sold</span></div>  {# right side: the headline number #}
         </div>
 
+        {% if plan.factors %}  {# main factors behind the best match's % (what-if test in app.py) #}
+          <div class="factors">
+            <div class="factors-head">Main factors</div>
+            {% for f in plan.factors %}
+              <div class="factor">
+                <span class="fpts {{ 'up' if f.pts > 0 else 'down' }}">{{ '%+d' | format(f.pts) }} pts</span>  {# %+d always shows the sign: +12 or -5 #}
+                <span>{{ f.label }}</span>
+              </div>
+            {% endfor %}
+            <p class="small" style="margin-top: 6px">Compared with a typical show in our data. Positive = helps this show sell.</p>
+          </div>
+        {% endif %}
+
         {# The show this prediction is for, so the numbers are never shown without their inputs #}
-        <p class="small" style="margin-top: 0">{{ form.artist if form.artist else "This show" }} · {{ form.listeners_text }} listeners · {{ form.price_text }} · {{ "weekend" if form.weekend else "weekday" }} · #{{ pick.rank }} of {{ pick.total }} cities for demand (likely {{ '{:,}'.format(plan.low) }} to {{ '{:,}'.format(plan.high) }} buyers)</p>
+        <p class="small" style="margin-top: 0">{{ form.artist if form.artist else "This show" }} · {{ form.listeners_text }} listeners · {{ form.price_text }} · {{ "weekend" if form.weekend else "weekday" }} · #{{ pick.rank }} of {{ pick.total }} cities at {{ '{:,}'.format(form.room_seats) }} seats</p>
       </section>
 
       {# ---- 2. Every venue in the city with its predicted % sold ---- #}
@@ -45,7 +58,8 @@
                 {% if v.best %}<span class="tag fit">Best match</span>{% endif %}
                 {% if v.beyond_model %}<span class="tag warn" title="Bigger than any room the model learned from, so treat it as a rough guess">Beyond model</span>{% endif %}  {# title = text shown on hover #}
               </td>
-              <td class="num">{{ '{:,}'.format(v.capacity) }}</td>
+              {# Estimated capacities get a "~" and an Est. tag; hover shows why we picked that number #}
+              <td class="num">{% if v.estimated %}~{% endif %}{{ '{:,}'.format(v.capacity) }}{% if v.estimated %}<span class="tag est" title="Estimate, not published: {{ v.basis }}">Est.</span>{% endif %}</td>
               <td class="num pctcell">{{ v.pct }}%<div class="minibar"><div style="width: {{ v.pct }}%"></div></div></td>  {# predicted % sold, with a bar #}
               <td class="fitcol fit-{{ v.fit | lower | replace(' ', '-') }}">{{ v.fit }}</td>  {# Too small / Good size / Too big; the class colors it #}
             </tr>
@@ -57,6 +71,6 @@
         {% if not plan.real %}
           <p class="small">No venue list for {{ plan.city }} yet, so these are generic room sizes. Venue lists cover Atlanta, Charlotte and Charleston.</p>
         {% endif %}
-        <p class="small">Best match = the venue whose size is closest to projected demand. % sold = the model's prediction for that room. "Beyond model" = bigger than any room the model learned from. Capacities from Wikipedia and venue websites (click a name for the source).</p>
+        <p class="small">Best match = the biggest venue predicted to sell at least 90% of its tickets. % sold = the model's prediction for that room. "Beyond model" = bigger than any room the model learned from. "Est." = no published capacity, so this is our rough estimate (hover to see why). Other capacities from Wikipedia and venue websites (click a name for the source).</p>
       </section>
 {% endblock %}

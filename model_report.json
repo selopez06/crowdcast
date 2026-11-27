@@ -1,0 +1,49 @@
+{
+  "chosen": "Gradient boosting + rules",
+  "scores": {
+    "Linear regression (baseline)": {
+      "test_mae_pts": 14.5,
+      "test_r2": -0.319,
+      "cv_mae_pts": 12.3,
+      "cv_mae_spread": 0.5,
+      "obeys_room_rule": false
+    },
+    "Random forest": {
+      "test_mae_pts": 10.9,
+      "test_r2": 0.094,
+      "cv_mae_pts": 9.1,
+      "cv_mae_spread": 0.8,
+      "obeys_room_rule": false
+    },
+    "Gradient boosting": {
+      "test_mae_pts": 11.8,
+      "test_r2": -0.118,
+      "cv_mae_pts": 9.3,
+      "cv_mae_spread": 0.8,
+      "obeys_room_rule": false
+    },
+    "Gradient boosting + rules": {
+      "test_mae_pts": 11.2,
+      "test_r2": 0.068,
+      "cv_mae_pts": 9.9,
+      "cv_mae_spread": 1.0,
+      "obeys_room_rule": true
+    }
+  },
+  "guess_average_mae_pts": 14.7,
+  "importance_pts": {
+    "metro_population": 2.15,
+    "local_fans": 1.21,
+    "venue_capacity": 1.01,
+    "metro_college_students": 0.43,
+    "listeners_per_seat": 0.32,
+    "artist_listeners": 0.12,
+    "ticket_price": -0.09,
+    "local_fans_per_seat": -0.1,
+    "is_weekend": -0.14
+  },
+  "train_rows": 433,
+  "test_real_rows": 68,
+  "real_rows_total": 351,
+  "synthetic_rows_total": 150
+}
